@@ -1082,7 +1082,9 @@ def salva_prezzi(chiavi, now, path=None):
     path = path or FILE_PREZZI
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     doc = {"versione": 1, "regole": VERSIONE, "aggiornato": int(now), "sconto_richiesti": SCONTO_RICHIESTI,
-           "chiavi": chiavi}
+           "chiavi": chiavi,
+           # le stesse ricerche le usa lo scanner (v42 le legge da qui): una sola lista, niente doppioni da allineare
+           "ricerche": {fam: {"subito": list(qs), "vinted": list(qv)} for fam, qs, qv in NICCHIE}}
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, sort_keys=True, indent=1)
