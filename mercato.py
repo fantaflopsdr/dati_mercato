@@ -44,7 +44,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.2"
+VERSIONE = "mercato v1.3"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -57,7 +57,8 @@ PREZZO_MIN, PREZZO_MAX = 5, 3000          # nessun taglio "da affare": servono i
 PAGINE_SUBITO = 1                         # non verificato: pagine successive di Subito (parametro o=N)
 PAGINE_VINTED = 2
 MAX_CONTROLLI_RUN = 60                    # controlli "annuncio ancora online?" per run
-TEMPO_MAX_SEC = 9 * 60
+TEMPO_MAX_SEC = 14 * 60                   # il workflow ha timeout 20 min
+RISERVA_CONTROLLI_SEC = 3 * 60            # tempo tenuto da parte per i controlli "ancora online?"
 PAUSA_MIN, PAUSA_MAX = 0.8, 1.8
 GIORNI_USCITA_RAPIDA = 14
 MIN_USCITE_RAPIDE = 5
@@ -68,7 +69,14 @@ GIORNI_ATTIVO_FINESTRA = 14
 GIORNI_CONSERVA_USCITI = 120
 GIORNI_CONSERVA_SCADUTI = 30
 MAX_RIGHE_ANNUNCI = 20000
-MIN_RICONOSCIMENTO = 0.70                 # una nicchia e' "adatta" se si riconosce almeno il 70% degli annunci pertinenti
+MIN_RICONOSCIMENTO = 0.60                 # criterio nicchia: almeno il 60% dei titoli riconosciuti
+MIN_ANNUNCI_SETTIMANA = 5                 # criterio nicchia: almeno 5 annunci riconosciuti nuovi a settimana
+ORE_SOPRAVVIVENZA = 6                     # criterio nicchia: i sottoprezzati restano online almeno 6 ore
+SOGLIA_SOTTOPREZZO = 0.60                 # "sottoprezzato" = prezzo <= 60% della mediana della sua sigla
+SOGLIA_IMPLAUSIBILE = 0.40                # sotto il 40% della mediana quasi sempre e' altro (gioco, accessorio): come _filtra
+# stesse regole dello scanner per dire "questo sarebbe stato un affare" (sezione fasce di prezzo del report)
+MARGINE_AFFARE, PROFITTO_AFFARE, SPED_RIVENDITA = 25.0, 18.0, 6.0
+FASCE_PREZZO = [(0, 99), (100, 130), (131, 200), (201, 100000)]
 
 USER_AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -80,29 +88,44 @@ USER_AGENTS = [
 # Query per nicchia: (famiglia, [query Subito], [query Vinted])
 # ------------------------------------------------------------------------------
 NICCHIE = [
-    ("smartwatch", ["garmin forerunner", "garmin fenix", "garmin edge", "garmin venu", "garmin vivoactive",
-                    "polar vantage", "suunto"],
-                   ["garmin forerunner", "garmin fenix", "garmin edge", "garmin venu", "garmin vivoactive"]),
+    ("smartwatch", ["garmin forerunner", "garmin fenix", "garmin venu", "garmin vivoactive", "polar vantage", "suunto"],
+                   ["garmin forerunner", "garmin fenix", "garmin venu", "garmin vivoactive"]),
+    ("gps-bici", ["garmin edge", "garmin etrex", "garmin gpsmap"],
+                 ["garmin edge", "garmin etrex"]),
     ("fotocamera", ["canon eos", "nikon reflex", "sony alpha", "fujifilm x", "lumix"],
                    ["canon eos", "nikon reflex", "sony alpha"]),
     ("obiettivo", ["obiettivo canon ef", "obiettivo nikon af", "obiettivo sigma", "obiettivo tamron",
-                   "obiettivo 50mm 1.8", "obiettivo samyang"],
-                  ["obiettivo canon", "obiettivo nikon", "obiettivo sigma", "obiettivo 50mm"]),
-    ("tastiere-pedali", ["pedale boss", "roland tastiera", "yamaha psr", "yamaha digital piano"],
-                        ["pedale boss", "roland tastiera", "yamaha tastiera"]),
+                   "obiettivo 50mm 1.8", "obiettivo samyang", "takumar", "obiettivo m42", "rokkor"],
+                  ["obiettivo canon", "obiettivo nikon", "obiettivo sigma", "obiettivo 50mm", "takumar", "objektiv m42"]),
+    ("tastiere-pedali", ["pedale boss", "boss made in japan", "roland tastiera", "yamaha psr", "yamaha digital piano"],
+                        ["pedale boss", "boss made in japan", "roland tastiera", "yamaha tastiera"]),
     ("cuffie", ["cuffie sony wh", "bose quietcomfort", "sennheiser hd", "beyerdynamic dt"],
                ["cuffie sony", "bose quietcomfort", "sennheiser"]),
-    ("action-cam-droni", ["gopro hero", "dji mavic", "dji mini", "dji osmo"],
+    ("action-cam-droni", ["gopro hero", "dji mavic", "dji mini", "dji osmo", "dji mic"],
                          ["gopro hero", "dji"]),
-    ("casa", ["dyson v8", "dyson v10", "dyson v11", "bimby tm5", "bimby tm6", "roomba", "folletto vk"],
-             ["dyson", "bimby", "roomba"]),
-    ("orologi", ["casio g-shock", "casio edifice", "seiko 5", "seiko skx"],
-                ["g-shock", "seiko", "casio vintage"]),
+    # v1.3: tolte le query "casa" (Dyson/Bimby/Roomba/Folletto: pesanti e piene di accessori) e Seiko (modificati/franken)
+    ("orologi", ["casio g-shock", "casio edifice"],
+                ["g-shock", "casio vintage"]),
     ("console", ["playstation 4 slim", "playstation 2 slim", "nintendo switch", "nintendo 3ds", "game boy advance",
                  "nintendo ds lite", "xbox 360", "psp"],
                 ["playstation 4", "nintendo switch", "game boy", "nintendo ds", "psp"]),
-    ("calcolatrici", ["hp 48", "hp 50g", "ti-84", "ti-nspire", "casio fx"],
-                     ["calcolatrice hp", "calcolatrice texas", "calcolatrice casio"]),
+    ("calcolatrici", ["hp 48", "hp 50g", "hp 41", "hp 15c", "calcolatrice ti 84", "ti-nspire", "casio fx"],
+                     ["calcolatrice hp", "calcolatrice texas", "calcolatrice casio", "taschenrechner hp"]),
+    # v1.3: nicchie candidate (ricerca di mercato): in prova per 2 settimane
+    ("minidisc", ["minidisc sony", "walkman minidisc"],
+                 ["minidisc sony", "baladeur minidisc"]),
+    ("walkman", ["walkman sony", "discman sony"],
+                ["walkman sony", "discman"]),
+    ("registratori", ["registratore zoom", "zoom h4n", "tascam dr"],
+                     ["zoom h4n", "tascam"]),
+    ("fluke", ["fluke", "multimetro fluke"],
+              ["fluke"]),
+    ("radio", ["radio sony onde corte", "grundig satellit", "tecsun"],
+              ["sony icf", "grundig satellit"]),
+    ("tavolette", ["wacom intuos pro", "tavoletta wacom"],
+                  ["wacom intuos"]),
+    ("tastiere-pc", ["hhkb", "realforce", "tastiera filco"],
+                    ["hhkb", "realforce"]),
 ]
 
 # ------------------------------------------------------------------------------
@@ -111,10 +134,7 @@ NICCHIE = [
 ESCLUDI = (
     "ricambi", "ricambio", "rotto", "rotta", "rotte", "non funzionante", "non funziona", "guasto", "guasta",
     "per pezzi", "per parti", "difettos", "solo scatola", "scatola vuota", "lotto", "stock", "bundle", "coppia",
-    "compatibile", "compatibili", "per garmin", "per canon", "per nikon", "per sony", "per fuji", "per yamaha",
-    "per roland", "per boss", "per dyson", "per bimby", "per vorwerk", "per gopro", "per dji", "per bose",
-    "per sennheiser", "per beyerdynamic", "per casio", "per seiko", "per hp", "per playstation", "per nintendo",
-    "per xbox", "teleconverter", "moltiplicatore", "cuscinetti", "ear pads", "solo gioco", "solo giochi",
+    "compatibile", "compatibili", "teleconverter", "moltiplicatore", "cuscinetti", "ear pads", "solo gioco", "solo giochi",
 )
 # titoli che INIZIANO cosi' sono accessori ("Caricabatterie Garmin Forerunner 245"), non il prodotto
 ACCESSORI_INIZIO = (
@@ -123,7 +143,82 @@ ACCESSORI_INIZIO = (
     "pellicola", "vetro", "protezione", "box", "scatola", "alimentatore", "pedaliera", "libro", "spazzola",
     "tubo", "testina", "gioco", "giochi", "elica", "eliche", "gimbal", "controller", "joypad",
 )
-KIT_PAROLE = ("kit", "con obiettivo", "+ obiettivo", "con 18", "18-55", "18-135", "18-105", "24-105", "24-70", "28-70")
+KIT_PAROLE = ("kit", "con obiettivo", "+ obiettivo", "con 18", "18-55", "18-135", "18-105", "24-105", "24-70", "28-70",
+              "objetivo", "objectif", "objektiv", "obiettivi", "lens", "nikkor", "zoom")
+
+# --- v1.3: esclusioni multilingua (Vinted estero) ------------------------------------------------------------
+# Parole intere (non pezzi di parola: "casse" non deve colpire "cassette"). Titolo gia' normalizzato (senza accenti).
+_RE_ESCLUDI_PAROLE = re.compile(r"\b(?:" + "|".join([
+    # rotto / per pezzi
+    r"defekt\w*", r"defect\w*", r"kaputt", r"casse", r"cassee?s?", r"roto", r"rota", r"averiad[oa]", r"estragad[oa]",
+    r"avariad[oa]", r"ersatzteile?", r"spare parts?", r"for parts", r"pour pieces?", r"para piezas", r"para pecas",
+    r"not working", r"ne fonctionne pas", r"funktioniert nicht", r"no funciona", r"hors service",
+    # lotti
+    r"lot", r"lots", r"lote", r"lotes", r"konvolut", r"paquete",
+    # manuali, scatole, solo accessori
+    r"manuel d\w*", r"user manual", r"manual de \w+", r"handbuch", r"bedienungsanleitung", r"leerhulle\w*",
+    r"boite vide", r"caja vacia", r"leere? (?:box|ovp|schachtel)", r"empty box", r"sans compteur",
+    r"ohne kamera", r"sans camera", r"sin camara", r"solo scatola", r"only box", r"box only", r"nur ovp",
+    # repliche
+    r"replica", r"fake", r"copia",
+]) + r")\b")
+
+# Parole che indicano che l'oggetto E' un pezzo, in qualunque punto del titolo ("Boccale Bimby TM6", "Dyson Airwrap
+# Aufsatz"). Non contano se precedute da "con/mit/avec/with/e/+/inclus..." ("Bimby TM6 + secondo boccale").
+_ACCESSORI_OVUNQUE = [
+    # cucina / casa (Bimby, Dyson)
+    r"spatola", r"boccale", r"cestello", r"varoma", r"coperchio", r"guarnizione", r"lama", r"coltello",
+    r"copo", r"tampa", r"tapa", r"cuchilla", r"carcasa", r"couvercle", r"deckel", r"brosse", r"buse",
+    r"bocchetta", r"spazzola", r"bac", r"bloc moteur", r"aufsatz\w*", r"embout\w*", r"affetta\w*", r"spiralizer",
+    r"valigetta", r"faceplates?", r"screen protector", r"band", r"armband", r"correa", r"pulseira",
+    r"placa", r"platine", r"mainboard", r"motherboard", r"scheda madre", r"clamp", r"halterung", r"cage",
+    r"grip", r"poignee", r"tripod", r"treppiede", r"stativ", r"vetro temperato", r"guscio", r"scocca", r"kit supporti?", r"puntali", r"capsul[ae]",
+]
+# Parole generiche ("accessori", "Zubehor", "caricatore"): indicano un accessorio solo se aprono il titolo (prime
+# 2 parole: "Accessoires Garmin vivoactive 6", "Ensemble accessoires DJI Mini 2"). Piu' avanti di solito descrivono
+# la dotazione ("Garmin Edge 830 OVP Zubehor", "Nikon D5300 ... accessoires inclus").
+_ACCESSORI_GENERICI = [
+    r"accessori", r"accessorio", r"accessoires?", r"accesorios?", r"acessorios?", r"zubehor", r"ladekabel",
+    r"radiocomando", r"telecomando", r"telecommande", r"manette", r"mando", r"filtri", r"filters?", r"filtres?",
+    r"battery", r"akku", r"bateria", r"strap",
+    r"ladegerat", r"netzteil", r"chargeur", r"cargador", r"carregador", r"skin", r"sticker", r"adesivi?",
+]
+_RE_ACCESSORI_OVUNQUE = re.compile(r"(?<![\w-])(" + "|".join(_ACCESSORI_OVUNQUE) + r")(?![\w-])")
+_RE_ACCESSORI_GENERICI = re.compile(r"^(?:[\w.'-]+\s+)?(" + "|".join(_ACCESSORI_GENERICI) + r")(?![\w-])")
+_RE_CON_PRIMA = re.compile(r"(?:\b(?:con|com|mit|avec|with|and|e|und|et|y|piu|plus|mas|inkl\w*|incl\w*|inclus\w*|"
+                           r"compreso|comprese|di|originale|originali|nuovo|nuova|tutti|tutte|i suoi|suoi|suo)\b|[+&])"
+                           r"\s*(?:[\w.,'&-]+\s+){0,2}$")
+# "senza giochi", "sans manette ni jeux": tolti prima dei controlli (dicono cosa NON c'e')
+_SENZA_COSA = (r"(?:giochi|jeux|juegos|spiele|games|manettes?|mando|controller|joypad|cargador|chargeur|caricatore|"
+               r"scatola|boite|box|ovp)")
+_RE_SENZA = re.compile(r"\b(?:senza|sans|sin|ohne|without)\s+(?:[\w.]+\s+){0,3}?" + _SENZA_COSA +
+                       r"(?:\s*(?:,|ni|ne|e|o|y|ou|und|oder|or|nor)\s+(?:[\w.]+\s+){0,2}?" + _SENZA_COSA + r")*\b")
+# titoli che INIZIANO cosi' (altre lingue): sono accessori
+ACCESSORI_INIZIO_ESTERO = (
+    "bracelet", "armband", "correa", "pulseira", "strap", "chargeur", "cargador", "ladekabel", "cable", "etui",
+    "housse", "funda", "estuche", "coque", "case ", "hulle", "tasche", "sacoche", "bolsa", "protection", "protector",
+    "film ", "verre", "glas", "support", "halterung", "soporte", "telecommande", "manette", "mando", "kit ",
+    "set ", "lade", "netzteil", "akku", "batterie", "bateria", "joy-con", "joycon", "joy con", "puntali",
+)
+# "per/pour/fur/para/for <marca>": accessorio compatibile (ma un OBIETTIVO "per Canon" e' l'attacco: vedi chiave_codice)
+_MARCHE_COMPATIBILI = (r"garmin|canon|nikon|sony|dji|gopro|dyson|bimby|thermomix|vorwerk|nintendo|switch|playstation|"
+                       r"ps[1-5]|psp|xbox|hp|casio|boss|fluke|wacom|zoom|tascam|fuji\w*|pentax|minolta|olympus|"
+                       r"bose|sennheiser|beyerdynamic|polar|suunto|game ?boy|ds|3ds|seiko|roland|yamaha")
+# tra "per" e la marca puo' esserci solo un nome di apparecchio ("pour montre Garmin"), non "per chitarra Boss"
+_RE_PER_MARCA = re.compile(r"\b(?:per|pour|fur|para|for|compatibile|compatible|kompatibel)\s+(?:(?:montre|watch|uhr|reloj|"
+                           r"orologio|drone|drohne|aspirateur|aspiradora|aspirapolvere|robot|console|consola|appareil|"
+                           r"camera|kamera|fotocamera|calcolatrice|la|le|il|lo|die|den|el|the)\s+){0,2}(?:"
+                           + _MARCHE_COMPATIBILI + r")\b")
+
+
+def _e_accessorio(t):
+    """True se il titolo (normalizzato) descrive un accessorio o un pezzo, non l'apparecchio."""
+    if t.startswith(ACCESSORI_INIZIO) or t.startswith(ACCESSORI_INIZIO_ESTERO) or _RE_ACCESSORI_GENERICI.search(t):
+        return True
+    for m in _RE_ACCESSORI_OVUNQUE.finditer(t):
+        if not _RE_CON_PRIMA.search(t[:m.start()]):
+            return True
+    return False
 
 
 def _norm(t):
@@ -150,12 +245,26 @@ _GARMIN_UNICHE = r"forerunner|fenix|vivoactive|vivosmart|vivomove|instinct|venu"
 _GARMIN_SERVE_MARCA = r"edge|approach|descent|swim|lily|marq|enduro|epix|tactix"
 _RE_GARMIN = re.compile(
     r"\b(?P<linea>" + _GARMIN_UNICHE + r"|" + _GARMIN_SERVE_MARCA + r")\s*-?\s*"
-    r"(?P<mod>sq\s*2?|\d{1,4}[a-z]?)\b(?:\s+(?P<var>music|plus|solar|pro|sapphire|mk2|mkii|amoled|dual power))?"
+    r"(?P<mod>sq\s*2?|x\d|\d{1,4}[a-z]?)\b(?:\s+(?P<var>music|plus|solar|pro|sapphire|mk2|mkii|amoled|dual power))?"
 )
 _RE_POLAR = re.compile(r"\bpolar\b(?:\s+\w+){0,2}?\s+(vantage\s*[vm]\d?|ignite\s*\d?|grit\s*x\s*(?:pro)?|pacer\s*(?:pro)?"
                        r"|m\d{3}|v\d{3}|a\d{3})\b")
 _RE_SUUNTO = re.compile(r"\bsuunto\b(?:\s+\w+){0,2}?\s+(ambit\s*\d?|spartan\s*(?:sport|ultra|trainer)?|9(?:\s*baro)?|"
                         r"7|5|3|core|traverse|vertical)\b")
+
+
+_RE_GARMIN_GPS = re.compile(r"\b(etrex|gpsmap|oregon|montana)\s*-?\s*(\d{2,3}[a-z]{0,3}|touch\s*\d{2})\b")
+
+
+def _gps(t):
+    """Garmin eTrex / GPSMAP / Oregon / Montana (gli Edge li riconosce _smartwatch: famiglia decisa in chiave_codice)."""
+    if "garmin" not in t and not re.search(r"\b(etrex|gpsmap)\b", t):
+        return None
+    m = _RE_GARMIN_GPS.search(t)
+    if m:
+        mod = re.sub(r"\s+", " ", m.group(2))
+        return f"garmin {m.group(1)} {mod}"
+    return None
 
 
 def _smartwatch(t):
@@ -228,19 +337,65 @@ _MARCHE_OTTICHE = {
     "canon": "canon", "nikon": "nikon", "nikkor": "nikon", "sigma": "sigma", "tamron": "tamron", "sony": "sony",
     "tokina": "tokina", "pentax": "pentax", "olympus": "olympus", "samyang": "samyang", "zeiss": "zeiss",
     "fujinon": "fujifilm", "fujifilm": "fujifilm", "panasonic": "panasonic", "voigtlander": "voigtlander",
-    "yongnuo": "yongnuo",
+    "yongnuo": "yongnuo", "takumar": "takumar", "minolta": "minolta", "rokkor": "minolta", "helios": "helios",
 }
+_MARCHE_VINTAGE = ("takumar", "minolta", "helios")
+# incisione sulla ghiera "1:1.4/50" oppure "50 1.4" senza "mm" (solo per le marche vintage)
+_RE_INCISIONE = re.compile(r"(?<!\d)1\s?:\s?(\d(?:[.,]\d)?)\s*/?\s*(\d{2,3})\b")    # "/" diventa spazio in _norm
+_RE_FOCALE_NUDA = re.compile(r"\b(\d{2,3})\s*(?:mm)?\s+f?\s*/?\s*(\d[.,]\d)\b")
 _RE_FOCALE = re.compile(r"\b(\d{2,3})(?:\s*-\s*(\d{2,3}))?\s*mm\b")
 _ATTACCHI = ("ef-s", "ef-m", "ef", "rf-s", "rf", "af-s", "af-p", "af-d", "af", "fe", "m42", "fd", "mft", "e-mount")
 
 
+def _serie_takumar(t):
+    return "smc " if re.search(r"\bsmc\b", t) else ("super " if re.search(r"\bsuper\b", t) else "")
+
+
+def _obiettivo_vintage(t, marca):
+    m = _RE_INCISIONE.search(t)
+    if m:
+        apertura, focale = m.group(1).replace(",", "."), m.group(2)
+    else:
+        m = _RE_FOCALE_NUDA.search(t)
+        if not m:
+            return None
+        focale, apertura = m.group(1), m.group(2).replace(",", ".")
+    if not 0.95 <= float(apertura) <= 8:
+        return None
+    serie = _serie_takumar(t) if marca == "takumar" else ""
+    attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + r"(?![a-z0-9])", t)), "")
+    return f"obiettivo {serie}{marca} {focale}mm f{apertura}" + (f" {attacco}" if attacco else "")
+
+
+_RE_ATTACCO_PRIMA = re.compile(r"\b(?:per|for|fur|pour|para|attacco|monture|montura|mount|innesto|baionetta|fit|"
+                               r"compatibile|compatible)\s+(?:[\w-]+\s+)?$")
+
+
+def _marca_ottica(t):
+    """Marca del produttore: la prima nel titolo che NON e' preceduta da 'per/for/attacco...' ("Yongnuo 50mm per Nikon F"
+    e' uno Yongnuo; "Sigma 70-300 per Minolta AF" e' un Sigma)."""
+    trovate = []
+    for k, v in _MARCHE_OTTICHE.items():
+        for m in re.finditer(r"\b" + k + r"\b", t):
+            trovate.append((m.start(), v))
+    if not trovate:
+        return None
+    trovate.sort()
+    if any(v == "takumar" for _, v in trovate):
+        return "takumar"                                      # "Pentax Super Takumar": la serie conta piu' della marca
+    for pos, v in trovate:
+        if not _RE_ATTACCO_PRIMA.search(t[:pos]):
+            return v
+    return trovate[0][1]
+
+
 def _obiettivo(t):
-    marca = next((v for k, v in _MARCHE_OTTICHE.items() if re.search(r"\b" + k + r"\b", t)), None)
+    marca = _marca_ottica(t)
     if not marca:
         return None
     m_f = _RE_FOCALE.search(t)
     if not m_f:
-        return None
+        return _obiettivo_vintage(t, marca) if marca in _MARCHE_VINTAGE else None
     resto = t[m_f.end() - 2:]                               # parte dopo "mm"
     m_a = (re.search(r"\bf\s*/?\s*(\d(?:[.,]\d)?)(?:\s*-\s*(\d(?:[.,]\d)?))?\s*([gde])?\b", resto)
            or re.search(r"\s(\d[.,]\d)(?:\s*-\s*(\d[.,]\d))?\s*([gde])?\b", resto)      # "f/1.8", "f4" oppure "1.8"
@@ -255,7 +410,8 @@ def _obiettivo(t):
     suff = m_a.group(3) or ""
     focale = m_f.group(1) + (("-" + m_f.group(2)) if m_f.group(2) else "")
     attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + r"(?![a-z0-9])", t)), "")
-    return f"obiettivo {marca} {focale}mm f{apertura}{suff}" + (f" {attacco}" if attacco else "")
+    serie = _serie_takumar(t) if marca == "takumar" else ""
+    return f"obiettivo {serie}{marca} {focale}mm f{apertura}{suff}" + (f" {attacco}" if attacco else "")
 
 
 # --- tastiere e pedali --------------------------------------------------------
@@ -305,8 +461,8 @@ def _cuffie(t):
 _RE_GOPRO = re.compile(r"\bgopro\b(?:\s+\w+){0,2}?\s*hero\s*-?\s*(\d{1,2})(?:\s*(black|silver|white|session))?")
 _RE_GOPRO2 = re.compile(r"\bgopro\b(?:\s+\w+){0,2}?\s*hero\s*(black|silver|white|session)\s*(\d{1,2})?")
 _RE_DJI = re.compile(
-    r"\bdji\b(?:\s+\w+){0,2}?\s*(mavic\s*(?:mini\s*[23]?|air\s*2s?|2\s*(?:pro|zoom)|3|pro)|"
-    r"mini\s*(?:se|2|3|4)(?:\s*pro)?|air\s*(?:2s?|3)|osmo\s*(?:action\s*[2345]?|pocket\s*[23]?|mobile\s*\d|360)|"
+    r"\bdji\b(?:\s+\w+){0,2}?\s*(mic\s*(?:mini\s*[2-4]?|[2-4])?|mavic\s*(?:mini\s*[23]?|air\s*2s?|2\s*(?:pro|zoom)|3|pro)|"
+    r"mini\s*(?:se|2|3|4)(?:\s*pro)?|air\s*(?:2s?|3)|osmo\s*(?:action\s*[2345]?|pocket\s*[1-4]?|mobile\s*\d|360)|"
     r"tello|spark|phantom\s*\d(?:\s*pro)?|avata|neo)\b")
 
 
@@ -351,7 +507,7 @@ def _casa(t):
 _RE_GSHOCK = re.compile(r"\bg[- ]?shock\b(?:\s+\w+){0,2}?\s*([a-z]{1,3}-?\d{3,5}[a-z0-9]{0,4})\b")
 _RE_CASIO_W = re.compile(r"\bcasio\b(?:\s+\w+){0,3}?\s+(f-?91w|a\d{3}w?|ae-?\d{4}|mtp-?\d{3,4}|ltp-?\d{3,4}|efr-?\d{3,4}|"
                          r"efv-?\d{3,4}|eqb-?\d{3,4}|ecb-?\d{3,4}|efs-?s?\d{3,4}|efb-?\d{3,4}|mdv-?\d{3}|w-?\d{2,3})\b")
-_RE_SEIKO = re.compile(r"\bseiko\b(?:\s+\w+){0,5}?\s+(skx\d{3}[a-z]?|snk\d{3}[a-z]?|srpd?\d{2,3}[a-z]?|srp[a-z]\d{2}[a-z0-9]{0,2}|"
+_RE_SEIKO = re.compile(r"\bseiko\b(?:\s+\w+){0,5}?\s+(skx\s?\d{3}[a-z]?|snk\d{3}[a-z]?|srpd?\d{2,3}[a-z]?|srp[a-z]\d{2}[a-z0-9]{0,2}|"
                        r"sarb\d{3}|snxs\d{2}|sbdc\d{3}|ssc\d{3})\b")
 
 
@@ -364,7 +520,7 @@ def _orologi(t):
         return "casio " + m.group(1).replace("-", "")
     m = _RE_SEIKO.search(t)
     if m:
-        return "seiko " + m.group(1)
+        return "seiko " + m.group(1).replace(" ", "")
     return None
 
 
@@ -374,7 +530,7 @@ _CONSOLE = [
     (r"\bpsp\s?(1000|2000|3000|e1000|go|street)?\b", "psp"),
     (r"\b(?:ps\s?vita|playstation vita)\s?(1000|2000)?\b", "ps vita"),
     (r"\b(?:nintendo\s)?(new 3ds xl|new 3ds|3ds xl|3ds|2ds xl|2ds|dsi xl|dsi|ds lite)\b|\bnintendo\s(ds)\b", "nintendo"),
-    (r"\bnintendo\s+switch(?:\s+(lite|oled))?\b", "nintendo switch"),               # 'switch' da solo puo' essere uno switch di rete
+    (r"\bnintendo\s+switch(?:\s+(lite|oled|2))?\b", "nintendo switch"),               # 'switch' da solo puo' essere uno switch di rete
     (r"\b(?:nintendo\s)?(wii u|wii|gamecube|n64|nintendo 64|snes|super nintendo|nes)\b", "nintendo"),
     (r"\bgame\s?boy\s+(advance sp|advance|color|pocket|classic|micro)\b", "game boy"),
     (r"\bxbox\s+(360(?:\s+(?:slim|e|s))?|one(?:\s+(?:s|x))?|series\s+[sx])\b", "xbox"),
@@ -385,9 +541,26 @@ _CONSOLE = [
 _RE_PREFISSO_CONSOLE = re.compile(r"^(?:(?:console|consolle|sony|microsoft|nintendo|usata|usato|originale|vendo)\s+)+")
 
 
+_RE_GIOCO = re.compile(
+    r"\b(giochi|gioco|games|videogiochi|videogioco|bundle|controller|joypad|joystick|cartuccia|cartucce|spiel|spiele|"
+    r"juego|juegos|jeu|jeux|jogo|jogos|videojuego|cartouche|kamera|camera|spel|spellen|spil|spill|gra|hra|"
+    r"game(?!\s?(?:boy|cube|gear))|"
+    # titoli/serie di giochi (un titolo "Nintendo Switch Sports" e' un gioco, non la console)
+    r"mario|zelda|pokemon|fifa|pes|kart|smash|sports?|minecraft|lego|sonic|gta|grand theft|call of duty|assassin\w*|"
+    r"spider-?man|crash|spyro|animal crossing|kirby|metroid|donkey kong|xenoblade|splatoon|luigi|yoshi|ring ?fit|"
+    r"just dance|bioshock|snoopy|nightmares?|dino|god of war|horizon|uncharted|gran turismo|tekken|resident evil|"
+    r"final fantasy|star wars|harry potter|naruto|dragon ball|ratchet|halo|forza|need for speed|nfs|"
+    r"titeuf|medievil|daxter|jak|tomb raider|batman|cars|frozen|barbie|paw patrol|peppa)\b")
+_RE_DOPO_CONSOLE_GIOCO = re.compile(r"^\s*(?::|\s-\s|\s–\s)\s*(?!console|consolle|lite|oled|slim|nera|nero|bianca|bianco|"
+                                    r"blu|rossa|neon|grigia|grigio|usata|usato|originale|perfett|come nuov|nuov|promo|"
+                                    r"offerta|completa|completo|funzionante|ottim|pal|ita|jp|usa|modell|model|v\d|version|ue\b|eu\b|\d)[a-z]")
+_RE_CONSOLE_DE_JEUX = re.compile(r"\b(?:console|consola|consolle) de (?:jeux|juegos|jeu)(?: video\w*)?\b|\bspielkonsole\b")
+
+
 def _console(t):
-    if re.search(r"\b(giochi|gioco|games|videogiochi|bundle|controller|joypad|joystick)\b", t):
-        return None                                           # console con giochi/accessori: prezzo non confrontabile
+    t = _RE_CONSOLE_DE_JEUX.sub("console", t)
+    if _RE_GIOCO.search(t):
+        return None                                           # gioco, console con giochi o accessori: prezzo non confrontabile
     pre = _RE_PREFISSO_CONSOLE.match(t)
     n_pre = pre.end() if pre else 0
     ha_console = re.search(r"\bconsol+e?\b", t) is not None
@@ -398,6 +571,8 @@ def _console(t):
         # "FIFA 23 PS4", "Mario Kart Nintendo Switch" sono GIOCHI: la console deve aprire il titolo o dirsi "console"
         if not ha_console and m.start() > n_pre + 2:
             continue
+        if not ha_console and _RE_DOPO_CONSOLE_GIOCO.match(t[m.end():]):
+            continue                                          # "Nintendo Switch: Little Nightmares" e' un gioco
         g = [x for x in m.groups() if x]
         if prefisso == "playstation":
             return "playstation " + " ".join(g)
@@ -412,8 +587,9 @@ def _console(t):
 
 
 # --- calcolatrici -------------------------------------------------------------
-_RE_HP = re.compile(r"\b(?:hp|hewlett packard)\b(?:\s+\w+){0,2}?\s*-?\s*(12c|15c|16c|10bii\+?|17bii\+?|19bii|35s|42s|"
-                    r"48g[x+]?|48s[x]?|49g\+?|50g|41c[vx]?|28[cs]|32sii|33s|30b|prime)\b")
+_RE_HP = re.compile(r"\b(?:hp|hewlett packard)\b(?:\s+\w+){0,2}?\s*-?\s*(11c|12c|15c|16c|10bii\+?|17bii\+?|19bii|35s|42s|"
+                    r"48g[x+]?|48s[x]?|49g\+?|50g|41c[vx]?|28[cs]|32sii?|33s|30b|prime)\b")
+_RE_HP_RIEDIZIONE = re.compile(r"\b(collector\w*|limited|le|ce|anniversary|30th|edizione limitata|edition)\b")
 _RE_TI = re.compile(r"\b(?:texas instruments|texas|ti)[- ]?(?:\s*)(83(?:\s*plus)?(?:\s*ce)?|84(?:\s*plus)?(?:\s*ce)?|89"
                     r"(?:\s*titanium)?|30x(?:\s*ii[bs])?|36x(?:\s*pro)?|92(?:\s*plus)?|nspire(?:\s*cx)?(?:\s*cas)?(?:\s*ii)?)\b")
 _RE_CASIO_C = re.compile(r"\bcasio\b(?:\s+\w+){0,2}?\s+(fx-?\d{3,4}[a-z]{0,6}|fx-?cg\d{2}|classpad\s?\d*)\b")
@@ -425,33 +601,153 @@ def _calcolatrici(t):
         return "casio " + re.sub(r"\s+", "", m.group(1))
     m = _RE_HP.search(t)
     if m:
-        return "hp " + m.group(1)
+        mod = m.group(1)
+        if mod in ("15c", "12c", "16c", "11c") and _RE_HP_RIEDIZIONE.search(t):
+            return f"hp {mod} le"                             # riedizione (Limited/Collector's Edition): vale molto meno
+        return "hp " + mod
     m = _RE_TI.search(t)
     if m:
         return "ti-" + re.sub(r"\s+", " ", m.group(1)).strip()
     return None
 
+# --- v1.3: nicchie candidate ---------------------------------------------------
+_RE_MZ = re.compile(r"\bmz\s?-?\s?([a-z]{1,2}\d{1,3}[a-z]{0,2})\b")
+_RE_WM = re.compile(r"\bwm\s?-?\s?([a-z]{0,3}\d{1,4}[a-z]{0,3})\b")
+_RE_DISCMAN = re.compile(r"\bd\s?-\s?((?:ej|ne|e|nf|cj|sj)?\d{2,4}[a-z]{0,2})\b")
+
+
+def _minidisc(t):
+    if not re.search(r"\b(sony|minidisc|mini disc|md|walkman|hi-?md|net-?md)\b", t):
+        return None
+    m = _RE_MZ.search(t)
+    return f"sony mz-{m.group(1)}" if m else None
+
+
+def _walkman(t):
+    if not re.search(r"\b(sony|walkman|discman)\b", t):
+        return None
+    m = _RE_WM.search(t)
+    if m:
+        return f"sony wm-{m.group(1)}"
+    if re.search(r"\b(discman|cd walkman|lettore cd|cd player|cd-player)\b", t):
+        m = _RE_DISCMAN.search(t)
+        if m:
+            return f"sony d-{m.group(1)}"
+    return None
+
+
+_RE_ZOOM = re.compile(r"\bzoom\b(?:\s+\w+){0,2}?\s+(h[1-8]n?|f[1-8]|r[48]|q[248]n?|podtrak\s?p\d)(?:\s*(pro|essential|xlr))?"
+                      r"(?![\w.,-]|\s?mm)")
+_RE_TASCAM = re.compile(r"\btascam\b(?:\s+\w+){0,2}?\s+(dr\s?-?\s?\d{2,3}[a-z]{0,3}|dp\s?-?\s?\d{3}[a-z]{0,2}|"
+                        r"us\s?-?\s?\d{2,4}(?:x\d{1,2})?)(?:\s*(mk\s?ii|mkii|mk2|mk3))?\b")
+
+
+def _registratori(t):
+    m = _RE_ZOOM.search(t)
+    if m and not _RE_LENTE.search(t):
+        return "zoom " + m.group(1).replace(" ", "") + (f" {m.group(2)}" if m.group(2) else "")
+    m = _RE_TASCAM.search(t)
+    if m:
+        mod = re.sub(r"\s|-", "", m.group(1))
+        mod = re.sub(r"^([a-z]+)", r"\1-", mod)
+        mk = re.sub(r"\s", "", m.group(2) or "").replace("mkii", "mk2")
+        return f"tascam {mod}" + (f" {mk}" if mk else "")
+    return None
+
+
+_RE_FLUKE = re.compile(r"\bfluke\b(?:\s+\w+){0,3}?\s+(\d{2,4}[a-z]{0,3})(?:\s*-?\s*(v|iii|ii|iv)\b)?")
+
+
+def _fluke(t):
+    m = _RE_FLUKE.search(t)
+    if not m:
+        return None
+    return f"fluke {m.group(1)}" + (f" {m.group(2)}" if m.group(2) else "")
+
+
+_RE_ICF = re.compile(r"\bicf\s?-?\s?((?:sw)?\d{2,4}[a-z]{0,3})\b")
+_RE_GRUNDIG = re.compile(r"\bgrundig\b(?:\s+\w+){0,2}?\s+satellit\s*(\d{3,4}|\d{1,2}|elite|750|800)\b")
+_RE_TECSUN = re.compile(r"\btecsun\b(?:\s+\w+){0,2}?\s+((?:pl|s|h)\s?-?\s?\d{3,4}[a-z]{0,2})\b")
+
+
+def _radio(t):
+    m = _RE_ICF.search(t)
+    if m and re.search(r"\b(sony|icf)\b", t):
+        return f"sony icf-{m.group(1)}"
+    m = _RE_GRUNDIG.search(t)
+    if m:
+        return f"grundig satellit {m.group(1)}"
+    m = _RE_TECSUN.search(t)
+    if m:
+        return "tecsun " + re.sub(r"\s|-", "", m.group(1))
+    return None
+
+
+_RE_WACOM = re.compile(r"\b(pth|ctl|cth|ptk|ctc)\s?-?\s?(\d{3,4})(?:\s?-?\s?([a-z]{1,2}))?\b")
+_RE_INTUOS_PRO = re.compile(r"\bintuos\s?pro\b(?:\s+\w+){0,1}?\s+(small|medium|large|s|m|l)\b")
+
+
+def _tavolette(t):
+    if "wacom" not in t and "intuos" not in t:
+        return None
+    if re.search(r"\b(cintiq|dtk|dth|dtc|mobilestudio)\b", t):
+        return None                                           # display pesanti: fuori nicchia
+    m = _RE_WACOM.search(t)
+    if m:
+        return f"wacom {m.group(1)}-{m.group(2)}"
+    m = _RE_INTUOS_PRO.search(t)
+    if m:
+        taglia = {"s": "small", "m": "medium", "l": "large"}.get(m.group(1), m.group(1))
+        return f"wacom intuos pro {taglia}"
+    return None
+
+
+_RE_HHKB = re.compile(r"\b(?:hhkb|happy hacking(?: keyboard)?)\b(?:\s+\w+){0,2}?\s*(professional\s*(?:2|hybrid(?:\s*type-?s)?|classic|"
+                      r"jp)|pro\s*2|hybrid(?:\s*type-?s)?|lite\s*2|studio)\b")
+_RE_REALFORCE = re.compile(r"\brealforce\b(?:\s+\w+){0,2}?\s*(r[23][a-z]{0,2}|87u|104u|108u|86u|91udk|23u[a-z]?|gx1)\b")
+_RE_FILCO = re.compile(r"\bfilco\b(?:\s+\w+){0,2}?\s*(majestouch\s*(?:2|3|convertible\s*[23]|minila)?)")
+
+
+def _tastiere_pc(t):
+    layout = " jp" if re.search(r"\b(jp|japan\w*|giappones\w*|japanese)\b", t) else ""
+    m = _RE_HHKB.search(t)
+    if m:
+        return "hhkb " + re.sub(r"\s+", " ", m.group(1)).replace(" jp", "") + layout
+    m = _RE_REALFORCE.search(t)
+    if m:
+        return "realforce " + m.group(1) + layout
+    m = _RE_FILCO.search(t)
+    if m:
+        return "filco " + re.sub(r"\s+", " ", m.group(1)).strip() + layout
+    return None
 
 
 def chiave_codice(titolo):
     """(famiglia, chiave) se il titolo contiene marca + sigla riconoscibili e non e' lotto/kit/ricambio/accessorio.
     Altrimenti None."""
-    t = _norm(titolo)
-    if not t or any(x in t for x in ESCLUDI) or t.startswith(ACCESSORI_INIZIO):
+    t = _RE_SENZA.sub(" ", _norm(titolo)).strip()
+    if not t or any(x in t for x in ESCLUDI) or _RE_ESCLUDI_PAROLE.search(t) or _e_accessorio(t):
+        return None
+    k = _obiettivo(t)
+    if _RE_PER_MARCA.search(t) and not k:                     # "per Garmin" = compatibile; "per Canon" su un obiettivo = attacco
         return None
     corpo = _fotocamera_corpo(t)
     if corpo:                                                 # corpo macchina: ma non kit ne' corpo + ottica
         if _RE_LENTE.search(t) or any(k in t for k in KIT_PAROLE):
             return None
         return "fotocamera", corpo
-    k = _obiettivo(t)
     if k:
         return "obiettivo", k
-    for famiglia, fn in (("calcolatrici", _calcolatrici), ("orologi", _orologi), ("smartwatch", _smartwatch),
+    for famiglia, fn in (("calcolatrici", _calcolatrici), ("orologi", _orologi), ("gps-bici", _gps),
+                         ("smartwatch", _smartwatch), ("minidisc", _minidisc), ("walkman", _walkman),
+                         ("registratori", _registratori), ("fluke", _fluke), ("radio", _radio),
+                         ("tavolette", _tavolette), ("tastiere-pc", _tastiere_pc),
                          ("cuffie", _cuffie), ("action-cam-droni", _actioncam), ("casa", _casa),
                          ("console", _console), ("tastiere-pedali", _musica)):
         k = fn(t)
         if k:
+            if famiglia == "smartwatch" and k.startswith("garmin edge"):
+                famiglia = "gps-bici"                         # ciclocomputer: nicchia a parte (v1.3)
             return famiglia, k
     return None
 
@@ -523,6 +819,22 @@ def salva_annunci(annunci, now, path=None):
     with open(tmp, "w", encoding="utf-8") as f:
         f.write("\n".join(a.riga() for a in tieni) + ("\n" if tieni else ""))
     os.replace(tmp, path)
+
+
+def ricalcola_chiavi(annunci):
+    """Riapplica le regole attuali ai titoli gia' salvati: con regole migliori lo storico si ripulisce subito
+    (es. "Spatola bimby tm6" non e' piu' un Bimby TM6). Ritorna (tolti, cambiati)."""
+    tolti = cambiati = 0
+    for uid in list(annunci):
+        a = annunci[uid]
+        k = chiave_codice(a.titolo)
+        if not k:
+            del annunci[uid]
+            tolti += 1
+        elif (a.famiglia, a.chiave) != k:
+            a.famiglia, a.chiave = k
+            cambiati += 1
+    return tolti, cambiati
 
 
 def registra(annunci, ad, now):
@@ -769,7 +1081,8 @@ def aggrega(annunci, now):
 def salva_prezzi(chiavi, now, path=None):
     path = path or FILE_PREZZI
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    doc = {"versione": 1, "aggiornato": int(now), "sconto_richiesti": SCONTO_RICHIESTI, "chiavi": chiavi}
+    doc = {"versione": 1, "regole": VERSIONE, "aggiornato": int(now), "sconto_richiesti": SCONTO_RICHIESTI,
+           "chiavi": chiavi}
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, sort_keys=True, indent=1)
@@ -777,14 +1090,162 @@ def salva_prezzi(chiavi, now, path=None):
 
 
 # ------------------------------------------------------------------------------
+# Analisi per la scelta delle nicchie (v1.3)
+# ------------------------------------------------------------------------------
+def costo_acquisto(a):
+    """Costo per chi compra: su Vinted si aggiungono protezione acquisti e spedizione (come nello scanner)."""
+    return a.p_first * 1.05 + 0.70 + 4.0 if a.piatt == "Vinted" else a.p_first
+
+
+def e_occasione(a, rif):
+    """True se, al prezzo d'esordio, l'annuncio sarebbe stato un affare secondo le regole dello scanner."""
+    if not rif:
+        return False
+    costo = costo_acquisto(a)
+    netto = rif - SPED_RIVENDITA
+    return costo > 0 and netto - costo >= PROFITTO_AFFARE and (netto - costo) / costo * 100.0 >= MARGINE_AFFARE
+
+
+def ore_online(a, now):
+    """(ore minime certe online, esito) con esito: 'resta' (online almeno ORE_SOPRAVVIVENZA), 'sparito' (uscito prima)
+    oppure None (troppo presto per dirlo). 'first' e' la prima volta che il collector l'ha visto: con una run ogni
+    3 ore, gli annunci spariti prima di essere visti non compaiono affatto (la misura e' ottimista)."""
+    fine_certa = max(a.last, a.ctrl) if a.stato == "A" else a.last
+    ore = max(0.0, (fine_certa - a.first) / 3600.0)
+    if ore >= ORE_SOPRAVVIVENZA:
+        return ore, "resta"
+    if a.stato == "V" and (a.gone - a.first) / 3600.0 < ORE_SOPRAVVIVENZA:
+        return ore, "sparito"
+    if a.stato == "A" and (now - a.first) / 3600.0 < ORE_SOPRAVVIVENZA:
+        return ore, None
+    return ore, None
+
+
+def analisi_nicchie(annunci, chiavi, stat_query, now):
+    """Numeri per decidere quali nicchie tenere (criteri in testa al file) e fasce di prezzo delle occasioni."""
+    if not annunci:
+        return {}, {}, []
+    giorni = max(1.0, min(7.0, (now - min(a.first for a in annunci.values())) / 86400.0))
+    # "nuovi": alla prima run di una query tutti gli annunci gia' online sembrano nuovi (arretrato). Si contano solo
+    # quelli comparsi almeno 4 ore dopo il primo annuncio visto della stessa famiglia.
+    inizio_fam = {}
+    for a in annunci.values():
+        inizio_fam[a.famiglia] = min(inizio_fam.get(a.famiglia, a.first), a.first)
+    ric = {}
+    for (fam, _piatt, _q), (visti, riconosciuti) in stat_query.items():
+        v = ric.setdefault(fam, [0, 0])
+        v[0] += visti
+        v[1] += riconosciuti
+    fam = {}
+    for a in annunci.values():
+        f = fam.setdefault(a.famiglia, {"nuovi": 0, "sotto": 0, "resta": 0, "sparito": 0, "disp": []})
+        if a.first > max(inizio_fam[a.famiglia] + 4 * 3600, now - 7 * 86400):
+            f["nuovi"] += 1
+        k = chiavi.get(a.chiave)
+        if not k or not k["med"] or k["n_attivi"] + k["n_usciti"] < MIN_OSSERVAZIONI_RICHIESTI:
+            continue
+        if SOGLIA_IMPLAUSIBILE * k["med"] <= a.p_first <= SOGLIA_SOTTOPREZZO * k["med"]:
+            f["sotto"] += 1
+            _, esito = ore_online(a, now)
+            if esito:
+                f[esito] += 1
+    for k, v in chiavi.items():
+        if v["med"] and v["n_attivi"] + v["n_usciti"] >= MIN_OSSERVAZIONI_RICHIESTI:
+            f = fam.setdefault(v["famiglia"], {"nuovi": 0, "sotto": 0, "resta": 0, "sparito": 0, "disp": []})
+            f["disp"].append((v["med"] - v["p25"]) / v["med"])
+    tabella = {}
+    for nome, f in fam.items():
+        visti, riconosciuti = ric.get(nome, (0, 0))
+        valutati = f["resta"] + f["sparito"]
+        finestra = (now - max(inizio_fam.get(nome, now) + 4 * 3600, now - 7 * 86400)) / 86400.0
+        tabella[nome] = {
+            "nuovi_sett": f["nuovi"] * 7.0 / finestra if finestra >= 1.0 else None,
+            "pct_ric": (100.0 * riconosciuti / visti) if visti else None,
+            "disp": median(f["disp"]) * 100.0 if f["disp"] else None,
+            "sotto": f["sotto"], "valutati": valutati,
+            "pct_resta": (100.0 * f["resta"] / valutati) if valutati else None,
+        }
+    fasce = {fa: {"n": 0, "resta": 0, "sparito": 0} for fa in FASCE_PREZZO}
+    esempi = []
+    for a in annunci.values():
+        k = chiavi.get(a.chiave)
+        if not k or a.p_first < SOGLIA_IMPLAUSIBILE * k["med"] or not e_occasione(a, k["rif"]):
+            continue
+        fascia = next((fa for fa in FASCE_PREZZO if a.p_first < fa[1] + 1), FASCE_PREZZO[-1])
+        ore, esito = ore_online(a, now)
+        fasce[fascia]["n"] += 1
+        if esito:
+            fasce[fascia][esito] += 1
+        esempi.append((a.first, a, k["rif"], ore, esito))
+    for fa in fasce.values():
+        fa["sett"] = fa["n"] * 7.0 / giorni
+    esempi.sort(key=lambda x: x[0], reverse=True)
+    return tabella, fasce, esempi[:20]
+
+
+def giudizio_nicchia(r):
+    if r["valutati"] < 5 or r["nuovi_sett"] is None:
+        return "pochi dati"
+    motivi = []
+    if r["nuovi_sett"] is not None and r["nuovi_sett"] < MIN_ANNUNCI_SETTIMANA:
+        motivi.append("pochi annunci")
+    if r["pct_ric"] is not None and r["pct_ric"] < MIN_RICONOSCIMENTO * 100:
+        motivi.append("sigle poco riconosciute")
+    if r["pct_resta"] is not None and r["pct_resta"] < 50:
+        motivi.append("i sottoprezzati spariscono presto")
+    return "adatta" if not motivi else "no: " + ", ".join(motivi)
+
+
+def _fmt(x, fmt="{:.0f}", vuoto="-"):
+    return vuoto if x is None else fmt.format(x)
+
+
+def righe_analisi(annunci, chiavi, stat_query, now):
+    tabella, fasce, esempi = analisi_nicchie(annunci, chiavi, stat_query, now)
+    righe = ["## Scelta delle nicchie", "",
+             f"Criteri: almeno {MIN_ANNUNCI_SETTIMANA} annunci riconosciuti nuovi a settimana, almeno "
+             f"{MIN_RICONOSCIMENTO * 100:.0f}% di titoli riconosciuti, e la maggioranza dei sottoprezzati (prezzo <= "
+             f"{SOGLIA_SOTTOPREZZO * 100:.0f}% della mediana della sigla) ancora online dopo {ORE_SOPRAVVIVENZA} ore. "
+             "Servono almeno 5 sottoprezzati con esito noto, altrimenti 'pochi dati'.", "",
+             "| nicchia | nuovi/settimana | % riconosciuti (ultima run) | dispersione prezzi | sottoprezzati | "
+             f"con esito | online >= {ORE_SOPRAVVIVENZA}h | giudizio |", "|---|---|---|---|---|---|---|---|"]
+    for nome, r in sorted(tabella.items(), key=lambda kv: -(kv[1]["nuovi_sett"] or 0)):
+        righe.append(f"| {nome} | {_fmt(r['nuovi_sett'])} | {_fmt(r['pct_ric'], '{:.0f}%')} | {_fmt(r['disp'], '{:.0f}%')} | "
+                     f"{r['sotto']} | {r['valutati']} | {_fmt(r['pct_resta'], '{:.0f}%')} | {giudizio_nicchia(r)} |")
+    righe += ["", "Nuovi/settimana: '-' finche' non c'e' almeno un giorno di dati dopo la prima run della nicchia.",
+              "Dispersione = quanto il 25° percentile sta sotto la mediana (piu' e' alta, piu' prezzi \"sbagliati\").",
+              "", "## Occasioni per fascia di prezzo d'acquisto", "",
+              f"Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le regole dello scanner "
+              f"(margine >= {MARGINE_AFFARE:.0f}%, profitto >= {PROFITTO_AFFARE:.0f} euro sul riferimento della sigla, "
+              f"spedizione {SPED_RIVENDITA:.0f} euro). Sono prezzi RICHIESTI: servono a confrontare le fasce, non a contare "
+              "guadagni sicuri.", "",
+              f"| fascia | occasioni | a settimana | con esito | online >= {ORE_SOPRAVVIVENZA}h |", "|---|---|---|---|---|"]
+    for (lo, hi), f in fasce.items():
+        nome = f"{lo}-{hi} euro" if hi < 100000 else f"oltre {lo - 1} euro"
+        valutati = f["resta"] + f["sparito"]
+        righe.append(f"| {nome} | {f['n']} | {f['sett']:.1f} | {valutati} | "
+                     f"{_fmt(100.0 * f['resta'] / valutati if valutati else None, '{:.0f}%')} |")
+    righe += ["", "### Ultime occasioni (controllo a occhio: sono vere?)", "",
+              "| piattaforma | sigla | prezzo | riferimento | ore online | titolo |", "|---|---|---|---|---|---|"]
+    for _, a, rif, ore, esito in esempi:
+        stato = f"{ore:.0f}" + (" (sparito)" if a.stato == "V" else "")
+        righe.append(f"| {a.piatt} | {a.chiave} | {a.p_first:.0f} | {rif:.0f} | {stato} | {_p(a.titolo)[:60]} |")
+    if not esempi:
+        righe.append("| - | - | - | - | - | nessuna |")
+    return righe + [""]
+
+
+# ------------------------------------------------------------------------------
 # Report
 # ------------------------------------------------------------------------------
-def scrivi_report(stat_query, chiavi, diag, non_riconosciuti, now, path=None):
+def scrivi_report(stat_query, chiavi, diag, non_riconosciuti, now, path=None, annunci=None):
     path = path or FILE_REPORT
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     ts = datetime.fromtimestamp(now, timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    righe = [f"# Report mercato ({VERSIONE}) - {ts}", "",
-             "## Riconoscimento per nicchia (ultima run)", "",
+    righe = [f"# Report mercato ({VERSIONE}) - {ts}", ""]
+    if annunci:
+        righe += righe_analisi(annunci, chiavi, stat_query, now)
+    righe += ["## Riconoscimento per nicchia (ultima run)", "",
              "| nicchia | annunci visti | riconosciuti | % | adatta? |", "|---|---|---|---|---|"]
     per_nicchia = {}
     for (famiglia, _piatt, _q), (visti, riconosciuti) in stat_query.items():
@@ -833,7 +1294,9 @@ def raccogli(annunci, now, scaduto, pausa, scarica_s=None, scarica_v=None):
     stat_query, visti_run, non_ric, diag = {}, set(), [], {}
     subito_ok, vinted_ok = True, True
     errori_di_fila = {"Subito": 0, "Vinted": 0}
-    for famiglia, q_subito, q_vinted in NICCHIE:
+    # a rotazione: se il tempo finisce, a restare senza dati non sono sempre le ultime nicchie dell'elenco
+    inizio = int(now // (3 * 3600)) % len(NICCHIE)
+    for famiglia, q_subito, q_vinted in NICCHIE[inizio:] + NICCHIE[:inizio]:
         for piatt, queries, fn, pagine in (("Subito", q_subito, scarica_s, PAGINE_SUBITO),
                                            ("Vinted", q_vinted, scarica_v, PAGINE_VINTED)):
             for q in queries:
@@ -877,6 +1340,7 @@ def main():
     t0 = time.time()
     now = t0
     scaduto = lambda: (time.time() - t0) > TEMPO_MAX_SEC
+    scaduto_raccolta = lambda: (time.time() - t0) > TEMPO_MAX_SEC - RISERVA_CONTROLLI_SEC
     pausa = lambda: time.sleep(random.uniform(PAUSA_MIN, PAUSA_MAX))
     print(f"{VERSIONE} | {datetime.now(timezone.utc).strftime('%d/%m %H:%M UTC')}", flush=True)
     if cffi_requests is None or BeautifulSoup is None:
@@ -884,14 +1348,17 @@ def main():
         return 1
     annunci = carica_annunci()
     n0 = len(annunci)
-    stat_query, visti_run, non_ric, diag = raccogli(annunci, now, scaduto, pausa)
+    tolti, cambiati = ricalcola_chiavi(annunci)
+    print(f"Regole {VERSIONE}: {tolti} annunci gia' salvati ora esclusi (accessori, giochi, lotti...), "
+          f"{cambiati} con chiave aggiornata", flush=True)
+    stat_query, visti_run, non_ric, diag = raccogli(annunci, now, scaduto_raccolta, pausa)
     controlla_scomparsi(annunci, visti_run, now, diag, scaduto=scaduto, pausa=pausa)
     chiavi = aggrega(annunci, now)
     salva_annunci(annunci, now)
     salva_prezzi(chiavi, now)
     campione = random.sample(non_ric, min(25, len(non_ric))) if non_ric else []
     aggiorna_non_riconosciuti(campione)
-    scrivi_report(stat_query, chiavi, diag, campione, now)
+    scrivi_report(stat_query, chiavi, diag, campione, now, annunci=annunci)
     print(f"Fatto in {time.time() - t0:.0f}s | annunci tracciati: {n0} -> {len(annunci)} | chiavi esportate: {len(chiavi)} | "
           f"controlli: {sum(v for k, v in diag.items() if k.startswith('controllo_'))}", flush=True)
     return 0
