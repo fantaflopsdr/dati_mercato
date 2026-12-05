@@ -1,0 +1,41 @@
+name: Raccolta mercato
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mercato
+  cancel-in-progress: false
+
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installa dipendenze
+        run: pip install curl_cffi beautifulsoup4
+
+      - name: Raccogli prezzi
+        run: python mercato.py
+
+      - name: Salva i dati
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dati/
+          git commit -m "Aggiorna dati mercato" || exit 0
+          git pull --rebase -X theirs || true
+          git push
