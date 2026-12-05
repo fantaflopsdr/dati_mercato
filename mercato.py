@@ -44,7 +44,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.1"
+VERSIONE = "mercato v1.2"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -90,8 +90,8 @@ NICCHIE = [
                   ["obiettivo canon", "obiettivo nikon", "obiettivo sigma", "obiettivo 50mm"]),
     ("tastiere-pedali", ["pedale boss", "roland tastiera", "yamaha psr", "yamaha digital piano"],
                         ["pedale boss", "roland tastiera", "yamaha tastiera"]),
-    ("cuffie", ["sony wh-1000xm", "bose quietcomfort", "sennheiser hd", "beyerdynamic dt"],
-               ["sony wh-1000xm", "bose quietcomfort", "sennheiser"]),
+    ("cuffie", ["cuffie sony wh", "bose quietcomfort", "sennheiser hd", "beyerdynamic dt"],
+               ["cuffie sony", "bose quietcomfort", "sennheiser"]),
     ("action-cam-droni", ["gopro hero", "dji mavic", "dji mini", "dji osmo"],
                          ["gopro hero", "dji"]),
     ("casa", ["dyson v8", "dyson v10", "dyson v11", "bimby tm5", "bimby tm6", "roomba", "folletto vk"],
@@ -164,7 +164,7 @@ def _smartwatch(t):
             linea = m.group("linea")
             if linea in _GARMIN_SERVE_MARCA.split("|") and "garmin" not in t:
                 continue
-            mod = re.sub(r"\s+", " ", m.group("mod"))
+            mod = re.sub(r"\s+", " ", m.group("mod")).strip()
             var = m.group("var")
             var = {"mkii": "mk2"}.get(var, var)
             return f"garmin {linea} {mod}" + (f" {var}" if var else "")
@@ -185,8 +185,8 @@ _RE_CANON = re.compile(
 )
 _RE_NIKON = re.compile(r"\b(d(?:\d{2,4}[a-z]?|[1-6][sxh]?)|(?<!nikkor )z\s?\d{1,2}[a-z]?(?!\s*mm)|df)\b(?:\s*(?P<mk>ii|iii|2|3))?")
 _RE_SONY = re.compile(
-    r"\b(?:alpha\s*|alfa\s*)?(a\d{4}|a7[rsc]?|a9|a1|zv-?e?\d{1,2}|rx\d{2,3}[a-z]*|nex-?\d{1,2}[a-z]?)\b"
-    r"(?:\s*(?P<mk>iv|iii|ii|[2-4]))?"
+    r"\b(a\d{4}|a7(?:\s?[rsc])?|a9|a1|zv-?e?\d{1,2}|rx\d{2,3}[a-z]*|nex-?\d{1,2}[a-z]?)"
+    r"(?:\s*(?P<mk>iv|iii|ii|[2-4]))?(?![a-z0-9])"
 )
 _RE_FUJI = re.compile(r"\b(x-?(?:t|e|h|s|pro|a|m)\d{1,2}[a-z]?|x100[a-z]?)\b")
 _RE_LUMIX = re.compile(r"\blumix\b(?:\s+\w+){0,2}?\s+(g[hx]?\d{1,2}[a-z]?|lx\d{1,2}|tz\d{2,3}|fz\d{2,4}|s\d[a-z]?)\b")
@@ -205,9 +205,10 @@ def _fotocamera_corpo(t):
         if m:
             return "nikon " + re.sub(r"\s+", "", m.group(1)) + _gen(m.group("mk"))
     if "sony" in t:
-        m = _RE_SONY.search(t)
+        ts = re.sub(r"\b(?:alpha|alfa)\s*(?=\d)", "a", t)          # "alpha 7 iii" -> "a7 iii"
+        m = _RE_SONY.search(ts)
         if m:
-            return "sony " + m.group(1).replace("-", "") + _gen(m.group("mk"))
+            return "sony " + re.sub(r"[-\s]", "", m.group(1)) + _gen(m.group("mk"))
     if "fuji" in t:
         m = _RE_FUJI.search(t)
         if m:
@@ -242,7 +243,8 @@ def _obiettivo(t):
         return None
     resto = t[m_f.end() - 2:]                               # parte dopo "mm"
     m_a = (re.search(r"\bf\s*/?\s*(\d(?:[.,]\d)?)(?:\s*-\s*(\d(?:[.,]\d)?))?\s*([gde])?\b", resto)
-           or re.search(r"\s(\d[.,]\d)(?:\s*-\s*(\d[.,]\d))?\s*([gde])?\b", resto))      # "f/1.8", "f4" oppure "1.8"
+           or re.search(r"\s(\d[.,]\d)(?:\s*-\s*(\d[.,]\d))?\s*([gde])?\b", resto)      # "f/1.8", "f4" oppure "1.8"
+           or re.search(r"(?<!\d)1\s?:\s?(\d(?:[.,]\d)?)(?:\s*-\s*(\d(?:[.,]\d)?))?\s*([gde])?\b", resto))  # "1:1.8D"
     if not m_a:
         return None
     apertura = m_a.group(1).replace(",", ".")
@@ -259,7 +261,7 @@ def _obiettivo(t):
 # --- tastiere e pedali --------------------------------------------------------
 _RE_BOSS = re.compile(r"\bboss\b(?:\s+\w+){0,3}?\s+([a-z]{2,3}-\d{1,4}[a-z]{0,2})\b")
 _RE_ROLAND = re.compile(r"\broland\b(?:\s+\w+){0,3}?\s+([a-z]{1,5}-\d{1,4}[a-z]{0,2}|juno-?(?:ds|di|gi|g))\b")
-_RE_YAMAHA = re.compile(r"\byamaha\b(?:\s+\w+){0,3}?\s+(psr-?[a-z]?\d{2,4}[a-z]?|dgx-?\d{3}|p-?\d{2,3}[a-z]?|ypg-?\d{3}|"
+_RE_YAMAHA = re.compile(r"\byamaha\b(?:\s+\w+){0,3}?\s+(psr[-\s]?[a-z]?\d{2,4}[a-z]?|dgx-?\d{3}|p-?\d{2,3}[a-z]?|ypg-?\d{3}|"
                         r"mx\d{2}|ez-?\d{3})\b")
 
 
@@ -267,7 +269,7 @@ def _musica(t):
     for marca, rx in (("boss", _RE_BOSS), ("roland", _RE_ROLAND), ("yamaha", _RE_YAMAHA)):
         m = rx.search(t)
         if m:
-            return f"{marca} {m.group(1)}"
+            return f"{marca} {m.group(1).replace(' ', '-')}"
     return None
 
 
@@ -304,7 +306,7 @@ _RE_GOPRO = re.compile(r"\bgopro\b(?:\s+\w+){0,2}?\s*hero\s*-?\s*(\d{1,2})(?:\s*
 _RE_GOPRO2 = re.compile(r"\bgopro\b(?:\s+\w+){0,2}?\s*hero\s*(black|silver|white|session)\s*(\d{1,2})?")
 _RE_DJI = re.compile(
     r"\bdji\b(?:\s+\w+){0,2}?\s*(mavic\s*(?:mini\s*[23]?|air\s*2s?|2\s*(?:pro|zoom)|3|pro)|"
-    r"mini\s*(?:se|2|3|4)(?:\s*pro)?|air\s*(?:2s?|3)|osmo\s*(?:action\s*[2345]?|pocket\s*[23]?|mobile\s*\d)|"
+    r"mini\s*(?:se|2|3|4)(?:\s*pro)?|air\s*(?:2s?|3)|osmo\s*(?:action\s*[2345]?|pocket\s*[23]?|mobile\s*\d|360)|"
     r"tello|spark|phantom\s*\d(?:\s*pro)?|avata|neo)\b")
 
 
@@ -322,7 +324,7 @@ def _actioncam(t):
 
 
 # --- casa ---------------------------------------------------------------------
-_RE_DYSON = re.compile(r"\bdyson\b(?:\s+\w+){0,2}?\s*(v\s?(?:6|7|8|10|11|12|15)|sv\s?\d{2}|dc\s?\d{2}|airwrap|supersonic|"
+_RE_DYSON = re.compile(r"\bdyson\b(?:\s+\w+){0,2}?\s*(v\s?(?:[5-9]|1[0-9])|sv\s?\d{2}|dc\s?\d{2}|airwrap|supersonic|"
                        r"corrale|hp0\d|am\d{2})\b(?:\s+(absolute|animal|motorhead|slim|detect|fluffy|origin))?")
 _RE_BIMBY = re.compile(r"\b(?:bimby|thermomix|vorwerk)\b(?:\s+\w+){0,2}?\s*(tm\s?(?:31|5|6|7)|friend)\b")
 _RE_ROOMBA = re.compile(r"\broomba\b(?:\s+\w+){0,2}?\s*([ijse]\d{1,2}\+?|\d{3})(?![a-z0-9])")
@@ -348,8 +350,8 @@ def _casa(t):
 # --- orologi ------------------------------------------------------------------
 _RE_GSHOCK = re.compile(r"\bg[- ]?shock\b(?:\s+\w+){0,2}?\s*([a-z]{1,3}-?\d{3,5}[a-z0-9]{0,4})\b")
 _RE_CASIO_W = re.compile(r"\bcasio\b(?:\s+\w+){0,3}?\s+(f-?91w|a\d{3}w?|ae-?\d{4}|mtp-?\d{3,4}|ltp-?\d{3,4}|efr-?\d{3,4}|"
-                         r"efv-?\d{3,4}|mdv-?\d{3}|w-?\d{2,3})\b")
-_RE_SEIKO = re.compile(r"\bseiko\b(?:\s+\w+){0,3}?\s+(skx\d{3}[a-z]?|snk\d{3}[a-z]?|srpd?\d{2,3}[a-z]?|srp[a-z]\d{2}|"
+                         r"efv-?\d{3,4}|eqb-?\d{3,4}|ecb-?\d{3,4}|efs-?s?\d{3,4}|efb-?\d{3,4}|mdv-?\d{3}|w-?\d{2,3})\b")
+_RE_SEIKO = re.compile(r"\bseiko\b(?:\s+\w+){0,5}?\s+(skx\d{3}[a-z]?|snk\d{3}[a-z]?|srpd?\d{2,3}[a-z]?|srp[a-z]\d{2}[a-z0-9]{0,2}|"
                        r"sarb\d{3}|snxs\d{2}|sbdc\d{3}|ssc\d{3})\b")
 
 
@@ -380,12 +382,21 @@ _CONSOLE = [
 ]
 
 
+_RE_PREFISSO_CONSOLE = re.compile(r"^(?:(?:console|consolle|sony|microsoft|nintendo|usata|usato|originale|vendo)\s+)+")
+
+
 def _console(t):
     if re.search(r"\b(giochi|gioco|games|videogiochi|bundle|controller|joypad|joystick)\b", t):
         return None                                           # console con giochi/accessori: prezzo non confrontabile
+    pre = _RE_PREFISSO_CONSOLE.match(t)
+    n_pre = pre.end() if pre else 0
+    ha_console = re.search(r"\bconsol+e?\b", t) is not None
     for rx, prefisso in _CONSOLE:
         m = re.search(rx, t)
         if not m:
+            continue
+        # "FIFA 23 PS4", "Mario Kart Nintendo Switch" sono GIOCHI: la console deve aprire il titolo o dirsi "console"
+        if not ha_console and m.start() > n_pre + 2:
             continue
         g = [x for x in m.groups() if x]
         if prefisso == "playstation":
@@ -404,7 +415,7 @@ def _console(t):
 _RE_HP = re.compile(r"\b(?:hp|hewlett packard)\b(?:\s+\w+){0,2}?\s*-?\s*(12c|15c|16c|10bii\+?|17bii\+?|19bii|35s|42s|"
                     r"48g[x+]?|48s[x]?|49g\+?|50g|41c[vx]?|28[cs]|32sii|33s|30b|prime)\b")
 _RE_TI = re.compile(r"\b(?:texas instruments|texas|ti)[- ]?(?:\s*)(83(?:\s*plus)?(?:\s*ce)?|84(?:\s*plus)?(?:\s*ce)?|89"
-                    r"(?:\s*titanium)?|92(?:\s*plus)?|nspire(?:\s*cx)?(?:\s*cas)?(?:\s*ii)?)\b")
+                    r"(?:\s*titanium)?|30x(?:\s*ii[bs])?|36x(?:\s*pro)?|92(?:\s*plus)?|nspire(?:\s*cx)?(?:\s*cas)?(?:\s*ii)?)\b")
 _RE_CASIO_C = re.compile(r"\bcasio\b(?:\s+\w+){0,2}?\s+(fx-?\d{3,4}[a-z]{0,6}|fx-?cg\d{2}|classpad\s?\d*)\b")
 
 
