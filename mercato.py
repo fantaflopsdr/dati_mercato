@@ -44,7 +44,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.3"
+VERSIONE = "mercato v1.3.2"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -109,14 +109,14 @@ NICCHIE = [
     ("console", ["playstation 4 slim", "playstation 2 slim", "nintendo switch", "nintendo 3ds", "game boy advance",
                  "nintendo ds lite", "xbox 360", "psp"],
                 ["playstation 4", "nintendo switch", "game boy", "nintendo ds", "psp"]),
-    ("calcolatrici", ["hp 48", "hp 50g", "hp 41", "hp 15c", "calcolatrice ti 84", "ti-nspire", "casio fx"],
+    ("calcolatrici", ["calcolatrice hp 48", "hp 50g", "hp 41cv", "hp 15c", "calcolatrice ti 84", "ti-nspire", "casio fx"],
                      ["calcolatrice hp", "calcolatrice texas", "calcolatrice casio", "taschenrechner hp"]),
     # v1.3: nicchie candidate (ricerca di mercato): in prova per 2 settimane
     ("minidisc", ["minidisc sony", "walkman minidisc"],
                  ["minidisc sony", "baladeur minidisc"]),
     ("walkman", ["walkman sony", "discman sony"],
                 ["walkman sony", "discman"]),
-    ("registratori", ["registratore zoom", "zoom h4n", "tascam dr"],
+    ("registratori", ["zoom h4n", "zoom h5", "zoom h1n", "tascam dr"],
                      ["zoom h4n", "tascam"]),
     ("fluke", ["fluke", "multimetro fluke"],
               ["fluke"]),
@@ -253,7 +253,10 @@ _RE_SUUNTO = re.compile(r"\bsuunto\b(?:\s+\w+){0,2}?\s+(ambit\s*\d?|spartan\s*(?
                         r"7|5|3|core|traverse|vertical)\b")
 
 
-_RE_GARMIN_GPS = re.compile(r"\b(etrex|gpsmap|oregon|montana)\s*-?\s*(\d{2,3}[a-z]{0,3}|touch\s*\d{2})\b")
+_RE_GARMIN_GPS = re.compile(r"\b(etrex|gpsmap|oregon|montana)\s*-?\s*(\d{2,3}[a-z]{0,3}|touch\s*\d{2}|"
+                            r"(?:legend|vista|summit|venture)\s*(?:hcx|hc|cx|h)?)\b")
+_RE_EDGE_EXPLORE = re.compile(r"\bedge\s*-?\s*(explore)r?\s*(2)?\b")
+_RE_EPIX = re.compile(r"\bepix\s*(pro)?\s*(?:\(?\s*gen(?:eration|erazione)?\.?\s*(\d)\s*\)?|(\d)(?:\s*gen\w*)?)?(?:\s*(sapphire))?")
 
 
 def _gps(t):
@@ -268,6 +271,15 @@ def _gps(t):
 
 
 def _smartwatch(t):
+    if "garmin" in t:
+        m = _RE_EDGE_EXPLORE.search(t)
+        if m:
+            return "garmin edge explore" + (" 2" if m.group(2) else "")
+        m = _RE_EPIX.search(t)
+        if m and (m.group(2) or m.group(3) or m.group(1)):
+            gen = m.group(2) or m.group(3) or ""
+            return "garmin epix" + (" pro" if m.group(1) else "") + (f" {gen}" if gen else "") + \
+                (" sapphire" if m.group(4) else "")
     if "garmin" in t or re.search(r"\b(" + _GARMIN_UNICHE + r")\b", t):
         for m in _RE_GARMIN.finditer(t):
             linea = m.group("linea")
@@ -292,13 +304,17 @@ _RE_CANON = re.compile(
     r"(?P<m>\d{1,2}d[sx]?|\d{3,4}d|(?:r\d{1,2}[a-z]?|r)(?![a-z0-9])|m\d{1,2}(?![a-z0-9])|1d[xs]?)"
     r"(?:\s*mark\s*(?P<mk>iv|iii|ii|i|[1-5]))?"
 )
+_RE_EOS_PELLICOLA = re.compile(r"\beos\s*-?\s*(\d{1,4})\s?(n|v|qd|e|ix)?(?![a-z0-9])")      # EOS 500N, 10 QD, 300V
+_RE_POWERSHOT = re.compile(r"\bpowershot\b\s*(g\s?\d{1,2}\s?x?(?:\s*mark\s*(?:iii|ii|iv|[2-4]))?|sx\s?\d{2,3}\s?(?:hs|is)?|"
+                           r"s\d{2,3}|ixus\s?\d{2,3})")
+_RE_COOLPIX = re.compile(r"\bcoolpix\b\s*([a-z]{1,2}\s?\d{2,4}[a-z]?)\b")
 _RE_NIKON = re.compile(r"\b(d(?:\d{2,4}[a-z]?|[1-6][sxh]?)|(?<!nikkor )z\s?\d{1,2}[a-z]?(?!\s*mm)|df)\b(?:\s*(?P<mk>ii|iii|2|3))?")
 _RE_SONY = re.compile(
-    r"\b(a\d{4}|a7(?:\s?[rsc])?|a9|a1|zv-?e?\d{1,2}|rx\d{2,3}[a-z]*|nex-?\d{1,2}[a-z]?)"
+    r"\b(a\d{4}|a[2-9]\d0|a7(?:\s?[rsc])?|a9|a1|zv-?e?\d{1,2}|rx\d{2,3}[a-z]*|nex-?\d{1,2}[a-z]?)"
     r"(?:\s*(?P<mk>iv|iii|ii|[2-4]))?(?![a-z0-9])"
 )
 _RE_FUJI = re.compile(r"\b(x-?(?:t|e|h|s|pro|a|m)\d{1,2}[a-z]?|x100[a-z]?)\b")
-_RE_LUMIX = re.compile(r"\blumix\b(?:\s+\w+){0,2}?\s+(g[hx]?\d{1,2}[a-z]?|lx\d{1,2}|tz\d{2,3}|fz\d{2,4}|s\d[a-z]?)\b")
+_RE_LUMIX = re.compile(r"\blumix\b(?:\s+\w+){0,2}?\s+(?:dmc|dc)?-?\s?(g[hx]?\d{1,2}[a-z]?|lx\d{1,2}|tz\d{2,3}|fz\d{2,4}(?:\s?ii)?|s\d[a-z]?)\b")
 _RE_LENTE = re.compile(r"\b\d{2,3}\s*(?:-\s*\d{2,3})?\s*mm\b")
 
 
@@ -309,7 +325,16 @@ def _fotocamera_corpo(t):
         if m:
             mod = re.sub(r"\s+", "", m.group("m"))
             return "canon eos " + mod + _mark(m.group("mk"))
+        m = _RE_EOS_PELLICOLA.search(t)
+        if m:
+            return "canon eos " + m.group(1) + (m.group(2) or "")
+        m = _RE_POWERSHOT.search(t)
+        if m:
+            return "canon powershot " + re.sub(r"\s+", "", m.group(1))
     if "nikon" in t:
+        m = _RE_COOLPIX.search(t)
+        if m:
+            return "nikon coolpix " + re.sub(r"\s+", "", m.group(1))
         m = _RE_NIKON.search(t)
         if m:
             return "nikon " + re.sub(r"\s+", "", m.group(1)) + _gen(m.group("mk"))
@@ -338,10 +363,15 @@ _MARCHE_OTTICHE = {
     "tokina": "tokina", "pentax": "pentax", "olympus": "olympus", "samyang": "samyang", "zeiss": "zeiss",
     "fujinon": "fujifilm", "fujifilm": "fujifilm", "panasonic": "panasonic", "voigtlander": "voigtlander",
     "yongnuo": "yongnuo", "takumar": "takumar", "minolta": "minolta", "rokkor": "minolta", "helios": "helios",
+    "industar": "industar", "jupiter": "jupiter", "yashica": "yashica", "yashinon": "yashica", "ttartisan": "ttartisan",
+    "7artisans": "7artisans", "viltrox": "viltrox", "laowa": "laowa",
 }
-_MARCHE_VINTAGE = ("takumar", "minolta", "helios")
+_MARCHE_VINTAGE = ("takumar", "minolta", "helios", "industar", "jupiter", "yashica")
+_RE_HELIOS = re.compile(r"\bhelios\s*-?\s*(44|40|81|77)\s*-?\s*(m)?\s*-?\s*(\d)?(?![\d])")
+_RE_ZOOM_SENZA_MM = re.compile(r"\b(\d{1,3})\s*-\s*(\d{2,3})\s+f\s*(\d(?:[.,]\d)?)(?:\s*-\s*(\d(?:[.,]\d)?))?\b")
+_RE_TSTOP = re.compile(r"\bt\s*(\d(?:[.,]\d)?)\b")
 # incisione sulla ghiera "1:1.4/50" oppure "50 1.4" senza "mm" (solo per le marche vintage)
-_RE_INCISIONE = re.compile(r"(?<!\d)1\s?:\s?(\d(?:[.,]\d)?)\s*/?\s*(\d{2,3})\b")    # "/" diventa spazio in _norm
+_RE_INCISIONE = re.compile(r"(?<!\d)1\s?:\s?(\d(?:[.,]\d)?)\s*/?\s*(\d{2,3})(?=\s?mm\b|\b)")    # "/" diventa spazio in _norm
 _RE_FOCALE_NUDA = re.compile(r"\b(\d{2,3})\s*(?:mm)?\s+f?\s*/?\s*(\d[.,]\d)\b")
 _RE_FOCALE = re.compile(r"\b(\d{2,3})(?:\s*-\s*(\d{2,3}))?\s*mm\b")
 _ATTACCHI = ("ef-s", "ef-m", "ef", "rf-s", "rf", "af-s", "af-p", "af-d", "af", "fe", "m42", "fd", "mft", "e-mount")
@@ -393,15 +423,39 @@ def _obiettivo(t):
     marca = _marca_ottica(t)
     if not marca:
         return None
+    k = _obiettivo_misure(t, marca)
+    if k or marca != "helios":
+        return k
+    m = _RE_HELIOS.search(t)                                  # "Helios-44M-4 2/58": la sigla dice focale e apertura
+    if m and m.group(1) in _HELIOS:
+        attacco = "m42" if re.search(r"\bm42\b", t) else ""
+        return f"obiettivo helios {_HELIOS[m.group(1)]}" + (f" {attacco}" if attacco else "")
+    return None
+
+
+_HELIOS = {"44": "58mm f2", "40": "85mm f1.5", "81": "50mm f2", "77": "50mm f1.8"}
+
+
+def _obiettivo_misure(t, marca):
     m_f = _RE_FOCALE.search(t)
     if not m_f:
+        m_z = _RE_ZOOM_SENZA_MM.search(t)                     # "XF 16-50 f/2.8-4.8" senza "mm"
+        if m_z:
+            ap = m_z.group(3).replace(",", ".") + (("-" + m_z.group(4).replace(",", ".")) if m_z.group(4) else "")
+            attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + r"(?![a-z0-9])", t)), "")
+            return f"obiettivo {marca} {m_z.group(1)}-{m_z.group(2)}mm f{ap}" + (f" {attacco}" if attacco else "")
         return _obiettivo_vintage(t, marca) if marca in _MARCHE_VINTAGE else None
     resto = t[m_f.end() - 2:]                               # parte dopo "mm"
     m_a = (re.search(r"\bf\s*/?\s*(\d(?:[.,]\d)?)(?:\s*-\s*(\d(?:[.,]\d)?))?\s*([gde])?\b", resto)
            or re.search(r"\s(\d[.,]\d)(?:\s*-\s*(\d[.,]\d))?\s*([gde])?\b", resto)      # "f/1.8", "f4" oppure "1.8"
            or re.search(r"(?<!\d)1\s?:\s?(\d(?:[.,]\d)?)(?:\s*-\s*(\d(?:[.,]\d)?))?\s*([gde])?\b", resto))  # "1:1.8D"
     if not m_a:
-        return None
+        m_t = _RE_TSTOP.search(resto)                        # obiettivi cine: "35mm T1.5"
+        if m_t and 0.95 <= float(m_t.group(1).replace(",", ".")) <= 8:
+            attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + r"(?![a-z0-9])", t)), "")
+            return f"obiettivo {marca} {m_f.group(1)}mm t{m_t.group(1).replace(',', '.')}" + \
+                (f" {attacco}" if attacco else "")
+        return _obiettivo_vintage(t, marca) if marca in _MARCHE_VINTAGE else None   # "1:3.5/28mm"
     apertura = m_a.group(1).replace(",", ".")
     if float(apertura) < 0.95 or float(apertura) > 8:
         return None
@@ -415,32 +469,55 @@ def _obiettivo(t):
 
 
 # --- tastiere e pedali --------------------------------------------------------
-_RE_BOSS = re.compile(r"\bboss\b(?:\s+\w+){0,3}?\s+([a-z]{2,3}-\d{1,4}[a-z]{0,2})\b")
-_RE_ROLAND = re.compile(r"\broland\b(?:\s+\w+){0,3}?\s+([a-z]{1,5}-\d{1,4}[a-z]{0,2}|juno-?(?:ds|di|gi|g))\b")
+_RE_BOSS = re.compile(r"\bboss\b(?:\s+\w+){0,3}?\s+([a-z]{2,3})\s?-?\s?(\d{1,4})(?:-?([a-z]{1,2})|\s?-\s?([a-z]{1,2})|\s([a-z]))?(?![\w])")
+_RE_ROLAND = re.compile(r"\broland\b(?:\s+\w+){0,3}?\s+(?:(jd)\s?-?\s?(xi)|(juno)\s?-?\s?(ds|di|gi|g|x)|(go)\s?:?\s?(piano)|"
+                        r"([a-z]{1,5})\s?-?\s?(\d{1,4}[a-z]{0,2})(?:\s(sx|nx|gx))?)(?![\w])")
 _RE_YAMAHA = re.compile(r"\byamaha\b(?:\s+\w+){0,3}?\s+(psr[-\s]?[a-z]?\d{2,4}[a-z]?|dgx-?\d{3}|p-?\d{2,3}[a-z]?|ypg-?\d{3}|"
-                        r"mx\d{2}|ez-?\d{3})\b")
+                        r"mx\d{2}|ez-?\d{3}|np-?\d{2}[a-z]?)\b")
 
 
 def _musica(t):
-    for marca, rx in (("boss", _RE_BOSS), ("roland", _RE_ROLAND), ("yamaha", _RE_YAMAHA)):
-        m = rx.search(t)
+    if "hugo boss" not in t:
+        m = _RE_BOSS.search(t)
         if m:
-            return f"{marca} {m.group(1).replace(' ', '-')}"
+            suff = m.group(3) or m.group(4) or m.group(5) or ""
+            return f"boss {m.group(1)}-{m.group(2)}{suff}"          # "PH 1 R" e "PH-1R" -> boss ph-1r
+    m = _RE_ROLAND.search(t)
+    if m:
+        g = [x for x in m.groups() if x]
+        return "roland " + "-".join(g[:2]) + (f"{g[2]}" if len(g) > 2 else "")
+    m = _RE_YAMAHA.search(t)
+    if m:
+        return f"yamaha {m.group(1).replace(' ', '-')}"
     return None
 
 
 # --- cuffie -------------------------------------------------------------------
-_RE_SONY_CUFFIE = re.compile(r"\bsony\b(?:\s+\w+){0,2}?\s+(wh|wf)-?\s?(1000x[mx]\d|ch\d{2,3}[a-z]?|xb\d{2,3}[a-z]?|c\d{3})\b")
+_RE_SONY_CUFFIE = re.compile(r"\bsony\b(?:\s+\w+){0,2}?\s+(wh|wf)-?\s?(1000x[mx]\d|ch\d{2,3}[a-z]?|xb\d{2,3}[a-z]?|c\d{3}|"
+                             r"ult\s?\d{3}n?|ls\d{3}n?)\b")
+_RE_SONY_NOMI = re.compile(r"\b(ult\s?-?\s?wear|linkbuds(?:\s*(?:s|fit|open))?)\b")
+_RE_BOSE_NUOVE = re.compile(r"\b(?:quiet\s?comfort|qc)\s?(ultra|se|earbuds)\b")
 _RE_BOSE = re.compile(r"\bbose\b(?:\s+\w+){0,3}?\s+(?:(?:quiet\s?comfort|qc)\s?(\d{2})\s*(ii|2)?|(nc\s?700|700))\b")
-_RE_SENNHEISER = re.compile(r"\bsennheiser\b(?:\s+\w+){0,2}?\s+(hd\s?\d{2,3}[a-z]{0,2}|ie\s?\d{2,3}[a-z]{0,2}|"
+_RE_SENNHEISER = re.compile(r"\bsennheiser\b(?:\s+\w+){0,2}?\s+(hd\s?\d\.\d{2}\s?[a-z]{0,5}|hd\s?\d{2,3}[a-z]{0,2}|ie\s?\d{2,3}[a-z]{0,2}|"
                             r"momentum\s*\d?(?:\s*true wireless)?)\b")
-_RE_BEYER = re.compile(r"\bbeyerdynamic\b(?:\s+\w+){0,2}?\s+(dt\s?\d{3,4}[a-z]{0,2})(?:\s+(pro))?(?:.*?\b(\d{2,3})\s*ohm)?")
+_RE_BEYER = re.compile(r"\bbeyerdynamic\b(?:\s+\w+){0,2}?\s+(dt\s?-?\s?\d{3,4}[a-z]{0,2})(?:\s+(pro))?(?:.*?\b(\d{2,3})\s*ohm)?")
 
 
 def _cuffie(t):
     m = _RE_SONY_CUFFIE.search(t)
     if m:
-        return f"sony {m.group(1)}-{m.group(2)}"
+        return f"sony {m.group(1)}-" + re.sub(r"\s+", "", m.group(2))
+    if "sony" in t:
+        m = _RE_SONY_NOMI.search(t)
+        if m:
+            return "sony " + re.sub(r"[\s-]+", " ", m.group(1)).replace("ult wear", "ult wear").strip()
+    m = _RE_BOSE_NUOVE.search(t)
+    if m and ("bose" in t or "quietcomfort" in t or "quiet comfort" in t):
+        tipo = m.group(1)
+        buds = tipo == "earbuds" or bool(re.search(r"\b(earbuds|buds|ecouteurs|auriculares|in-ear)\b", t))
+        gen2 = bool(re.search(r"\b(?:gen\w*\s*2|2\s*(?:a|e|nd|eme|°)?\s*gen\w*|2nd)\b", t))
+        base = "bose qc earbuds" if tipo == "earbuds" else f"bose qc {tipo}" + (" earbuds" if buds else "")
+        return base + (" 2" if gen2 else "")
     m = _RE_BOSE.search(t)
     if m:
         if m.group(3):
@@ -452,7 +529,7 @@ def _cuffie(t):
             "sennheiser " + re.sub(r"\s+", " ", m.group(1)).strip()
     m = _RE_BEYER.search(t)
     if m:
-        return "beyerdynamic " + re.sub(r"\s+", "", m.group(1)) + (" pro" if m.group(2) else "") + \
+        return "beyerdynamic " + re.sub(r"[\s-]+", "", m.group(1)) + (" pro" if m.group(2) else "") + \
             (f" {m.group(3)}ohm" if m.group(3) else "")
     return None
 
@@ -466,7 +543,17 @@ _RE_DJI = re.compile(
     r"tello|spark|phantom\s*\d(?:\s*pro)?|avata|neo)\b")
 
 
+_RE_DJI_ACTION = re.compile(r"\bdji\b(?:\s+\w+){0,2}?\s*(?:osmo\s*)?action\s*([2-6])\s*-?\s*(pro)?\b")
+_RE_DJI_RS = re.compile(r"\bdji\b(?:\s+\w+){0,1}?\s*(?:ronin\s*)?(rs\s*[2-4](?:\s*(?:mini|pro))?|rsc\s*2)\b")
+
+
 def _actioncam(t):
+    m = _RE_DJI_ACTION.search(t)
+    if m:
+        return f"dji osmo action {m.group(1)}" + (" pro" if m.group(2) else "")
+    m = _RE_DJI_RS.search(t)
+    if m:
+        return "dji " + re.sub(r"\s+", " ", m.group(1)).strip()
     m = _RE_GOPRO.search(t)
     if m:
         return f"gopro hero{m.group(1)}" + (f" {m.group(2)}" if m.group(2) else "")
@@ -511,6 +598,9 @@ _RE_SEIKO = re.compile(r"\bseiko\b(?:\s+\w+){0,5}?\s+(skx\s?\d{3}[a-z]?|snk\d{3}
                        r"sarb\d{3}|snxs\d{2}|sbdc\d{3}|ssc\d{3})\b")
 
 
+_RE_CASIO_VINTAGE = re.compile(r"\b(a\d{3}w|abl-?\d{3}[a-z]{0,2}|la-?\d{3}w)\w*")
+
+
 def _orologi(t):
     m = _RE_GSHOCK.search(t)
     if m:
@@ -518,6 +608,10 @@ def _orologi(t):
     m = _RE_CASIO_W.search(t)
     if m:
         return "casio " + m.group(1).replace("-", "")
+    if "casio" in t:
+        m = _RE_CASIO_VINTAGE.search(t)                       # "A168WA reloj digital Casio": sigla prima della marca
+        if m:
+            return "casio " + m.group(1).replace("-", "")
     m = _RE_SEIKO.search(t)
     if m:
         return "seiko " + m.group(1).replace(" ", "")
@@ -588,14 +682,17 @@ def _console(t):
 
 # --- calcolatrici -------------------------------------------------------------
 _RE_HP = re.compile(r"\b(?:hp|hewlett packard)\b(?:\s+\w+){0,2}?\s*-?\s*(11c|12c|15c|16c|10bii\+?|17bii\+?|19bii|35s|42s|"
-                    r"48g[x+]?|48s[x]?|49g\+?|50g|41c[vx]?|28[cs]|32sii?|33s|30b|prime)\b")
+                    r"48g[x+]?|48s[x]?|49g\+?|50g|41c[vx]?|28[cs]|32sii?|33s|30b|prime|[23]\d[ce])\b")
 _RE_HP_RIEDIZIONE = re.compile(r"\b(collector\w*|limited|le|ce|anniversary|30th|edizione limitata|edition)\b")
 _RE_TI = re.compile(r"\b(?:texas instruments|texas|ti)[- ]?(?:\s*)(83(?:\s*plus)?(?:\s*ce)?|84(?:\s*plus)?(?:\s*ce)?|89"
-                    r"(?:\s*titanium)?|30x(?:\s*ii[bs])?|36x(?:\s*pro)?|92(?:\s*plus)?|nspire(?:\s*cx)?(?:\s*cas)?(?:\s*ii)?)\b")
+                    r"(?:\s*titanium)?|30x(?:\s*ii[bs])?|36x(?:\s*pro)?|92(?:\s*plus)?|nspire(?:\s*cx)?(?:\s*cas)?(?:\s*ii)?|"
+                    r"8[0-6](?:\s*(?:stats?|plus))?|66|95|voyage\s*200)\b")
+_RE_TI_CX2 = re.compile(r"\b(?:texas instruments|texas|ti)\b.*?\b(?:nspire\s*)?cx\s*-?\s*ii\b")
 _RE_CASIO_C = re.compile(r"\bcasio\b(?:\s+\w+){0,2}?\s+(fx-?\d{3,4}[a-z]{0,6}|fx-?cg\d{2}|classpad\s?\d*)\b")
 
 
 def _calcolatrici(t):
+    t = re.sub(r"\bhp(?=\d)", "hp ", t)                    # "HP12c" -> "hp 12c"
     m = _RE_CASIO_C.search(t)
     if m:
         return "casio " + re.sub(r"\s+", "", m.group(1))
@@ -604,7 +701,12 @@ def _calcolatrici(t):
         mod = m.group(1)
         if mod in ("15c", "12c", "16c", "11c") and _RE_HP_RIEDIZIONE.search(t):
             return f"hp {mod} le"                             # riedizione (Limited/Collector's Edition): vale molto meno
+        if mod == "12c" and "platinum" in t:
+            return "hp 12c platinum"
         return "hp " + mod
+    if _RE_TI_CX2.search(t):                                  # CX II e CX II-T sono lo stesso modello; il CAS vale di piu'
+        cas = re.search(r"\bcas\b", t) and not re.search(r"\b(?:senza|sans|sin|ohne|without|no)\s+cas\b", t)
+        return "ti-nspire cx ii" + (" cas" if cas else "")
     m = _RE_TI.search(t)
     if m:
         return "ti-" + re.sub(r"\s+", " ", m.group(1)).strip()
@@ -612,7 +714,7 @@ def _calcolatrici(t):
 
 # --- v1.3: nicchie candidate ---------------------------------------------------
 _RE_MZ = re.compile(r"\bmz\s?-?\s?([a-z]{1,2}\d{1,3}[a-z]{0,2})\b")
-_RE_WM = re.compile(r"\bwm\s?-?\s?([a-z]{0,3}\d{1,4}[a-z]{0,3})\b")
+_RE_WM = re.compile(r"\bwm\s?-?\s?([a-z]{0,3})\s?(\d{1,4}[a-z]{0,3})\b")
 _RE_DISCMAN = re.compile(r"\bd\s?-\s?((?:ej|ne|e|nf|cj|sj)?\d{2,4}[a-z]{0,2})\b")
 
 
@@ -628,7 +730,7 @@ def _walkman(t):
         return None
     m = _RE_WM.search(t)
     if m:
-        return f"sony wm-{m.group(1)}"
+        return f"sony wm-{m.group(1)}{m.group(2)}"
     if re.search(r"\b(discman|cd walkman|lettore cd|cd player|cd-player)\b", t):
         m = _RE_DISCMAN.search(t)
         if m:
@@ -655,17 +757,21 @@ def _registratori(t):
     return None
 
 
-_RE_FLUKE = re.compile(r"\bfluke\b(?:\s+\w+){0,3}?\s+(\d{2,4}[a-z]{0,3})(?:\s*-?\s*(v|iii|ii|iv)\b)?")
+_RE_FLUKE = re.compile(r"\bfluke\b(?:\s+\w+){0,3}?\s+(\d{2,4}[a-z]{0,3}|t\s?-?\s?\d{1,3}(?:\s?-\s?\d{3,4})?(?:\s*pro)?)"
+                       r"(?:\s*-?\s*(v|iii|ii|iv)\b)?")
 
 
 def _fluke(t):
+    if "joanne fluke" in t:                                   # scrittrice di gialli
+        return None
     m = _RE_FLUKE.search(t)
     if not m:
         return None
-    return f"fluke {m.group(1)}" + (f" {m.group(2)}" if m.group(2) else "")
+    mod = re.sub(r"\s+", "", m.group(1)).replace("pro", " pro")
+    return f"fluke {mod}" + (f" {m.group(2)}" if m.group(2) else "")
 
 
-_RE_ICF = re.compile(r"\bicf\s?-?\s?((?:sw)?\d{2,4}[a-z]{0,3})\b")
+_RE_ICF = re.compile(r"\bicf\s?-?\s?((?:sw|c|ds|m)?\s?\d{1,4}[a-z]{0,3})\b")
 _RE_GRUNDIG = re.compile(r"\bgrundig\b(?:\s+\w+){0,2}?\s+satellit\s*(\d{3,4}|\d{1,2}|elite|750|800)\b")
 _RE_TECSUN = re.compile(r"\btecsun\b(?:\s+\w+){0,2}?\s+((?:pl|s|h)\s?-?\s?\d{3,4}[a-z]{0,2})\b")
 
@@ -673,7 +779,7 @@ _RE_TECSUN = re.compile(r"\btecsun\b(?:\s+\w+){0,2}?\s+((?:pl|s|h)\s?-?\s?\d{3,4
 def _radio(t):
     m = _RE_ICF.search(t)
     if m and re.search(r"\b(sony|icf)\b", t):
-        return f"sony icf-{m.group(1)}"
+        return f"sony icf-{m.group(1).replace(' ', '')}"
     m = _RE_GRUNDIG.search(t)
     if m:
         return f"grundig satellit {m.group(1)}"
@@ -684,7 +790,8 @@ def _radio(t):
 
 
 _RE_WACOM = re.compile(r"\b(pth|ctl|cth|ptk|ctc)\s?-?\s?(\d{3,4})(?:\s?-?\s?([a-z]{1,2}))?\b")
-_RE_INTUOS_PRO = re.compile(r"\bintuos\s?pro\b(?:\s+\w+){0,1}?\s+(small|medium|large|s|m|l)\b")
+_RE_INTUOS_PRO = re.compile(r"\bintuos\s?pro\b(?:\s+\w+){0,1}?[\s-]+(small|medium|large|s|m|l)\b")
+_RE_INTUOS = re.compile(r"\bintuos\b(?!\s?pro)(?:\s+(?:bluetooth|bt|nera|nero|black|negra|wireless))?[\s-]+(small|medium|s|m)\b")
 
 
 def _tavolette(t):
@@ -699,6 +806,9 @@ def _tavolette(t):
     if m:
         taglia = {"s": "small", "m": "medium", "l": "large"}.get(m.group(1), m.group(1))
         return f"wacom intuos pro {taglia}"
+    m = _RE_INTUOS.search(t)
+    if m:
+        return "wacom intuos " + {"s": "small", "m": "medium"}.get(m.group(1), m.group(1))
     return None
 
 
@@ -726,6 +836,7 @@ def chiave_codice(titolo):
     """(famiglia, chiave) se il titolo contiene marca + sigla riconoscibili e non e' lotto/kit/ricambio/accessorio.
     Altrimenti None."""
     t = _RE_SENZA.sub(" ", _norm(titolo)).strip()
+    t = re.sub(r"\bplay\s+station\b", "playstation", t)
     if not t or any(x in t for x in ESCLUDI) or _RE_ESCLUDI_PAROLE.search(t) or _e_accessorio(t):
         return None
     k = _obiettivo(t)
@@ -1062,8 +1173,12 @@ def aggrega(annunci, now):
             continue
         richiesti = _filtra(attivi + [a.p_last for a in usciti])
         rif, qualita = None, "insufficiente"
-        if len(rapidi) >= MIN_USCITE_RAPIDE:
-            rif = round(median(_filtra([a.p_last for a in rapidi])), 2)
+        # v1.3.1: le uscite si filtrano rispetto a TUTTI i prezzi della sigla, non tra loro: se spariscono soprattutto
+        # giochi o custodie da 8 euro finiti per errore sotto "nintendo ds", la loro mediana non diventa il riferimento
+        med_tutti = median(richiesti) if richiesti else 0
+        p_rapidi = [a.p_last for a in rapidi if not med_tutti or 0.4 * med_tutti <= a.p_last <= 2.5 * med_tutti]
+        if len(p_rapidi) >= MIN_USCITE_RAPIDE:
+            rif = round(median(p_rapidi), 2)
             qualita = "uscita"
         elif len(richiesti) >= MIN_OSSERVAZIONI_RICHIESTI:
             rif = round(percentile(richiesti, 0.25) * SCONTO_RICHIESTI, 2)
