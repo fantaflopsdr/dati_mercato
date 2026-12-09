@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796844168,
+ "aggiornato": 1796855238,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -162,9 +162,9 @@
    "n_attivi": 9,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 140.0,
+   "p25": 135.0,
    "qualita": "richiesti",
-   "rif": 105.0
+   "rif": 101.25
   },
   "bose qc15": {
    "famiglia": "cuffie",
@@ -190,11 +190,11 @@
   },
   "bose qc35": {
    "famiglia": "cuffie",
-   "giorni_uscita_med": 2.9,
+   "giorni_uscita_med": 3.5,
    "med": 75.0,
-   "n_attivi": 27,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 26,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 56.0,
    "qualita": "richiesti",
    "rif": 42.0
@@ -202,8 +202,8 @@
   "bose qc35 ii": {
    "famiglia": "cuffie",
    "giorni_uscita_med": 1.8,
-   "med": 87.0,
-   "n_attivi": 32,
+   "med": 89.0,
+   "n_attivi": 33,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 75.0,
@@ -807,8 +807,8 @@
   "canon eos 100d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 195.0,
-   "n_attivi": 12,
+   "med": 200.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 189.0,
@@ -850,11 +850,11 @@
   },
   "canon eos 1300d": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": 4.1,
+   "giorni_uscita_med": 4.2,
    "med": 199.0,
-   "n_attivi": 26,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 25,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 155.0,
    "qualita": "richiesti",
    "rif": 116.25
@@ -1158,11 +1158,11 @@
   },
   "canon eos 6d mark ii": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 4.2,
    "med": 625.0,
-   "n_attivi": 8,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 7,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 600.0,
    "qualita": "richiesti",
    "rif": 450.0
@@ -1259,7 +1259,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": 4.1,
    "med": 450.0,
-   "n_attivi": 10,
+   "n_attivi": 12,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 350.0,
@@ -1268,11 +1268,11 @@
   },
   "canon eos m6": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 4.1,
    "med": 419.0,
-   "n_attivi": 3,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 2,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 419.0,
    "qualita": "insufficiente",
    "rif": null
@@ -1346,8 +1346,8 @@
   "canon eos r8": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 0.4,
-   "med": 899.5,
-   "n_attivi": 7,
+   "med": 900.0,
+   "n_attivi": 8,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 800.0,
@@ -1389,11 +1389,11 @@
   },
   "casio a158w": {
    "famiglia": "orologi",
-   "giorni_uscita_med": 1.1,
+   "giorni_uscita_med": 2.1,
    "med": 19.99,
-   "n_attivi": 53,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "n_attivi": 52,
+   "n_usciti": 4,
+   "n_usciti_rapidi": 4,
    "p25": 14.0,
    "qualita": "richiesti",
    "rif": 10.5
@@ -1422,11 +1422,11 @@
   },
   "casio a168": {
    "famiglia": "orologi",
-   "giorni_uscita_med": 3.0,
+   "giorni_uscita_med": 4.0,
    "med": 22.0,
-   "n_attivi": 38,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 37,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 19.0,
    "qualita": "richiesti",
    "rif": 14.25
@@ -1477,14 +1477,14 @@
   },
   "casio f91w": {
    "famiglia": "orologi",
-   "giorni_uscita_med": 1.8,
+   "giorni_uscita_med": 1.9,
    "med": 13.75,
-   "n_attivi": 65,
-   "n_usciti": 10,
-   "n_usciti_rapidi": 10,
+   "n_attivi": 64,
+   "n_usciti": 11,
+   "n_usciti_rapidi": 11,
    "p25": 10.0,
    "qualita": "uscita",
-   "rif": 12.0
+   "rif": 12.5
   },
   "casio fx-220": {
    "famiglia": "calcolatrici",
@@ -1499,11 +1499,11 @@
   },
   "casio fx-570": {
    "famiglia": "calcolatrici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 4.2,
    "med": 20.0,
-   "n_attivi": 6,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 5,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 20.0,
    "qualita": "insufficiente",
    "rif": null
@@ -1565,11 +1565,11 @@
   },
   "casio fx-9860giii": {
    "famiglia": "calcolatrici",
-   "giorni_uscita_med": 0.4,
+   "giorni_uscita_med": 2.3,
    "med": 57.5,
-   "n_attivi": 5,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 4,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 50.0,
    "qualita": "insufficiente",
    "rif": null
@@ -1587,22 +1587,22 @@
   },
   "casio fx-991de": {
    "famiglia": "calcolatrici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 4.2,
    "med": 20.0,
-   "n_attivi": 9,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 8,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 15.0,
    "qualita": "insufficiente",
    "rif": null
   },
   "casio fx-991es": {
    "famiglia": "calcolatrici",
-   "giorni_uscita_med": 1.7,
+   "giorni_uscita_med": 2.9,
    "med": 10.0,
-   "n_attivi": 5,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 4,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 10.0,
    "qualita": "insufficiente",
    "rif": null
@@ -1895,11 +1895,11 @@
   },
   "dji avata": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 3.0,
+   "giorni_uscita_med": 3.5,
    "med": 660.0,
-   "n_attivi": 29,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "n_attivi": 28,
+   "n_usciti": 4,
+   "n_usciti_rapidi": 4,
    "p25": 600.0,
    "qualita": "richiesti",
    "rif": 450.0
@@ -1928,36 +1928,36 @@
   },
   "dji mavic 3": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 4.2,
    "med": 1100.0,
-   "n_attivi": 31,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 30,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 820.0,
    "qualita": "richiesti",
    "rif": 615.0
   },
   "dji mavic air 2": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 4.2,
    "med": 324.5,
-   "n_attivi": 15,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 14,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 280.0,
    "qualita": "richiesti",
    "rif": 210.0
   },
   "dji mavic mini": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 2.3,
-   "med": 162.5,
-   "n_attivi": 46,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "giorni_uscita_med": 3.6,
+   "med": 165.0,
+   "n_attivi": 44,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 120.0,
-   "qualita": "richiesti",
-   "rif": 90.0
+   "qualita": "uscita",
+   "rif": 132.5
   },
   "dji mavic mini 2": {
    "famiglia": "action-cam-droni",
@@ -2051,9 +2051,9 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 2.9,
    "med": 325.0,
-   "n_attivi": 52,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "n_attivi": 50,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 275.0,
    "qualita": "richiesti",
    "rif": 206.25
@@ -2073,12 +2073,12 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 2.9,
    "med": 645.0,
-   "n_attivi": 49,
-   "n_usciti": 5,
-   "n_usciti_rapidi": 5,
+   "n_attivi": 48,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 580.0,
-   "qualita": "richiesti",
-   "rif": 435.0
+   "qualita": "uscita",
+   "rif": 590.0
   },
   "dji mini se": {
    "famiglia": "action-cam-droni",
@@ -2095,12 +2095,12 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 3.0,
    "med": 180.0,
-   "n_attivi": 106,
-   "n_usciti": 12,
-   "n_usciti_rapidi": 12,
+   "n_attivi": 101,
+   "n_usciti": 17,
+   "n_usciti_rapidi": 17,
    "p25": 120.0,
    "qualita": "uscita",
-   "rif": 200.0
+   "rif": 227.5
   },
   "dji osmo 360": {
    "famiglia": "action-cam-droni",
@@ -2260,7 +2260,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 0.5,
    "med": 120.0,
-   "n_attivi": 27,
+   "n_attivi": 28,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 95.0,
@@ -2293,7 +2293,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 2.1,
    "med": 300.0,
-   "n_attivi": 126,
+   "n_attivi": 127,
    "n_usciti": 19,
    "n_usciti_rapidi": 19,
    "p25": 260.0,
@@ -2303,8 +2303,8 @@
   "dji osmo pocket 4": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 1.7,
-   "med": 435.0,
-   "n_attivi": 29,
+   "med": 430.0,
+   "n_attivi": 30,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 380.0,
@@ -2842,8 +2842,8 @@
   "fujifilm x-t5": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 1325.0,
-   "n_attivi": 6,
+   "med": 1350.0,
+   "n_attivi": 7,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 1200.0,
@@ -2857,7 +2857,7 @@
    "n_attivi": 67,
    "n_usciti": 13,
    "n_usciti_rapidi": 13,
-   "p25": 79.99,
+   "p25": 80.0,
    "qualita": "uscita",
    "rif": 140.0
   },
@@ -2916,6 +2916,28 @@
    "qualita": "uscita",
    "rif": 65.0
   },
+  "garmin camper 660": {
+   "famiglia": "gps-bici",
+   "giorni_uscita_med": null,
+   "med": 115.0,
+   "n_attivi": 4,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 100.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "garmin camper 890": {
+   "famiglia": "gps-bici",
+   "giorni_uscita_med": null,
+   "med": 259.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 259.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "garmin edge 1000": {
    "famiglia": "gps-bici",
    "giorni_uscita_med": 2.3,
@@ -2930,13 +2952,13 @@
   "garmin edge 1030": {
    "famiglia": "gps-bici",
    "giorni_uscita_med": 4.0,
-   "med": 169.0,
+   "med": 167.0,
    "n_attivi": 25,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 159.95,
+   "p25": 159.0,
    "qualita": "richiesti",
-   "rif": 119.96
+   "rif": 119.25
   },
   "garmin edge 1030 plus": {
    "famiglia": "gps-bici",
@@ -3106,8 +3128,8 @@
   "garmin edge 550": {
    "famiglia": "gps-bici",
    "giorni_uscita_med": null,
-   "med": 275.0,
-   "n_attivi": 3,
+   "med": 282.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 275.0,
@@ -3546,8 +3568,8 @@
   "garmin fenix 7": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
-   "med": 290.0,
-   "n_attivi": 27,
+   "med": 295.0,
+   "n_attivi": 28,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 250.0,
@@ -3656,7 +3678,7 @@
   "garmin fenix 7x solar": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 2.9,
-   "med": 310.0,
+   "med": 295.0,
    "n_attivi": 22,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
@@ -3865,8 +3887,8 @@
   "garmin forerunner 255": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 2.9,
-   "med": 157.0,
-   "n_attivi": 65,
+   "med": 159.0,
+   "n_attivi": 66,
    "n_usciti": 7,
    "n_usciti_rapidi": 7,
    "p25": 149.0,
@@ -3952,11 +3974,11 @@
   },
   "garmin forerunner 45": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 1.0,
+   "giorni_uscita_med": 2.6,
    "med": 60.0,
-   "n_attivi": 37,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 36,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 50.0,
    "qualita": "richiesti",
    "rif": 37.5
@@ -3976,20 +3998,20 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 2.9,
    "med": 89.0,
-   "n_attivi": 143,
-   "n_usciti": 8,
-   "n_usciti_rapidi": 8,
+   "n_attivi": 142,
+   "n_usciti": 9,
+   "n_usciti_rapidi": 9,
    "p25": 75.0,
    "qualita": "uscita",
-   "rif": 82.5
+   "rif": 85.0
   },
   "garmin forerunner 570": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 2.7,
+   "giorni_uscita_med": 3.4,
    "med": 360.0,
-   "n_attivi": 12,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "n_attivi": 11,
+   "n_usciti": 4,
+   "n_usciti_rapidi": 4,
    "p25": 350.0,
    "qualita": "richiesti",
    "rif": 262.5
@@ -4075,7 +4097,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.5,
    "med": 350.0,
-   "n_attivi": 30,
+   "n_attivi": 31,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 320.0,
@@ -4206,7 +4228,7 @@
   "garmin venu sq 2 music": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
-   "med": 100.0,
+   "med": 95.0,
    "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
@@ -4302,6 +4324,28 @@
    "qualita": "uscita",
    "rif": 190.0
   },
+  "garmin zumo xt": {
+   "famiglia": "gps-bici",
+   "giorni_uscita_med": null,
+   "med": 240.0,
+   "n_attivi": 9,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 200.0,
+   "qualita": "richiesti",
+   "rif": 150.0
+  },
+  "garmin zumo xt2": {
+   "famiglia": "gps-bici",
+   "giorni_uscita_med": null,
+   "med": 340.0,
+   "n_attivi": 5,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 310.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "gopro hero10": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
@@ -4360,13 +4404,13 @@
   "gopro hero12 black": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
-   "med": 245.0,
-   "n_attivi": 10,
+   "med": 250.0,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 210.0,
+   "p25": 230.0,
    "qualita": "richiesti",
-   "rif": 157.5
+   "rif": 172.5
   },
   "gopro hero13": {
    "famiglia": "action-cam-droni",
@@ -5285,10 +5329,10 @@
    "famiglia": "console",
    "giorni_uscita_med": 1.9,
    "med": 150.0,
-   "n_attivi": 527,
+   "n_attivi": 532,
    "n_usciti": 61,
    "n_usciti_rapidi": 61,
-   "p25": 124.5,
+   "p25": 125.0,
    "qualita": "uscita",
    "rif": 150.0
   },
@@ -5636,8 +5680,8 @@
   "obiettivo canon 50mm f1.8 fd": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 3.9,
-   "med": 49.0,
-   "n_attivi": 17,
+   "med": 49.5,
+   "n_attivi": 18,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 40.0,
@@ -5846,10 +5890,10 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 185.0,
-   "n_attivi": 3,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 170.0,
+   "p25": 185.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -5974,6 +6018,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "obiettivo nikon 28-70mm f2.8d af-s": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 330.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 265.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "obiettivo nikon 28-80mm f3.3-5.6g af": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
@@ -6021,8 +6076,8 @@
   "obiettivo nikon 35-70mm f3.3-4.5 af": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 49.0,
-   "n_attivi": 5,
+   "med": 49.5,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 33.0,
@@ -6055,7 +6110,7 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": 2.7,
    "med": 100.0,
-   "n_attivi": 13,
+   "n_attivi": 14,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 100.0,
@@ -6163,11 +6218,11 @@
   },
   "obiettivo nikon 55-200mm f4-5.6g af-s": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 4.1,
    "med": 99.5,
-   "n_attivi": 12,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 11,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 95.0,
    "qualita": "richiesti",
    "rif": 71.25
@@ -6186,8 +6241,8 @@
   "obiettivo nikon 70-210mm f4-5.6 af": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 55.0,
-   "n_attivi": 4,
+   "med": 59.99,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 50.0,
@@ -6440,10 +6495,10 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 450.0,
-   "n_attivi": 3,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 420.0,
+   "p25": 450.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -6880,7 +6935,7 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 69.4,
-   "n_attivi": 4,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 68.9,
@@ -7100,7 +7155,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 1.5,
    "med": 120.0,
-   "n_attivi": 130,
+   "n_attivi": 132,
    "n_usciti": 14,
    "n_usciti_rapidi": 14,
    "p25": 100.0,
@@ -7144,7 +7199,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 1.7,
    "med": 799.0,
-   "n_attivi": 51,
+   "n_attivi": 52,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
    "p25": 700.0,
@@ -7208,14 +7263,14 @@
   },
   "psp": {
    "famiglia": "console",
-   "giorni_uscita_med": 2.6,
+   "giorni_uscita_med": 2.9,
    "med": 79.99,
-   "n_attivi": 333,
-   "n_usciti": 36,
-   "n_usciti_rapidi": 36,
+   "n_attivi": 332,
+   "n_usciti": 37,
+   "n_usciti_rapidi": 37,
    "p25": 59.9,
    "qualita": "uscita",
-   "rif": 70.0
+   "rif": 71.0
   },
   "psp 1000": {
    "famiglia": "console",
@@ -7703,11 +7758,11 @@
   },
   "sony a5000": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": 0.2,
+   "giorni_uscita_med": 2.2,
    "med": 210.0,
-   "n_attivi": 10,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 9,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 180.0,
    "qualita": "richiesti",
    "rif": 135.0
@@ -8232,8 +8287,8 @@
   "sony ult wear": {
    "famiglia": "cuffie",
    "giorni_uscita_med": null,
-   "med": 84.0,
-   "n_attivi": 12,
+   "med": 85.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 70.0,
@@ -8264,11 +8319,11 @@
   },
   "sony wf-1000xm5": {
    "famiglia": "cuffie",
-   "giorni_uscita_med": 1.8,
+   "giorni_uscita_med": 2.9,
    "med": 120.0,
-   "n_attivi": 19,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "n_attivi": 18,
+   "n_usciti": 4,
+   "n_usciti_rapidi": 4,
    "p25": 115.0,
    "qualita": "richiesti",
    "rif": 86.25
@@ -8286,11 +8341,11 @@
   },
   "sony wf-c500": {
    "famiglia": "cuffie",
-   "giorni_uscita_med": 1.9,
+   "giorni_uscita_med": 3.1,
    "med": 30.0,
-   "n_attivi": 7,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 6,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 25.0,
    "qualita": "insufficiente",
    "rif": null
@@ -8341,25 +8396,25 @@
   },
   "sony wh-1000xm4": {
    "famiglia": "cuffie",
-   "giorni_uscita_med": 1.9,
+   "giorni_uscita_med": 3.0,
    "med": 120.0,
-   "n_attivi": 40,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 37,
+   "n_usciti": 7,
+   "n_usciti_rapidi": 7,
    "p25": 99.0,
-   "qualita": "richiesti",
-   "rif": 74.25
+   "qualita": "uscita",
+   "rif": 120.0
   },
   "sony wh-1000xm5": {
    "famiglia": "cuffie",
    "giorni_uscita_med": 3.0,
    "med": 163.0,
-   "n_attivi": 43,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 42,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 150.0,
-   "qualita": "richiesti",
-   "rif": 112.5
+   "qualita": "uscita",
+   "rif": 160.0
   },
   "sony wh-1000xm6": {
    "famiglia": "cuffie",
@@ -8440,11 +8495,11 @@
   },
   "sony wh-ch730n": {
    "famiglia": "cuffie",
-   "giorni_uscita_med": 2.9,
+   "giorni_uscita_med": 3.5,
    "med": 65.0,
-   "n_attivi": 3,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 2,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 60.0,
    "qualita": "insufficiente",
    "rif": null
@@ -8456,7 +8511,7 @@
    "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 50.0,
+   "p25": 60.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -9189,7 +9244,7 @@
   "yamaha psr-e343": {
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": null,
-   "med": 107.0,
+   "med": 99.5,
    "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
@@ -9319,7 +9374,7 @@
    "rif": 86.25
   }
  },
- "regole": "mercato v1.3.2",
+ "regole": "mercato v1.3.3",
  "ricerche": {
   "action-cam-droni": {
    "subito": [
@@ -9410,11 +9465,15 @@
    "subito": [
     "garmin edge",
     "garmin etrex",
-    "garmin gpsmap"
+    "garmin gpsmap",
+    "garmin zumo",
+    "garmin camper"
    ],
    "vinted": [
     "garmin edge",
-    "garmin etrex"
+    "garmin etrex",
+    "garmin zumo",
+    "garmin camper"
    ]
   },
   "minidisc": {
