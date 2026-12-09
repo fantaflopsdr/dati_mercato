@@ -44,7 +44,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.3.2"
+VERSIONE = "mercato v1.3.3"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -90,8 +90,8 @@ USER_AGENTS = [
 NICCHIE = [
     ("smartwatch", ["garmin forerunner", "garmin fenix", "garmin venu", "garmin vivoactive", "polar vantage", "suunto"],
                    ["garmin forerunner", "garmin fenix", "garmin venu", "garmin vivoactive"]),
-    ("gps-bici", ["garmin edge", "garmin etrex", "garmin gpsmap"],
-                 ["garmin edge", "garmin etrex"]),
+    ("gps-bici", ["garmin edge", "garmin etrex", "garmin gpsmap", "garmin zumo", "garmin camper"],
+                 ["garmin edge", "garmin etrex", "garmin zumo", "garmin camper"]),
     ("fotocamera", ["canon eos", "nikon reflex", "sony alpha", "fujifilm x", "lumix"],
                    ["canon eos", "nikon reflex", "sony alpha"]),
     ("obiettivo", ["obiettivo canon ef", "obiettivo nikon af", "obiettivo sigma", "obiettivo tamron",
@@ -139,7 +139,7 @@ ESCLUDI = (
 # titoli che INIZIANO cosi' sono accessori ("Caricabatterie Garmin Forerunner 245"), non il prodotto
 ACCESSORI_INIZIO = (
     "batteria", "batterie", "caricabatterie", "caricatore", "cavo", "cinturino", "cinturini", "custodia", "cover",
-    "borsa", "tracolla", "paraluce", "filtro", "filtri", "tappo", "supporto", "adattatore", "anello", "manuale",
+    "borsa", "tracolla", "paraluce", "filtro", "filtri", "tappo", "supporto", "staffa", "culla", "adattatore", "anello", "manuale",
     "pellicola", "vetro", "protezione", "box", "scatola", "alimentatore", "pedaliera", "libro", "spazzola",
     "tubo", "testina", "gioco", "giochi", "elica", "eliche", "gimbal", "controller", "joypad",
 )
@@ -255,14 +255,19 @@ _RE_SUUNTO = re.compile(r"\bsuunto\b(?:\s+\w+){0,2}?\s+(ambit\s*\d?|spartan\s*(?
 
 _RE_GARMIN_GPS = re.compile(r"\b(etrex|gpsmap|oregon|montana)\s*-?\s*(\d{2,3}[a-z]{0,3}|touch\s*\d{2}|"
                             r"(?:legend|vista|summit|venture)\s*(?:hcx|hc|cx|h)?)\b")
+# navigatori moto (Zumo) e camper (Camper): "zumo 396 lmt-s" -> "garmin zumo 396", "zumo xt 2" -> "garmin zumo xt2"
+_RE_GARMIN_NAVI = re.compile(r"\b(zumo|camper)\s*-?\s*(xt\s*-?\s*2|xt|\d{3,4})(?![0-9])")
 _RE_EDGE_EXPLORE = re.compile(r"\bedge\s*-?\s*(explore)r?\s*(2)?\b")
 _RE_EPIX = re.compile(r"\bepix\s*(pro)?\s*(?:\(?\s*gen(?:eration|erazione)?\.?\s*(\d)\s*\)?|(\d)(?:\s*gen\w*)?)?(?:\s*(sapphire))?")
 
 
 def _gps(t):
-    """Garmin eTrex / GPSMAP / Oregon / Montana (gli Edge li riconosce _smartwatch: famiglia decisa in chiave_codice)."""
-    if "garmin" not in t and not re.search(r"\b(etrex|gpsmap)\b", t):
+    """Garmin eTrex / GPSMAP / Oregon / Montana / Zumo / Camper (gli Edge li riconosce _smartwatch: famiglia decisa in chiave_codice)."""
+    if "garmin" not in t and not re.search(r"\b(etrex|gpsmap|zumo)\b", t):
         return None
+    m = _RE_GARMIN_NAVI.search(t)
+    if m:
+        return f"garmin {m.group(1)} " + re.sub(r"[\s-]+", "", m.group(2))
     m = _RE_GARMIN_GPS.search(t)
     if m:
         mod = re.sub(r"\s+", " ", m.group(2))
