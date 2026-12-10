@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796890654,
+ "aggiornato": 1796900111,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -335,7 +335,7 @@
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": null,
    "med": 65.0,
-   "n_attivi": 13,
+   "n_attivi": 14,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 55.0,
@@ -543,8 +543,8 @@
   "boss mt-2": {
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": 3.2,
-   "med": 69.5,
-   "n_attivi": 8,
+   "med": 70.0,
+   "n_attivi": 9,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 55.0,
@@ -609,8 +609,8 @@
   "boss os-2": {
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": null,
-   "med": 60.0,
-   "n_attivi": 6,
+   "med": 55.0,
+   "n_attivi": 7,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 50.0,
@@ -961,8 +961,8 @@
   "canon eos 4000d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 3.0,
-   "med": 222.5,
-   "n_attivi": 33,
+   "med": 220.0,
+   "n_attivi": 32,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 199.0,
@@ -1093,8 +1093,8 @@
   "canon eos 5d mark iii": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 4.1,
-   "med": 565.0,
-   "n_attivi": 10,
+   "med": 600.0,
+   "n_attivi": 11,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 429.0,
@@ -1148,8 +1148,8 @@
   "canon eos 6d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 370.0,
-   "n_attivi": 9,
+   "med": 350.0,
+   "n_attivi": 10,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 300.0,
@@ -1280,13 +1280,13 @@
   "canon eos r": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 2.9,
-   "med": 105.0,
-   "n_attivi": 21,
+   "med": 99.0,
+   "n_attivi": 22,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
-   "p25": 85.0,
+   "p25": 80.0,
    "qualita": "richiesti",
-   "rif": 63.75
+   "rif": 60.0
   },
   "canon eos r10": {
    "famiglia": "fotocamera",
@@ -1435,12 +1435,12 @@
    "famiglia": "orologi",
    "giorni_uscita_med": 4.0,
    "med": 22.0,
-   "n_attivi": 39,
-   "n_usciti": 5,
-   "n_usciti_rapidi": 5,
+   "n_attivi": 38,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 19.5,
-   "qualita": "richiesti",
-   "rif": 14.62
+   "qualita": "uscita",
+   "rif": 30.0
   },
   "casio a168w": {
    "famiglia": "orologi",
@@ -1763,14 +1763,14 @@
   },
   "casio g-shock ga110": {
    "famiglia": "orologi",
-   "giorni_uscita_med": 1.8,
+   "giorni_uscita_med": 2.9,
    "med": 37.0,
-   "n_attivi": 8,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 7,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 33.0,
-   "qualita": "richiesti",
-   "rif": 24.75
+   "qualita": "uscita",
+   "rif": 32.0
   },
   "casio g-shock ga110gb": {
    "famiglia": "orologi",
@@ -1995,8 +1995,8 @@
   "dji mavic mini": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 4.2,
-   "med": 165.0,
-   "n_attivi": 48,
+   "med": 167.5,
+   "n_attivi": 49,
    "n_usciti": 7,
    "n_usciti_rapidi": 7,
    "p25": 120.0,
@@ -2095,18 +2095,18 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 3.5,
    "med": 300.0,
-   "n_attivi": 54,
+   "n_attivi": 55,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
-   "p25": 270.0,
+   "p25": 275.0,
    "qualita": "uscita",
    "rif": 350.0
   },
   "dji mini 3 pro": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 3.0,
-   "med": 470.0,
-   "n_attivi": 50,
+   "med": 475.0,
+   "n_attivi": 51,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 420.0,
@@ -2117,10 +2117,10 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 2.9,
    "med": 650.0,
-   "n_attivi": 50,
+   "n_attivi": 52,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
-   "p25": 580.0,
+   "p25": 590.0,
    "qualita": "uscita",
    "rif": 590.0
   },
@@ -2248,8 +2248,8 @@
   "dji osmo mobile 3": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 1.4,
-   "med": 44.12,
-   "n_attivi": 20,
+   "med": 45.0,
+   "n_attivi": 21,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 30.0,
@@ -2348,9 +2348,9 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 2.1,
    "med": 300.0,
-   "n_attivi": 129,
-   "n_usciti": 20,
-   "n_usciti_rapidi": 20,
+   "n_attivi": 128,
+   "n_usciti": 21,
+   "n_usciti_rapidi": 21,
    "p25": 260.0,
    "qualita": "uscita",
    "rif": 300.0
@@ -2898,23 +2898,23 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 980.0,
-   "n_attivi": 7,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 850.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "qualita": "richiesti",
+   "rif": 637.5
   },
   "fujifilm x-t5": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 1350.0,
-   "n_attivi": 7,
+   "med": 1339.5,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 1200.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "p25": 1300.0,
+   "qualita": "richiesti",
+   "rif": 975.0
   },
   "game boy advance": {
    "famiglia": "console",
@@ -2930,13 +2930,13 @@
   "game boy advance sp": {
    "famiglia": "console",
    "giorni_uscita_med": 2.9,
-   "med": 90.0,
-   "n_attivi": 59,
-   "n_usciti": 8,
-   "n_usciti_rapidi": 8,
+   "med": 91.0,
+   "n_attivi": 57,
+   "n_usciti": 11,
+   "n_usciti_rapidi": 11,
    "p25": 75.0,
    "qualita": "uscita",
-   "rif": 89.95
+   "rif": 89.9
   },
   "game boy classic": {
    "famiglia": "console",
@@ -2953,9 +2953,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 2.9,
    "med": 85.0,
-   "n_attivi": 138,
-   "n_usciti": 41,
-   "n_usciti_rapidi": 41,
+   "n_attivi": 136,
+   "n_usciti": 43,
+   "n_usciti_rapidi": 43,
    "p25": 75.0,
    "qualita": "uscita",
    "rif": 100.0
@@ -3602,7 +3602,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 3.9,
    "med": 155.0,
-   "n_attivi": 24,
+   "n_attivi": 23,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 134.0,
@@ -3646,7 +3646,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 2.6,
    "med": 120.0,
-   "n_attivi": 8,
+   "n_attivi": 7,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 100.0,
@@ -3888,12 +3888,12 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 2.5,
    "med": 900.0,
-   "n_attivi": 21,
+   "n_attivi": 22,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
-   "p25": 880.0,
+   "p25": 870.0,
    "qualita": "richiesti",
-   "rif": 660.0
+   "rif": 652.5
   },
   "garmin forerunner 10": {
    "famiglia": "smartwatch",
@@ -3920,8 +3920,8 @@
   "garmin forerunner 165": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 2.9,
-   "med": 147.0,
-   "n_attivi": 73,
+   "med": 149.0,
+   "n_attivi": 74,
    "n_usciti": 11,
    "n_usciti_rapidi": 11,
    "p25": 132.0,
@@ -3942,8 +3942,8 @@
   "garmin forerunner 165 music": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 1.9,
-   "med": 162.5,
-   "n_attivi": 10,
+   "med": 160.0,
+   "n_attivi": 11,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 150.0,
@@ -3972,6 +3972,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "garmin forerunner 225": {
+   "famiglia": "smartwatch",
+   "giorni_uscita_med": null,
+   "med": 50.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 35.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "garmin forerunner 230": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
@@ -3987,7 +3998,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 4.0,
    "med": 65.0,
-   "n_attivi": 33,
+   "n_attivi": 36,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 50.0,
@@ -3997,8 +4008,8 @@
   "garmin forerunner 245": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 2.9,
-   "med": 91.0,
-   "n_attivi": 48,
+   "med": 93.0,
+   "n_attivi": 49,
    "n_usciti": 7,
    "n_usciti_rapidi": 7,
    "p25": 85.0,
@@ -4031,7 +4042,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 2.9,
    "med": 157.0,
-   "n_attivi": 73,
+   "n_attivi": 75,
    "n_usciti": 7,
    "n_usciti_rapidi": 7,
    "p25": 149.0,
@@ -4041,8 +4052,8 @@
   "garmin forerunner 255 music": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 3.4,
-   "med": 159.0,
-   "n_attivi": 13,
+   "med": 159.5,
+   "n_attivi": 14,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 150.0,
@@ -4064,7 +4075,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 1.6,
    "med": 240.0,
-   "n_attivi": 60,
+   "n_attivi": 61,
    "n_usciti": 10,
    "n_usciti_rapidi": 10,
    "p25": 230.0,
@@ -4086,7 +4097,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
    "med": 250.0,
-   "n_attivi": 17,
+   "n_attivi": 18,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 225.0,
@@ -4119,7 +4130,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 2.6,
    "med": 60.0,
-   "n_attivi": 37,
+   "n_attivi": 38,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 50.0,
@@ -4130,7 +4141,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 3.4,
    "med": 65.0,
-   "n_attivi": 18,
+   "n_attivi": 19,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 60.0,
@@ -4139,20 +4150,20 @@
   },
   "garmin forerunner 55": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 2.9,
+   "giorni_uscita_med": 3.5,
    "med": 90.0,
-   "n_attivi": 162,
-   "n_usciti": 9,
-   "n_usciti_rapidi": 9,
+   "n_attivi": 165,
+   "n_usciti": 10,
+   "n_usciti_rapidi": 10,
    "p25": 79.0,
    "qualita": "uscita",
-   "rif": 85.0
+   "rif": 82.5
   },
   "garmin forerunner 570": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 3.4,
    "med": 360.0,
-   "n_attivi": 13,
+   "n_attivi": 15,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 350.0,
@@ -4228,8 +4239,8 @@
   "garmin forerunner 955": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.8,
-   "med": 265.0,
-   "n_attivi": 21,
+   "med": 270.0,
+   "n_attivi": 22,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 249.0,
@@ -4240,7 +4251,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.5,
    "med": 350.0,
-   "n_attivi": 33,
+   "n_attivi": 35,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 320.0,
@@ -4271,14 +4282,14 @@
   },
   "garmin venu 2": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 2.3,
+   "giorni_uscita_med": 3.0,
    "med": 95.0,
-   "n_attivi": 50,
-   "n_usciti": 6,
-   "n_usciti_rapidi": 6,
+   "n_attivi": 49,
+   "n_usciti": 7,
+   "n_usciti_rapidi": 7,
    "p25": 80.0,
    "qualita": "uscita",
-   "rif": 90.0
+   "rif": 97.5
   },
   "garmin venu 2 music": {
    "famiglia": "smartwatch",
@@ -4361,12 +4372,12 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.8,
    "med": 55.0,
-   "n_attivi": 53,
-   "n_usciti": 9,
-   "n_usciti_rapidi": 9,
+   "n_attivi": 52,
+   "n_usciti": 10,
+   "n_usciti_rapidi": 10,
    "p25": 49.0,
    "qualita": "uscita",
-   "rif": 43.0
+   "rif": 46.5
   },
   "garmin venu sq 2": {
    "famiglia": "smartwatch",
@@ -4700,11 +4711,11 @@
   },
   "gopro hero13 black": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 3.4,
+   "giorni_uscita_med": 3.9,
    "med": 300.0,
-   "n_attivi": 22,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 21,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 275.0,
    "qualita": "richiesti",
    "rif": 206.25
@@ -5505,23 +5516,23 @@
    "famiglia": "console",
    "giorni_uscita_med": 2.9,
    "med": 50.0,
-   "n_attivi": 290,
-   "n_usciti": 48,
-   "n_usciti_rapidi": 48,
+   "n_attivi": 287,
+   "n_usciti": 51,
+   "n_usciti_rapidi": 51,
    "p25": 40.0,
    "qualita": "uscita",
-   "rif": 52.5
+   "rif": 55.0
   },
   "nintendo ds lite": {
    "famiglia": "console",
    "giorni_uscita_med": 3.0,
    "med": 50.0,
-   "n_attivi": 280,
-   "n_usciti": 46,
-   "n_usciti_rapidi": 46,
+   "n_attivi": 278,
+   "n_usciti": 48,
+   "n_usciti_rapidi": 48,
    "p25": 40.0,
    "qualita": "uscita",
-   "rif": 55.0
+   "rif": 53.5
   },
   "nintendo dsi": {
    "famiglia": "console",
@@ -5538,12 +5549,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 3.0,
    "med": 80.0,
-   "n_attivi": 48,
-   "n_usciti": 10,
-   "n_usciti_rapidi": 10,
+   "n_attivi": 47,
+   "n_usciti": 11,
+   "n_usciti_rapidi": 11,
    "p25": 70.0,
    "qualita": "uscita",
-   "rif": 81.0
+   "rif": 80.0
   },
   "nintendo gamecube": {
    "famiglia": "console",
@@ -5580,11 +5591,11 @@
   },
   "nintendo new 3ds xl": {
    "famiglia": "console",
-   "giorni_uscita_med": 3.0,
+   "giorni_uscita_med": 3.5,
    "med": 249.5,
-   "n_attivi": 9,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 8,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 225.0,
    "qualita": "richiesti",
    "rif": 168.75
@@ -5602,11 +5613,11 @@
   },
   "nintendo super nintendo": {
    "famiglia": "console",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 4.0,
    "med": 16.0,
-   "n_attivi": 3,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 2,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 9.9,
    "qualita": "insufficiente",
    "rif": null
@@ -5615,20 +5626,20 @@
    "famiglia": "console",
    "giorni_uscita_med": 1.9,
    "med": 150.0,
-   "n_attivi": 550,
-   "n_usciti": 63,
-   "n_usciti_rapidi": 63,
+   "n_attivi": 552,
+   "n_usciti": 67,
+   "n_usciti_rapidi": 67,
    "p25": 125.0,
    "qualita": "uscita",
    "rif": 150.0
   },
   "nintendo switch 2": {
    "famiglia": "console",
-   "giorni_uscita_med": 2.3,
+   "giorni_uscita_med": 2.6,
    "med": 400.0,
-   "n_attivi": 119,
-   "n_usciti": 17,
-   "n_usciti_rapidi": 17,
+   "n_attivi": 118,
+   "n_usciti": 18,
+   "n_usciti_rapidi": 18,
    "p25": 380.0,
    "qualita": "uscita",
    "rif": 395.0
@@ -5648,7 +5659,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 1.5,
    "med": 210.0,
-   "n_attivi": 145,
+   "n_attivi": 147,
    "n_usciti": 20,
    "n_usciti_rapidi": 20,
    "p25": 190.0,
@@ -5657,11 +5668,11 @@
   },
   "nintendo wii": {
    "famiglia": "console",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 4.0,
    "med": 80.0,
-   "n_attivi": 10,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 9,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 75.0,
    "qualita": "insufficiente",
    "rif": null
@@ -5769,12 +5780,12 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": 0.8,
    "med": 379.0,
-   "n_attivi": 13,
+   "n_attivi": 12,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 379.0,
-   "qualita": "richiesti",
-   "rif": 284.25
+   "qualita": "insufficiente",
+   "rif": null
   },
   "obiettivo canon 18-55mm f3.5-5.6": {
    "famiglia": "obiettivo",
@@ -5864,6 +5875,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "obiettivo canon 24mm f2.8": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": 2.9,
+   "med": 120.0,
+   "n_attivi": 2,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
+   "p25": 108.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "obiettivo canon 24mm f2.8 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
@@ -5908,6 +5930,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "obiettivo canon 28mm f2.8": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 79.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 39.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "obiettivo canon 28mm f2.8 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
@@ -5922,11 +5955,11 @@
   "obiettivo canon 28mm f2.8 fd": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 4.0,
-   "med": 57.0,
-   "n_attivi": 5,
+   "med": 59.0,
+   "n_attivi": 4,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 45.0,
+   "p25": 55.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -5960,6 +5993,17 @@
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 400.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "obiettivo canon 50mm f1.4": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": 1.8,
+   "med": 170.0,
+   "n_attivi": 2,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
+   "p25": 110.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -5998,11 +6042,11 @@
   },
   "obiettivo canon 50mm f1.8 ef": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": 2.0,
+   "giorni_uscita_med": 3.0,
    "med": 75.0,
-   "n_attivi": 61,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 60,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 65.0,
    "qualita": "richiesti",
    "rif": 48.75
@@ -6582,8 +6626,8 @@
   "obiettivo nikon 50mm f2": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 90.0,
-   "n_attivi": 5,
+   "med": 77.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 65.0,
@@ -6990,12 +7034,12 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": 2.9,
    "med": 250.0,
-   "n_attivi": 17,
+   "n_attivi": 18,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 210.0,
+   "p25": 199.0,
    "qualita": "richiesti",
-   "rif": 157.5
+   "rif": 149.25
   },
   "obiettivo sigma 35mm f1.4": {
    "famiglia": "obiettivo",
@@ -7110,11 +7154,11 @@
   "obiettivo smc takumar 50mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 152.5,
-   "n_attivi": 4,
+   "med": 175.0,
+   "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 130.0,
+   "p25": 80.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -7210,10 +7254,10 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 150.0,
-   "n_attivi": 4,
+   "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 150.0,
+   "p25": 100.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -7496,7 +7540,7 @@
    "famiglia": "console",
    "giorni_uscita_med": null,
    "med": 52.5,
-   "n_attivi": 12,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 45.0,
@@ -7549,11 +7593,11 @@
   },
   "playstation 4": {
    "famiglia": "console",
-   "giorni_uscita_med": 1.9,
+   "giorni_uscita_med": 2.0,
    "med": 100.0,
-   "n_attivi": 348,
-   "n_usciti": 59,
-   "n_usciti_rapidi": 59,
+   "n_attivi": 339,
+   "n_usciti": 68,
+   "n_usciti_rapidi": 68,
    "p25": 80.0,
    "qualita": "uscita",
    "rif": 100.0
@@ -7582,14 +7626,14 @@
   },
   "playstation 4 slim": {
    "famiglia": "console",
-   "giorni_uscita_med": 1.5,
+   "giorni_uscita_med": 1.9,
    "med": 120.0,
-   "n_attivi": 135,
-   "n_usciti": 14,
-   "n_usciti_rapidi": 14,
+   "n_attivi": 134,
+   "n_usciti": 15,
+   "n_usciti_rapidi": 15,
    "p25": 100.0,
    "qualita": "uscita",
-   "rif": 105.0
+   "rif": 100.0
   },
   "playstation 5": {
    "famiglia": "console",
@@ -7681,14 +7725,14 @@
   },
   "ps vita": {
    "famiglia": "console",
-   "giorni_uscita_med": 2.9,
+   "giorni_uscita_med": 3.0,
    "med": 180.0,
-   "n_attivi": 38,
-   "n_usciti": 9,
-   "n_usciti_rapidi": 9,
+   "n_attivi": 36,
+   "n_usciti": 11,
+   "n_usciti_rapidi": 11,
    "p25": 149.9,
    "qualita": "uscita",
-   "rif": 174.5
+   "rif": 180.0
   },
   "psp": {
    "famiglia": "console",
@@ -8232,11 +8276,11 @@
   "sony a6100": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 510.0,
-   "n_attivi": 5,
+   "med": 455.0,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 400.0,
+   "p25": 390.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -8254,13 +8298,13 @@
   "sony a6400": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 659.0,
-   "n_attivi": 11,
+   "med": 679.5,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 595.0,
+   "p25": 600.0,
    "qualita": "richiesti",
-   "rif": 446.25
+   "rif": 450.0
   },
   "sony a6700": {
    "famiglia": "fotocamera",
@@ -9112,13 +9156,13 @@
   "suunto 9": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
-   "med": 139.0,
-   "n_attivi": 11,
+   "med": 139.5,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 120.0,
+   "p25": 130.0,
    "qualita": "richiesti",
-   "rif": 90.0
+   "rif": 97.5
   },
   "suunto vertical": {
    "famiglia": "smartwatch",
@@ -9563,13 +9607,13 @@
   "xbox 360": {
    "famiglia": "console",
    "giorni_uscita_med": 2.9,
-   "med": 95.0,
-   "n_attivi": 34,
+   "med": 90.0,
+   "n_attivi": 35,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 75.0,
+   "p25": 60.0,
    "qualita": "richiesti",
-   "rif": 56.25
+   "rif": 45.0
   },
   "xbox 360 s": {
    "famiglia": "console",
@@ -9728,11 +9772,11 @@
   "yamaha psr-e353": {
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": null,
-   "med": 160.0,
-   "n_attivi": 3,
+   "med": 140.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 110.0,
+   "p25": 120.0,
    "qualita": "insufficiente",
    "rif": null
   },
