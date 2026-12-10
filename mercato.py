@@ -44,7 +44,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.3.3"
+VERSIONE = "mercato v1.4.0"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -92,8 +92,12 @@ NICCHIE = [
                    ["garmin forerunner", "garmin fenix", "garmin venu", "garmin vivoactive"]),
     ("gps-bici", ["garmin edge", "garmin etrex", "garmin gpsmap", "garmin zumo", "garmin camper"],
                  ["garmin edge", "garmin etrex", "garmin zumo", "garmin camper"]),
-    ("fotocamera", ["canon eos", "nikon reflex", "sony alpha", "fujifilm x", "lumix"],
-                   ["canon eos", "nikon reflex", "sony alpha"]),
+    ("fotocamera", ["canon eos", "nikon reflex", "sony alpha", "fujifilm x", "lumix",
+                    "canon ixus", "canon powershot", "sony cyber-shot", "sony rx100", "ricoh gr", "olympus mju",
+                    "olympus tg", "fujifilm x100"],
+                   ["canon eos", "nikon reflex", "sony alpha",
+                    "canon ixus", "canon powershot", "sony cyber-shot", "sony rx100", "ricoh gr", "olympus mju",
+                    "fujifilm x100"]),
     ("obiettivo", ["obiettivo canon ef", "obiettivo nikon af", "obiettivo sigma", "obiettivo tamron",
                    "obiettivo 50mm 1.8", "obiettivo samyang", "takumar", "obiettivo m42", "rokkor"],
                   ["obiettivo canon", "obiettivo nikon", "obiettivo sigma", "obiettivo 50mm", "takumar", "objektiv m42"]),
@@ -228,7 +232,7 @@ def _norm(t):
 
 
 def _romano(s):
-    return {"1": "i", "2": "ii", "3": "iii", "4": "iv", "5": "v"}.get(s, s)
+    return {"1": "i", "2": "ii", "3": "iii", "4": "iv", "5": "v", "6": "vi", "7": "vii"}.get(s, s)
 
 
 def _mark(m):
@@ -312,11 +316,21 @@ _RE_CANON = re.compile(
 _RE_EOS_PELLICOLA = re.compile(r"\beos\s*-?\s*(\d{1,4})\s?(n|v|qd|e|ix)?(?![a-z0-9])")      # EOS 500N, 10 QD, 300V
 _RE_POWERSHOT = re.compile(r"\bpowershot\b\s*(g\s?\d{1,2}\s?x?(?:\s*mark\s*(?:iii|ii|iv|[2-4]))?|sx\s?\d{2,3}\s?(?:hs|is)?|"
                            r"s\d{2,3}|ixus\s?\d{2,3})")
+# v1.4: compatte (digicam) anche senza la parola "PowerShot"
+_RE_CANON_G = re.compile(r"\bg\s?(\d{1,2})\s?x(?:\s*mark\s*(?P<mk>iii|ii|iv|[2-4]))?(?![a-z0-9])")      # G7X Mark II
+_RE_CANON_PS = re.compile(r"\bpowershot\s*(?:(g)\s?(\d{1,2})(?![a-z0-9])|(sx|s|a|d|elph)\s?(\d{2,4})\s?(hs|is)?(?![a-z0-9]))")
+_RE_IXUS = re.compile(r"\b(?:ixus|elph)\s?(\d{2,4})\s?(hs|is|wireless)?(?![a-z0-9])")
+_RE_SONY_DSC = re.compile(r"\b(?:dsc\s?-?\s?|cyber\s?-?\s?shot\s+)(hx|wx|w|tx|t|h|s|p|v|qx)\s?-?\s?(\d{1,4})([a-z]?)(?![a-z0-9])")
+_RE_RICOH_GR = re.compile(r"\bgr\s*(digital(?:\s*(?:iv|iii|ii|[2-4]))?|iii\s?x|iii|ii|iv|[2-4]x?)?(?![a-z0-9])")
+_RE_OLYMPUS = re.compile(r"\b(tg\s?-?\s?\d{1,2}|(?:mju|mu)\s*-?\s*(?:ii|2)(?![a-z0-9])|(?:mju|mu)\s+zoom(?:\s*\d{2,3})?|"
+                         r"e\s?-?\s?(?:m|pl|p)\s?\d{1,2}(?:\s*mark\s*(?:iv|iii|ii|[2-4]))?|pen\s?-?\s?f)(?![a-z0-9])")
+_RE_FUJI_COMPATTA = re.compile(r"\b(x\s?(?:10|20|30|70)|xf\s?10|xq\s?[12])(?![a-z0-9])")
+_RE_PELLICOLA_COMPATTE = re.compile(r"\b(?:(yashica)\s+(?:t\s?-?\s?([2-5])|t\s?af)|(contax)\s+(t[2-3]|tvs(?:\s*(?:ii|iii))?))(?![a-z0-9])")
 _RE_COOLPIX = re.compile(r"\bcoolpix\b\s*([a-z]{1,2}\s?\d{2,4}[a-z]?)\b")
 _RE_NIKON = re.compile(r"\b(d(?:\d{2,4}[a-z]?|[1-6][sxh]?)|(?<!nikkor )z\s?\d{1,2}[a-z]?(?!\s*mm)|df)\b(?:\s*(?P<mk>ii|iii|2|3))?")
 _RE_SONY = re.compile(
     r"\b(a\d{4}|a[2-9]\d0|a7(?:\s?[rsc])?|a9|a1|zv-?e?\d{1,2}|rx\d{2,3}[a-z]*|nex-?\d{1,2}[a-z]?)"
-    r"(?:\s*(?P<mk>iv|iii|ii|[2-4]))?(?![a-z0-9])"
+    r"(?:\s*(?P<mk>vii|vi|v(?![a-z0-9])|iv|iii|ii|[2-4]))?(?![a-z0-9])"
 )
 _RE_FUJI = re.compile(r"\b(x-?(?:t|e|h|s|pro|a|m)\d{1,2}[a-z]?|x100[a-z]?)\b")
 _RE_LUMIX = re.compile(r"\blumix\b(?:\s+\w+){0,2}?\s+(?:dmc|dc)?-?\s?(g[hx]?\d{1,2}[a-z]?|lx\d{1,2}|tz\d{2,3}|fz\d{2,4}(?:\s?ii)?|s\d[a-z]?)\b")
@@ -333,9 +347,17 @@ def _fotocamera_corpo(t):
         m = _RE_EOS_PELLICOLA.search(t)
         if m:
             return "canon eos " + m.group(1) + (m.group(2) or "")
-        m = _RE_POWERSHOT.search(t)
+        m = _RE_CANON_G.search(t)
         if m:
-            return "canon powershot " + re.sub(r"\s+", "", m.group(1))
+            return f"canon powershot g{m.group(1)}x" + _mark(m.group("mk"))
+        m = _RE_IXUS.search(t)
+        if m:
+            return f"canon ixus {m.group(1)}" + (f" {m.group(2)}" if m.group(2) in ("hs", "is") else "")
+        m = _RE_CANON_PS.search(t)
+        if m:
+            if m.group(1):
+                return f"canon powershot g{m.group(2)}"
+            return f"canon powershot {m.group(3)}{m.group(4)}" + (f" {m.group(5)}" if m.group(5) else "")
     if "nikon" in t:
         m = _RE_COOLPIX.search(t)
         if m:
@@ -343,11 +365,42 @@ def _fotocamera_corpo(t):
         m = _RE_NIKON.search(t)
         if m:
             return "nikon " + re.sub(r"\s+", "", m.group(1)) + _gen(m.group("mk"))
-    if "sony" in t:
+    if "sony" in t or "cyber" in t:
         ts = re.sub(r"\b(?:alpha|alfa)\s*(?=\d)", "a", t)          # "alpha 7 iii" -> "a7 iii"
         m = _RE_SONY.search(ts)
-        if m:
+        if m and ("sony" in t or m.group(1).startswith("rx")):
             return "sony " + re.sub(r"[-\s]", "", m.group(1)) + _gen(m.group("mk"))
+        m = _RE_SONY_DSC.search(t)
+        if m:
+            return f"sony cyber-shot {m.group(1)}{m.group(2)}{m.group(3)}"
+    if "ricoh" in t:
+        m = _RE_RICOH_GR.search(t)
+        if m:
+            mod = re.sub(r"\s+", " ", m.group(1) or "").strip()
+            mod = {"2": "ii", "3": "iii", "4": "iv", "3x": "iiix", "iii x": "iiix"}.get(mod, mod).replace("iii x", "iiix")
+            mod = re.sub(r"digital ([2-4])", lambda x: "digital " + _romano(x.group(1)), mod)
+            return "ricoh gr" + (f" {mod}" if mod else "")
+    if "olympus" in t or re.search(r"\bmju\b", t):
+        m = _RE_OLYMPUS.search(t)
+        if m:
+            mod = re.sub(r"\s+", " ", m.group(1)).strip()
+            if re.match(r"tg", mod):
+                mod = "tg-" + re.sub(r"\D", "", mod)
+            elif re.match(r"(mju|mu)\s*-?\s*(ii|2)$", mod):
+                mod = "mju ii"
+            elif re.match(r"(mju|mu)\s+zoom", mod):
+                mod = "mju zoom"
+            elif re.match(r"pen", mod):
+                mod = "pen-f"
+            else:
+                mm = re.match(r"e\s?-?\s?(m|pl|p)\s?(\d{1,2})(?:\s*mark\s*(iv|iii|ii|[2-4]))?", mod)
+                mod = f"e-{mm.group(1)}{mm.group(2)}" + _mark(mm.group(3))
+            return "olympus " + mod
+    m = _RE_PELLICOLA_COMPATTE.search(t)
+    if m:
+        if m.group(1):
+            return "yashica t" + (m.group(2) or "af")
+        return "contax " + re.sub(r"\s+", " ", m.group(4))
     if "fuji" in t:
         m = _RE_FUJI.search(t)
         if m:
@@ -355,6 +408,9 @@ def _fotocamera_corpo(t):
             if "-" not in mod and mod[1] in "tehsam" and not mod.startswith("x100"):
                 mod = mod[0] + "-" + mod[1:]
             return "fujifilm " + mod
+        m = _RE_FUJI_COMPATTA.search(t)
+        if m:
+            return "fujifilm " + re.sub(r"\s+", "", m.group(1))
     if "lumix" in t:
         m = _RE_LUMIX.search(t)
         if m:
@@ -544,7 +600,7 @@ _RE_GOPRO = re.compile(r"\bgopro\b(?:\s+\w+){0,2}?\s*hero\s*-?\s*(\d{1,2})(?:\s*
 _RE_GOPRO2 = re.compile(r"\bgopro\b(?:\s+\w+){0,2}?\s*hero\s*(black|silver|white|session)\s*(\d{1,2})?")
 _RE_DJI = re.compile(
     r"\bdji\b(?:\s+\w+){0,2}?\s*(mic\s*(?:mini\s*[2-4]?|[2-4])?|mavic\s*(?:mini\s*[23]?|air\s*2s?|2\s*(?:pro|zoom)|3|pro)|"
-    r"mini\s*(?:se|2|3|4)(?:\s*pro)?|air\s*(?:2s?|3)|osmo\s*(?:action\s*[2345]?|pocket\s*[1-4]?|mobile\s*\d|360)|"
+    r"mini\s*(?:se|2|3|4)(?:\s*pro)?|air\s*(?:2s?|3)|osmo\s*(?:action\s*[2345]?|pocket\s*(?:[1-4]\s?p(?![a-z0-9])|[1-4])?|mobile\s*\d|360)|"
     r"tello|spark|phantom\s*\d(?:\s*pro)?|avata|neo)\b")
 
 
@@ -567,7 +623,7 @@ def _actioncam(t):
         return f"gopro hero{m.group(2)} {m.group(1)}"
     m = _RE_DJI.search(t)
     if m:
-        return "dji " + re.sub(r"\s+", " ", m.group(1)).strip()
+        return "dji " + re.sub(r"(\d) p$", r"\1p", re.sub(r"\s+", " ", m.group(1)).strip())
     return None
 
 
