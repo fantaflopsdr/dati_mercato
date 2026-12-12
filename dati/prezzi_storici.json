@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797039879,
+ "aggiornato": 1797046522,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -201,11 +201,11 @@
   },
   "bose qc35 ii": {
    "famiglia": "cuffie",
-   "giorni_uscita_med": 3.0,
+   "giorni_uscita_med": 4.2,
    "med": 89.5,
-   "n_attivi": 35,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 34,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 75.0,
    "qualita": "richiesti",
    "rif": 56.25
@@ -3248,11 +3248,11 @@
   },
   "garmin edge 1030 plus": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": 1.7,
+   "giorni_uscita_med": 2.7,
    "med": 235.0,
-   "n_attivi": 11,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 10,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 215.0,
    "qualita": "richiesti",
    "rif": 161.25
@@ -3677,14 +3677,14 @@
   },
   "garmin fenix 5": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 2.7,
+   "giorni_uscita_med": 3.3,
    "med": 90.0,
-   "n_attivi": 32,
-   "n_usciti": 7,
-   "n_usciti_rapidi": 7,
+   "n_attivi": 31,
+   "n_usciti": 8,
+   "n_usciti_rapidi": 8,
    "p25": 75.0,
    "qualita": "uscita",
-   "rif": 89.5
+   "rif": 80.0
   },
   "garmin fenix 5 plus": {
    "famiglia": "smartwatch",
@@ -3798,14 +3798,14 @@
   },
   "garmin fenix 6s": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 4.0,
+   "giorni_uscita_med": 5.1,
    "med": 120.0,
-   "n_attivi": 5,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 4,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 100.0,
-   "qualita": "richiesti",
-   "rif": 75.0
+   "qualita": "uscita",
+   "rif": 120.0
   },
   "garmin fenix 6s pro": {
    "famiglia": "smartwatch",
@@ -3831,14 +3831,14 @@
   },
   "garmin fenix 6x pro": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 4.6,
+   "giorni_uscita_med": 5.1,
    "med": 180.0,
-   "n_attivi": 36,
-   "n_usciti": 8,
-   "n_usciti_rapidi": 8,
+   "n_attivi": 35,
+   "n_usciti": 9,
+   "n_usciti_rapidi": 9,
    "p25": 150.0,
    "qualita": "uscita",
-   "rif": 205.0
+   "rif": 190.0
   },
   "garmin fenix 6x sapphire": {
    "famiglia": "smartwatch",
@@ -4458,25 +4458,25 @@
   },
   "garmin venu 2 plus": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 4.3,
+   "giorni_uscita_med": 5.9,
    "med": 120.0,
-   "n_attivi": 27,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 26,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 105.0,
    "qualita": "richiesti",
    "rif": 78.75
   },
   "garmin venu 2s": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 2.2,
+   "giorni_uscita_med": 2.3,
    "med": 85.0,
-   "n_attivi": 53,
-   "n_usciti": 11,
-   "n_usciti_rapidi": 11,
+   "n_attivi": 52,
+   "n_usciti": 12,
+   "n_usciti_rapidi": 12,
    "p25": 67.0,
    "qualita": "uscita",
-   "rif": 80.0
+   "rif": 77.5
   },
   "garmin venu 2s music": {
    "famiglia": "smartwatch",
@@ -4504,23 +4504,23 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 3.8,
    "med": 200.0,
-   "n_attivi": 60,
-   "n_usciti": 10,
-   "n_usciti_rapidi": 10,
+   "n_attivi": 59,
+   "n_usciti": 11,
+   "n_usciti_rapidi": 11,
    "p25": 175.0,
    "qualita": "uscita",
    "rif": 180.0
   },
   "garmin venu 4": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 3.5,
+   "giorni_uscita_med": 5.2,
    "med": 320.0,
-   "n_attivi": 55,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 53,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 295.0,
-   "qualita": "richiesti",
-   "rif": 221.25
+   "qualita": "uscita",
+   "rif": 320.0
   },
   "garmin venu sq": {
    "famiglia": "smartwatch",
@@ -4581,9 +4581,9 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 5.0,
    "med": 50.0,
-   "n_attivi": 51,
-   "n_usciti": 11,
-   "n_usciti_rapidi": 11,
+   "n_attivi": 50,
+   "n_usciti": 12,
+   "n_usciti_rapidi": 12,
    "p25": 39.0,
    "qualita": "uscita",
    "rif": 65.0
@@ -4623,11 +4623,11 @@
   },
   "garmin vivoactive 5": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 4.6,
+   "giorni_uscita_med": 5.0,
    "med": 120.0,
-   "n_attivi": 118,
-   "n_usciti": 12,
-   "n_usciti_rapidi": 12,
+   "n_attivi": 117,
+   "n_usciti": 13,
+   "n_usciti_rapidi": 13,
    "p25": 109.0,
    "qualita": "uscita",
    "rif": 130.0
@@ -4821,11 +4821,11 @@
   },
   "gopro hero11 black": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 2.7,
+   "giorni_uscita_med": 5.1,
    "med": 189.5,
-   "n_attivi": 20,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 19,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 180.0,
    "qualita": "richiesti",
    "rif": 135.0
@@ -4865,22 +4865,22 @@
   },
   "gopro hero13 black": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 3.9,
+   "giorni_uscita_med": 4.0,
    "med": 300.0,
-   "n_attivi": 23,
-   "n_usciti": 7,
-   "n_usciti_rapidi": 7,
+   "n_attivi": 22,
+   "n_usciti": 8,
+   "n_usciti_rapidi": 8,
    "p25": 275.0,
    "qualita": "uscita",
-   "rif": 300.0
+   "rif": 292.5
   },
   "gopro hero3": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 4.5,
+   "giorni_uscita_med": 5.1,
    "med": 35.0,
-   "n_attivi": 17,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 16,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 29.99,
    "qualita": "richiesti",
    "rif": 22.49
@@ -4931,11 +4931,11 @@
   },
   "gopro hero5": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 5.9,
+   "giorni_uscita_med": 6.2,
    "med": 75.0,
-   "n_attivi": 19,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 18,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 60.0,
    "qualita": "richiesti",
    "rif": 45.0
@@ -5261,11 +5261,11 @@
   },
   "hp 35s": {
    "famiglia": "calcolatrici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 6.4,
    "med": 112.5,
-   "n_attivi": 4,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 3,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 74.99,
    "qualita": "insufficiente",
    "rif": null
@@ -5382,11 +5382,11 @@
   },
   "nikon d3100": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": 5.0,
+   "giorni_uscita_med": 5.7,
    "med": 130.0,
-   "n_attivi": 19,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 18,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 100.0,
    "qualita": "richiesti",
    "rif": 75.0
@@ -6064,11 +6064,11 @@
   },
   "obiettivo canon 24-105mm f4 rf": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 6.3,
    "med": 750.0,
-   "n_attivi": 3,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 2,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 650.0,
    "qualita": "insufficiente",
    "rif": null
@@ -6086,11 +6086,11 @@
   },
   "obiettivo canon 24-70mm f2.8 ef": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 6.3,
    "med": 665.0,
-   "n_attivi": 6,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 5,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 525.0,
    "qualita": "insufficiente",
    "rif": null
@@ -7164,11 +7164,11 @@
   },
   "obiettivo sigma 16mm f1.4": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": 3.8,
+   "giorni_uscita_med": 5.1,
    "med": 272.5,
-   "n_attivi": 11,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 10,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 250.0,
    "qualita": "richiesti",
    "rif": 187.5
@@ -7912,11 +7912,11 @@
   },
   "playstation 2 slim": {
    "famiglia": "console",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 6.3,
    "med": 52.5,
-   "n_attivi": 13,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 12,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 45.0,
    "qualita": "richiesti",
    "rif": 33.75
@@ -8002,12 +8002,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 2.2,
    "med": 120.0,
-   "n_attivi": 142,
-   "n_usciti": 21,
-   "n_usciti_rapidi": 21,
+   "n_attivi": 141,
+   "n_usciti": 22,
+   "n_usciti_rapidi": 22,
    "p25": 100.0,
    "qualita": "uscita",
-   "rif": 100.0
+   "rif": 105.0
   },
   "playstation 5": {
    "famiglia": "console",
@@ -8044,14 +8044,14 @@
   },
   "playstation 5 slim": {
    "famiglia": "console",
-   "giorni_uscita_med": 3.0,
+   "giorni_uscita_med": 3.6,
    "med": 799.0,
-   "n_attivi": 59,
-   "n_usciti": 10,
-   "n_usciti_rapidi": 10,
+   "n_attivi": 58,
+   "n_usciti": 11,
+   "n_usciti_rapidi": 11,
    "p25": 700.0,
    "qualita": "uscita",
-   "rif": 799.0
+   "rif": 799.5
   },
   "polar vantage m": {
    "famiglia": "smartwatch",
