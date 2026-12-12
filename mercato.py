@@ -44,7 +44,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.4.0"
+VERSIONE = "mercato v1.4.1"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -253,7 +253,7 @@ _RE_GARMIN = re.compile(
 )
 _RE_POLAR = re.compile(r"\bpolar\b(?:\s+\w+){0,2}?\s+(vantage\s*[vm]\d?|ignite\s*\d?|grit\s*x\s*(?:pro)?|pacer\s*(?:pro)?"
                        r"|m\d{3}|v\d{3}|a\d{3})\b")
-_RE_SUUNTO = re.compile(r"\bsuunto\b(?:\s+\w+){0,2}?\s+(ambit\s*\d?|spartan\s*(?:sport|ultra|trainer)?|9(?:\s*baro)?|"
+_RE_SUUNTO = re.compile(r"\bsuunto\b(?:\s+\w+){0,2}?\s+(ambit\s*\d?|spartan\s*(?:sport|ultra|trainer)?|9\s*peak\s*pro|9\s*peak|9(?:\s*baro)?|"
                         r"7|5|3|core|traverse|vertical)\b")
 
 
@@ -280,6 +280,9 @@ def _gps(t):
 
 
 def _smartwatch(t):
+    t = re.sub(r"\b(fenix)\s*-?\s*(\d)\s+([sx])\b", r"\1 \2\3", t)       # v1.4.1: "fenix 6 S" -> "fenix 6s"
+    t = re.sub(r"\b(venu)\s*-?\s*(\d)\s+(s)\b", r"\1 \2\3", t)
+    t = re.sub(r"\b(peak|baro)\s*9\b", r"9 \1", t)                        # "suunto peak 9 pro" -> "9 peak pro"
     if "garmin" in t:
         m = _RE_EDGE_EXPLORE.search(t)
         if m:
@@ -309,8 +312,8 @@ def _smartwatch(t):
 
 # --- fotocamere ---------------------------------------------------------------
 _RE_CANON = re.compile(
-    r"\bcanon\b(?:\s+\w+){0,2}?\s*(?:eos\s*)?"
-    r"(?P<m>\d{1,2}d[sx]?|\d{3,4}d|(?:r\d{1,2}[a-z]?|r)(?![a-z0-9])|m\d{1,2}(?![a-z0-9])|1d[xs]?)"
+    r"\bcanon\b(?:\s+\w+){0,2}?\s*(?:eos\s*-?\s*)?(?:(?<=eos)|(?<=eos )|(?<=eos-)|(?<![a-z0-9]))"
+    r"(?P<m>\d{1,2}d[sx]?|\d{3,4}d|(?:rp|r\d{1,2}[a-z]?|r)(?![a-z0-9])|m\d{1,2}(?![a-z0-9])|1d[xs]?)"
     r"(?:\s*mark\s*(?P<mk>iv|iii|ii|i|[1-5]))?"
 )
 _RE_EOS_PELLICOLA = re.compile(r"\beos\s*-?\s*(\d{1,4})\s?(n|v|qd|e|ix)?(?![a-z0-9])")      # EOS 500N, 10 QD, 300V
@@ -337,8 +340,13 @@ _RE_LUMIX = re.compile(r"\blumix\b(?:\s+\w+){0,2}?\s+(?:dmc|dc)?-?\s?(g[hx]?\d{1
 _RE_LENTE = re.compile(r"\b\d{2,3}\s*(?:-\s*\d{2,3})?\s*mm\b")
 
 
+_RE_ADATTATORE = re.compile(r"\b(?:adapt\w*|adatt\w*|adaptador\w*|mount|ef\s*-?\s*eos\s*-?\s*[rm])\b")
+
+
 def _fotocamera_corpo(t):
     """Chiave del solo corpo macchina se il titolo ha marca + sigla; il controllo kit lo fa chiave_codice."""
+    if "canon" in t and _RE_ADATTATORE.search(t):           # v1.4.1: "Mount Adapter EF-EOS R" non e' una EOS R
+        return None
     if "canon" in t:
         m = _RE_CANON.search(t)
         if m:
@@ -434,7 +442,7 @@ _RE_TSTOP = re.compile(r"\bt\s*(\d(?:[.,]\d)?)\b")
 # incisione sulla ghiera "1:1.4/50" oppure "50 1.4" senza "mm" (solo per le marche vintage)
 _RE_INCISIONE = re.compile(r"(?<!\d)1\s?:\s?(\d(?:[.,]\d)?)\s*/?\s*(\d{2,3})(?=\s?mm\b|\b)")    # "/" diventa spazio in _norm
 _RE_FOCALE_NUDA = re.compile(r"\b(\d{2,3})\s*(?:mm)?\s+f?\s*/?\s*(\d[.,]\d)\b")
-_RE_FOCALE = re.compile(r"\b(\d{2,3})(?:\s*-\s*(\d{2,3}))?\s*mm\b")
+_RE_FOCALE = re.compile(r"(?:\b|(?<=rf)|(?<=ef)|(?<=fe))(\d{2,3})(?:\s*-\s*(\d{2,3}))?\s*mm\b")
 _ATTACCHI = ("ef-s", "ef-m", "ef", "rf-s", "rf", "af-s", "af-p", "af-d", "af", "fe", "m42", "fd", "mft", "e-mount")
 
 
@@ -454,7 +462,7 @@ def _obiettivo_vintage(t, marca):
     if not 0.95 <= float(apertura) <= 8:
         return None
     serie = _serie_takumar(t) if marca == "takumar" else ""
-    attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + r"(?![a-z0-9])", t)), "")
+    attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + (r"(?![a-z])" if a in ("rf", "ef") else r"(?![a-z0-9])"), t)), "")
     return f"obiettivo {serie}{marca} {focale}mm f{apertura}" + (f" {attacco}" if attacco else "")
 
 
@@ -503,7 +511,7 @@ def _obiettivo_misure(t, marca):
         m_z = _RE_ZOOM_SENZA_MM.search(t)                     # "XF 16-50 f/2.8-4.8" senza "mm"
         if m_z:
             ap = m_z.group(3).replace(",", ".") + (("-" + m_z.group(4).replace(",", ".")) if m_z.group(4) else "")
-            attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + r"(?![a-z0-9])", t)), "")
+            attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + (r"(?![a-z])" if a in ("rf", "ef") else r"(?![a-z0-9])"), t)), "")
             return f"obiettivo {marca} {m_z.group(1)}-{m_z.group(2)}mm f{ap}" + (f" {attacco}" if attacco else "")
         return _obiettivo_vintage(t, marca) if marca in _MARCHE_VINTAGE else None
     resto = t[m_f.end() - 2:]                               # parte dopo "mm"
@@ -513,7 +521,7 @@ def _obiettivo_misure(t, marca):
     if not m_a:
         m_t = _RE_TSTOP.search(resto)                        # obiettivi cine: "35mm T1.5"
         if m_t and 0.95 <= float(m_t.group(1).replace(",", ".")) <= 8:
-            attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + r"(?![a-z0-9])", t)), "")
+            attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + (r"(?![a-z])" if a in ("rf", "ef") else r"(?![a-z0-9])"), t)), "")
             return f"obiettivo {marca} {m_f.group(1)}mm t{m_t.group(1).replace(',', '.')}" + \
                 (f" {attacco}" if attacco else "")
         return _obiettivo_vintage(t, marca) if marca in _MARCHE_VINTAGE else None   # "1:3.5/28mm"
@@ -524,7 +532,7 @@ def _obiettivo_misure(t, marca):
         apertura += "-" + m_a.group(2).replace(",", ".")
     suff = m_a.group(3) or ""
     focale = m_f.group(1) + (("-" + m_f.group(2)) if m_f.group(2) else "")
-    attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + r"(?![a-z0-9])", t)), "")
+    attacco = next((a for a in _ATTACCHI if re.search(r"(?<![a-z0-9])" + re.escape(a) + (r"(?![a-z])" if a in ("rf", "ef") else r"(?![a-z0-9])"), t)), "")
     serie = _serie_takumar(t) if marca == "takumar" else ""
     return f"obiettivo {serie}{marca} {focale}mm f{apertura}{suff}" + (f" {attacco}" if attacco else "")
 
@@ -993,6 +1001,29 @@ def salva_annunci(annunci, now, path=None):
     os.replace(tmp, path)
 
 
+FILE_RIPARAZIONE_141 = os.path.join(DIR_DATI, "riparazione_v141.txt")
+
+
+def ripara_usciti_vinted(annunci, now, path=None):
+    """v1.4.1, una volta sola: fino alla v1.4.0 il controllo Vinted segnava "uscito" QUALSIASI annuncio
+    (la scritta "articolo venduto" e' in ogni pagina). Gli usciti Vinted tornano attivi e vengono ricontrollati
+    col controllo nuovo (is_closed). Il file segnaposto in dati/ evita di ripetere la riparazione. Ritorna quanti."""
+    path = path or FILE_RIPARAZIONE_141
+    if os.path.exists(path):
+        return 0
+    n = 0
+    for a in annunci.values():
+        if a.piatt == "Vinted" and a.stato == "V":
+            a.stato, a.gone, a.prova = "A", 0.0, 0.0
+            a.ctrl = max(a.ctrl, now)                         # resta "attivo" abbastanza per essere ricontrollato
+            n += 1
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(f"{VERSIONE}: {n} annunci Vinted 'usciti' rimessi da ricontrollare il "
+                f"{datetime.fromtimestamp(now, timezone.utc).strftime('%d/%m/%Y %H:%M UTC')}\n")
+    return n
+
+
 def ricalcola_chiavi(annunci):
     """Riapplica le regole attuali ai titoli gia' salvati: con regole migliori lo storico si ripulisce subito
     (es. "Spatola bimby tm6" non e' piu' un Bimby TM6). Ritorna (tolti, cambiati)."""
@@ -1150,17 +1181,24 @@ def scarica_vinted(query, pagina=1):
 # ------------------------------------------------------------------------------
 # Controllo "annuncio ancora online?"  (euristica da verificare coi primi log)
 # ------------------------------------------------------------------------------
+# v1.4.1: niente "articolo venduto" (su Vinted c'e' in OGNI pagina: bottone "Visualizza l'articolo venduto")
 MARCATORI_USCITO = ("non e' piu' disponibile", "non è più disponibile", "annuncio non disponibile",
-                    "annuncio scaduto", "annuncio rimosso", "questo annuncio e' stato venduto",
-                    "articolo venduto", "\"is_closed\":true", "\"is_closed\": true", "item_is_closed")
+                    "annuncio scaduto", "annuncio rimosso", "questo annuncio e' stato venduto")
+# Vinted: il dato affidabile e' is_closed (nella pagina compare anche con le virgolette escapate: \"is_closed\":true)
+_RE_IS_CLOSED = re.compile(r'is_closed\\*"\s*:\s*(true|false)')
 
 
-def valuta_pagina_annuncio(status, testo):
+def valuta_pagina_annuncio(status, testo, piatt=""):
     """-> ('uscito', motivo) | ('attivo', '') | ('incerto', motivo)"""
     if status in (404, 410):
         return "uscito", f"http{status}"
     if status != 200:
         return "incerto", f"http{status}"
+    if piatt == "Vinted":
+        m = _RE_IS_CLOSED.search(testo or "")
+        if not m:
+            return "incerto", "is_closed_assente"
+        return ("uscito", "is_closed") if m.group(1) == "true" else ("attivo", "")
     low = (testo or "").lower()
     for m in MARCATORI_USCITO:
         if m in low:
@@ -1174,7 +1212,7 @@ def controlla_annuncio(a):
             r = sessione().get(a.url, headers=_headers(), timeout=8)
         else:
             r = cffi_requests.get(a.url, headers=_headers(), impersonate="chrome124", timeout=8)
-        return valuta_pagina_annuncio(r.status_code, r.text)
+        return valuta_pagina_annuncio(r.status_code, r.text, a.piatt)
     except Exception as e:
         return "incerto", type(e).__name__
 
@@ -1526,6 +1564,9 @@ def main():
         return 1
     annunci = carica_annunci()
     n0 = len(annunci)
+    riparati = ripara_usciti_vinted(annunci, now)
+    if riparati:
+        print(f"Riparazione {VERSIONE}: {riparati} annunci Vinted segnati 'usciti' per errore -> da ricontrollare", flush=True)
     tolti, cambiati = ricalcola_chiavi(annunci)
     print(f"Regole {VERSIONE}: {tolti} annunci gia' salvati ora esclusi (accessori, giochi, lotti...), "
           f"{cambiati} con chiave aggiornata", flush=True)
