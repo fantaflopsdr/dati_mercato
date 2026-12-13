@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797138865,
+ "aggiornato": 1797146481,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -257,8 +257,8 @@
   "boss bf-2": {
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": null,
-   "med": 155.0,
-   "n_attivi": 10,
+   "med": 150.0,
+   "n_attivi": 11,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 120.0,
@@ -2236,11 +2236,11 @@
   },
   "casio g-shock ga110": {
    "famiglia": "orologi",
-   "giorni_uscita_med": 0.1,
+   "giorni_uscita_med": 3.8,
    "med": 37.0,
-   "n_attivi": 11,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 10,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 33.0,
    "qualita": "richiesti",
    "rif": 24.75
@@ -2951,14 +2951,14 @@
   },
   "dyson airwrap": {
    "famiglia": "casa",
-   "giorni_uscita_med": 7.3,
+   "giorni_uscita_med": 7.4,
    "med": 320.0,
-   "n_attivi": 38,
-   "n_usciti": 6,
-   "n_usciti_rapidi": 6,
+   "n_attivi": 36,
+   "n_usciti": 8,
+   "n_usciti_rapidi": 8,
    "p25": 250.0,
    "qualita": "uscita",
-   "rif": 272.5
+   "rif": 305.0
   },
   "dyson supersonic": {
    "famiglia": "casa",
@@ -3765,11 +3765,11 @@
   },
   "garmin edge 540": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 215.0,
-   "n_attivi": 50,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 49,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 200.0,
    "qualita": "richiesti",
    "rif": 150.0
@@ -3831,11 +3831,11 @@
   },
   "garmin edge 830": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 169.0,
-   "n_attivi": 51,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 50,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 150.0,
    "qualita": "richiesti",
    "rif": 112.5
@@ -4348,11 +4348,11 @@
   },
   "garmin fenix 7x solar": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 295.0,
-   "n_attivi": 29,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 28,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 285.0,
    "qualita": "richiesti",
    "rif": 213.75
@@ -4370,11 +4370,11 @@
   },
   "garmin fenix 8 amoled": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 545.0,
-   "n_attivi": 37,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 36,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 490.0,
    "qualita": "richiesti",
    "rif": 367.5
@@ -4382,8 +4382,8 @@
   "garmin fenix 8 pro": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
-   "med": 670.0,
-   "n_attivi": 22,
+   "med": 690.0,
+   "n_attivi": 23,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 640.0,
@@ -4414,11 +4414,11 @@
   },
   "garmin fenix 9 pro": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 900.0,
-   "n_attivi": 28,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 27,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 860.0,
    "qualita": "richiesti",
    "rif": 645.0
@@ -4535,11 +4535,11 @@
   },
   "garmin forerunner 245": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 95.0,
-   "n_attivi": 58,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 57,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 90.0,
    "qualita": "richiesti",
    "rif": 67.5
@@ -4570,9 +4570,9 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 7.3,
    "med": 159.0,
-   "n_attivi": 88,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 87,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 149.0,
    "qualita": "richiesti",
    "rif": 111.75
@@ -4601,11 +4601,11 @@
   },
   "garmin forerunner 265": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 7.3,
+   "giorni_uscita_med": 7.4,
    "med": 240.0,
-   "n_attivi": 70,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 69,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 230.0,
    "qualita": "richiesti",
    "rif": 172.5
@@ -4678,11 +4678,11 @@
   },
   "garmin forerunner 55": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 89.0,
-   "n_attivi": 178,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 177,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 79.0,
    "qualita": "richiesti",
    "rif": 59.25
@@ -4953,11 +4953,11 @@
   },
   "garmin vivoactive 3": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 50.0,
-   "n_attivi": 63,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 62,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 39.0,
    "qualita": "richiesti",
    "rif": 29.25
@@ -4975,11 +4975,11 @@
   },
   "garmin vivoactive 4": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 70.0,
-   "n_attivi": 47,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 46,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 50.0,
    "qualita": "richiesti",
    "rif": 37.5
@@ -5646,11 +5646,11 @@
   },
   "hp 41cv": {
    "famiglia": "calcolatrici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 295.0,
-   "n_attivi": 8,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 7,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 230.0,
    "qualita": "richiesti",
    "rif": 172.5
@@ -6218,11 +6218,11 @@
   },
   "nintendo switch": {
    "famiglia": "console",
-   "giorni_uscita_med": 4.4,
+   "giorni_uscita_med": 5.0,
    "med": 150.0,
-   "n_attivi": 702,
-   "n_usciti": 14,
-   "n_usciti_rapidi": 14,
+   "n_attivi": 700,
+   "n_usciti": 16,
+   "n_usciti_rapidi": 16,
    "p25": 125.0,
    "qualita": "uscita",
    "rif": 140.0
@@ -6449,11 +6449,11 @@
   },
   "obiettivo canon 18-45mm f4.5-6.3 rf-s": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": 5.3,
+   "giorni_uscita_med": 6.4,
    "med": 379.0,
-   "n_attivi": 15,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 14,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 150.0,
    "qualita": "richiesti",
    "rif": 112.5
@@ -6648,8 +6648,8 @@
   "obiettivo canon 28mm f2.8 fd": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 62.0,
-   "n_attivi": 6,
+   "med": 65.0,
+   "n_attivi": 7,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 55.0,
@@ -7571,11 +7571,11 @@
   },
   "obiettivo panasonic 25mm f1.7": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 115.0,
-   "n_attivi": 4,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 3,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 110.0,
    "qualita": "insufficiente",
    "rif": null
@@ -7869,13 +7869,13 @@
   "obiettivo sigma 24-70mm f2.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 800.0,
-   "n_attivi": 19,
+   "med": 750.0,
+   "n_attivi": 20,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 625.0,
+   "p25": 599.0,
    "qualita": "richiesti",
-   "rif": 468.75
+   "rif": 449.25
   },
   "obiettivo sigma 24mm f1.4": {
    "famiglia": "obiettivo",
@@ -8099,11 +8099,11 @@
   },
   "obiettivo sony 16-50mm f3.5-5.6": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.6,
    "med": 85.0,
-   "n_attivi": 20,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 19,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 80.0,
    "qualita": "richiesti",
    "rif": 60.0
@@ -8596,12 +8596,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 7.5,
    "med": 100.0,
-   "n_attivi": 425,
-   "n_usciti": 7,
-   "n_usciti_rapidi": 7,
+   "n_attivi": 422,
+   "n_usciti": 10,
+   "n_usciti_rapidi": 10,
    "p25": 80.0,
    "qualita": "uscita",
-   "rif": 90.0
+   "rif": 99.0
   },
   "playstation 4 fat": {
    "famiglia": "console",
@@ -8749,8 +8749,8 @@
   "psp": {
    "famiglia": "console",
    "giorni_uscita_med": 5.8,
-   "med": 79.94,
-   "n_attivi": 421,
+   "med": 79.99,
+   "n_attivi": 422,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 59.0,
