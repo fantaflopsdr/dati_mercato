@@ -1,4 +1,4 @@
-# Report mercato (mercato v1.4.1) - 2026-12-13 21:47 UTC
+# Report mercato (mercato v1.4.1) - 2026-12-13 23:18 UTC
 
 ## Scelta delle nicchie
 
@@ -6,21 +6,21 @@ Criteri: almeno 5 annunci riconosciuti nuovi a settimana, almeno 60% di titoli r
 
 | nicchia | nuovi/settimana | % riconosciuti (ultima run) | dispersione prezzi | sottoprezzati | con esito | online >= 6h | giudizio |
 |---|---|---|---|---|---|---|---|
-| console | 3332 | 36% | 17% | 256 | 81 | 100% | no: sigle poco riconosciute |
-| fotocamera | 2021 | 50% | 15% | 70 | 36 | 100% | no: sigle poco riconosciute |
-| smartwatch | 1839 | 79% | 12% | 71 | 44 | 100% | adatta |
-| obiettivo | 1475 | 45% | 17% | 35 | 22 | 100% | no: sigle poco riconosciute |
-| action-cam-droni | 1400 | 70% | 14% | 99 | 54 | 100% | adatta |
-| cuffie | 755 | 78% | 17% | 53 | 27 | 100% | adatta |
-| gps-bici | 712 | 66% | 12% | 32 | 21 | 100% | adatta |
-| orologi | 618 | 20% | 20% | 35 | 16 | 100% | no: sigle poco riconosciute |
-| tastiere-pedali | 437 | 60% | 11% | 8 | 5 | 100% | adatta |
-| calcolatrici | 262 | 58% | 22% | 14 | 8 | 100% | no: sigle poco riconosciute |
-| tavolette | 123 | 50% | 24% | 18 | 11 | 100% | no: sigle poco riconosciute |
-| walkman | 119 | 35% | - | 0 | 0 | - | pochi dati |
-| fluke | 94 | 59% | 9% | 0 | 0 | - | pochi dati |
-| radio | 69 | 62% | 34% | 4 | 3 | 100% | pochi dati |
-| registratori | 36 | 80% | 12% | 3 | 2 | 100% | pochi dati |
+| console | 3203 | 37% | 17% | 256 | 81 | 100% | no: sigle poco riconosciute |
+| fotocamera | 2002 | 49% | 15% | 70 | 36 | 100% | no: sigle poco riconosciute |
+| smartwatch | 1767 | 79% | 12% | 71 | 44 | 100% | adatta |
+| obiettivo | 1439 | 45% | 17% | 35 | 22 | 100% | no: sigle poco riconosciute |
+| action-cam-droni | 1348 | 70% | 14% | 98 | 53 | 100% | adatta |
+| cuffie | 727 | 78% | 17% | 53 | 27 | 100% | adatta |
+| gps-bici | 709 | 66% | 12% | 32 | 21 | 100% | adatta |
+| orologi | 592 | 20% | 20% | 35 | 16 | 100% | no: sigle poco riconosciute |
+| tastiere-pedali | 432 | 61% | 11% | 8 | 5 | 100% | adatta |
+| calcolatrici | 254 | 58% | 22% | 14 | 8 | 100% | no: sigle poco riconosciute |
+| walkman | 120 | 19% | - | 0 | 0 | - | pochi dati |
+| tavolette | 120 | 50% | 24% | 18 | 11 | 100% | no: sigle poco riconosciute |
+| fluke | 90 | 59% | 9% | 0 | 0 | - | pochi dati |
+| radio | 68 | 62% | 34% | 4 | 3 | 100% | pochi dati |
+| registratori | 35 | 80% | 12% | 3 | 2 | 100% | pochi dati |
 | minidisc | 31 | 18% | 20% | 2 | 2 | 100% | pochi dati |
 | tastiere-pc | 1 | 20% | - | 0 | 0 | - | pochi dati |
 
@@ -56,44 +56,44 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | Vinted | nintendo switch | 65 | 165 | 0 | Nintendo switch tekoop! Of in ruil met psp |
 | Vinted | nintendo switch | 75 | 165 | 0 | Nintendo Switch |
 | Vinted | ricoh gr iiix | 458 | 675 | 0 | Ricoh GR IIIx Urban |
-| Subito | garmin edge 1050 | 230 | 300 | 2 | Garmin Edge 1050 |
+| Subito | garmin edge 1050 | 230 | 300 | 4 | Garmin Edge 1050 |
 | Subito | nintendo switch 2 | 270 | 418 | 0 | Console Nintendo Switch 2 da 256 GB |
 | Subito | nintendo switch | 120 | 165 | 0 | Nintendo Switch |
 | Subito | playstation 5 slim | 350 | 800 | 0 | PlayStation 5 slim disco 1tb (leggi descrizione) |
-| Subito | playstation 5 slim | 450 | 800 | 8 | PS5 Slim Disc Edition 1 TB + 2 DualSense |
+| Subito | playstation 5 slim | 450 | 800 | 9 | PS5 Slim Disc Edition 1 TB + 2 DualSense |
 | Subito | garmin edge 1040 | 140 | 214 | 8 | Garmin Edge 1040 |
 
 ## Riconoscimento per nicchia (ultima run)
 
 | nicchia | annunci visti | riconosciuti | % | adatta? |
 |---|---|---|---|---|
-| action-cam-droni | 158 | 111 | 70% | si |
+| action-cam-droni | 161 | 112 | 70% | si |
 | calcolatrici | 98 | 57 | 58% | da valutare |
-| console | 242 | 86 | 36% | da valutare |
+| console | 243 | 91 | 37% | da valutare |
 | cuffie | 120 | 93 | 78% | si |
 | fluke | 59 | 35 | 59% | da valutare |
-| fotocamera | 391 | 195 | 50% | da valutare |
+| fotocamera | 392 | 193 | 49% | da valutare |
 | gps-bici | 149 | 98 | 66% | si |
 | minidisc | 39 | 7 | 18% | da valutare |
-| obiettivo | 277 | 126 | 45% | da valutare |
+| obiettivo | 273 | 124 | 45% | da valutare |
 | orologi | 59 | 12 | 20% | da valutare |
 | radio | 50 | 31 | 62% | si |
 | registratori | 71 | 57 | 80% | si |
-| smartwatch | 180 | 142 | 79% | si |
+| smartwatch | 181 | 143 | 79% | si |
 | tastiere-pc | 5 | 1 | 20% | da valutare |
-| tastiere-pedali | 144 | 87 | 60% | si |
+| tastiere-pedali | 144 | 88 | 61% | si |
 | tavolette | 60 | 30 | 50% | da valutare |
-| walkman | 55 | 19 | 35% | da valutare |
+| walkman | 343 | 66 | 19% | da valutare |
 
 ## Per query (ultima run)
 
 | famiglia | piattaforma | query | visti | riconosciuti |
 |---|---|---|---|---|
 | action-cam-droni | Subito | dji mavic | 31 | 16 |
-| action-cam-droni | Subito | dji mic | 30 | 26 |
-| action-cam-droni | Subito | dji mini | 36 | 23 |
+| action-cam-droni | Subito | dji mic | 30 | 25 |
+| action-cam-droni | Subito | dji mini | 38 | 26 |
 | action-cam-droni | Subito | dji osmo | 32 | 24 |
-| action-cam-droni | Subito | gopro hero | 29 | 22 |
+| action-cam-droni | Subito | gopro hero | 30 | 21 |
 | calcolatrici | Subito | calcolatrice hp 48 | 12 | 2 |
 | calcolatrici | Subito | calcolatrice ti 84 | 11 | 7 |
 | calcolatrici | Subito | casio fx | 30 | 8 |
@@ -101,31 +101,31 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | calcolatrici | Subito | hp 41cv | 6 | 5 |
 | calcolatrici | Subito | hp 50g | 6 | 4 |
 | calcolatrici | Subito | ti-nspire | 30 | 28 |
-| console | Subito | game boy advance | 25 | 9 |
-| console | Subito | nintendo 3ds | 31 | 10 |
-| console | Subito | nintendo ds lite | 28 | 11 |
-| console | Subito | nintendo switch | 39 | 16 |
+| console | Subito | game boy advance | 25 | 11 |
+| console | Subito | nintendo 3ds | 31 | 13 |
+| console | Subito | nintendo ds lite | 28 | 12 |
+| console | Subito | nintendo switch | 40 | 14 |
 | console | Subito | playstation 2 slim | 31 | 19 |
 | console | Subito | playstation 4 slim | 29 | 13 |
 | console | Subito | psp | 26 | 3 |
-| console | Subito | xbox 360 | 33 | 5 |
+| console | Subito | xbox 360 | 33 | 6 |
 | cuffie | Subito | beyerdynamic dt | 30 | 24 |
 | cuffie | Subito | bose quietcomfort | 31 | 22 |
 | cuffie | Subito | cuffie sony wh | 29 | 25 |
 | cuffie | Subito | sennheiser hd | 30 | 22 |
 | fluke | Subito | fluke | 29 | 13 |
 | fluke | Subito | multimetro fluke | 30 | 22 |
-| fotocamera | Subito | canon eos | 36 | 25 |
+| fotocamera | Subito | canon eos | 36 | 23 |
 | fotocamera | Subito | canon ixus | 30 | 14 |
 | fotocamera | Subito | canon powershot | 30 | 16 |
 | fotocamera | Subito | fujifilm x | 29 | 17 |
 | fotocamera | Subito | fujifilm x100 | 28 | 10 |
-| fotocamera | Subito | lumix | 32 | 15 |
+| fotocamera | Subito | lumix | 35 | 16 |
 | fotocamera | Subito | nikon reflex | 34 | 19 |
 | fotocamera | Subito | olympus mju | 29 | 1 |
-| fotocamera | Subito | olympus tg | 23 | 4 |
+| fotocamera | Subito | olympus tg | 22 | 3 |
 | fotocamera | Subito | ricoh gr | 30 | 16 |
-| fotocamera | Subito | sony alpha | 31 | 16 |
+| fotocamera | Subito | sony alpha | 30 | 16 |
 | fotocamera | Subito | sony cyber-shot | 30 | 18 |
 | fotocamera | Subito | sony rx100 | 29 | 24 |
 | gps-bici | Subito | garmin camper | 30 | 14 |
@@ -136,14 +136,14 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | minidisc | Subito | minidisc sony | 29 | 3 |
 | minidisc | Subito | walkman minidisc | 10 | 4 |
 | obiettivo | Subito | obiettivo 50mm 1.8 | 30 | 19 |
-| obiettivo | Subito | obiettivo canon ef | 38 | 21 |
+| obiettivo | Subito | obiettivo canon ef | 35 | 20 |
 | obiettivo | Subito | obiettivo m42 | 30 | 8 |
 | obiettivo | Subito | obiettivo nikon af | 34 | 14 |
 | obiettivo | Subito | obiettivo samyang | 29 | 14 |
-| obiettivo | Subito | obiettivo sigma | 31 | 16 |
+| obiettivo | Subito | obiettivo sigma | 30 | 16 |
 | obiettivo | Subito | obiettivo tamron | 31 | 17 |
 | obiettivo | Subito | rokkor | 26 | 7 |
-| obiettivo | Subito | takumar | 28 | 10 |
+| obiettivo | Subito | takumar | 28 | 9 |
 | orologi | Subito | casio edifice | 29 | 0 |
 | orologi | Subito | casio g-shock | 30 | 12 |
 | radio | Subito | grundig satellit | 30 | 19 |
@@ -153,7 +153,7 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | registratori | Subito | zoom h1n | 11 | 11 |
 | registratori | Subito | zoom h4n | 14 | 13 |
 | registratori | Subito | zoom h5 | 16 | 9 |
-| smartwatch | Subito | garmin fenix | 31 | 29 |
+| smartwatch | Subito | garmin fenix | 32 | 30 |
 | smartwatch | Subito | garmin forerunner | 29 | 26 |
 | smartwatch | Subito | garmin venu | 30 | 24 |
 | smartwatch | Subito | garmin vivoactive | 30 | 24 |
@@ -166,51 +166,52 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | tastiere-pedali | Subito | pedale boss | 30 | 11 |
 | tastiere-pedali | Subito | roland tastiera | 30 | 20 |
 | tastiere-pedali | Subito | yamaha digital piano | 29 | 13 |
-| tastiere-pedali | Subito | yamaha psr | 29 | 21 |
+| tastiere-pedali | Subito | yamaha psr | 29 | 22 |
 | tavolette | Subito | tavoletta wacom | 30 | 6 |
 | tavolette | Subito | wacom intuos pro | 30 | 24 |
 | walkman | Subito | discman sony | 29 | 11 |
 | walkman | Subito | walkman sony | 26 | 8 |
-| walkman | Vinted | walkman sony | 0 | 0 |
+| walkman | Vinted | discman | 96 | 3 |
+| walkman | Vinted | walkman sony | 192 | 44 |
 
 ## Chiavi con piu' osservazioni
 
 | chiave | attivi | usciti | usciti <=14g | mediana | p25 | riferimento | qualita |
 |---|---|---|---|---|---|---|---|
-| nintendo switch | 728 | 14 | 14 | 150.0 | 125.0 | 165.0 | uscita |
+| nintendo switch | 729 | 14 | 14 | 150.0 | 125.0 | 165.0 | uscita |
 | psp | 427 | 2 | 2 | 79.9 | 59.0 | 44.25 | richiesti |
-| playstation 4 | 422 | 5 | 5 | 100.0 | 80.0 | 135.0 | uscita |
+| playstation 4 | 424 | 5 | 5 | 100.0 | 80.0 | 135.0 | uscita |
 | nintendo ds lite | 348 | 4 | 4 | 50.0 | 40.0 | 30.0 | richiesti |
 | nintendo ds | 347 | 3 | 3 | 50.0 | 40.0 | 30.0 | richiesti |
 | garmin forerunner 55 | 214 | 0 | 0 | 90.0 | 79.0 | 59.25 | richiesti |
 | nintendo switch oled | 185 | 7 | 7 | 219.5 | 199.0 | 205.0 | uscita |
 | game boy color | 173 | 1 | 1 | 82.0 | 75.0 | 56.25 | richiesti |
+| nintendo switch 2 | 159 | 9 | 9 | 400.0 | 380.0 | 417.5 | uscita |
 | playstation 4 slim | 164 | 4 | 4 | 120.0 | 100.0 | 75.0 | richiesti |
-| nintendo switch 2 | 158 | 9 | 9 | 400.0 | 380.0 | 417.5 | uscita |
 | garmin vivoactive 5 | 164 | 1 | 1 | 120.0 | 109.0 | 81.75 | richiesti |
 | dji osmo pocket 3 | 160 | 4 | 4 | 300.0 | 260.0 | 195.0 | richiesti |
-| dji neo | 143 | 1 | 1 | 179.0 | 120.0 | 90.0 | richiesti |
+| dji neo | 142 | 1 | 1 | 179.0 | 118.0 | 88.5 | richiesti |
 | nintendo switch lite | 120 | 5 | 5 | 112.5 | 95.0 | 95.0 | uscita |
 | garmin edge 530 | 117 | 1 | 1 | 140.0 | 125.0 | 93.75 | richiesti |
 | garmin forerunner 165 | 107 | 0 | 0 | 150.0 | 132.5 | 99.38 | richiesti |
-| garmin fenix 8 | 100 | 1 | 1 | 542.5 | 500.0 | 375.0 | richiesti |
+| garmin fenix 8 | 98 | 3 | 3 | 542.5 | 500.0 | 375.0 | richiesti |
 | garmin venu 3s | 100 | 1 | 1 | 200.0 | 175.0 | 131.25 | richiesti |
-| garmin forerunner 255 | 100 | 0 | 0 | 157.0 | 145.0 | 108.75 | richiesti |
+| garmin forerunner 255 | 99 | 1 | 1 | 157.0 | 145.0 | 108.75 | richiesti |
 | obiettivo canon 50mm f1.8 ef | 98 | 2 | 2 | 79.0 | 60.0 | 45.0 | richiesti |
 | dji mini 2 | 98 | 0 | 0 | 230.0 | 190.0 | 142.5 | richiesti |
 | game boy advance | 89 | 2 | 2 | 99.99 | 75.0 | 56.25 | richiesti |
 | casio fx-cg50 | 89 | 0 | 0 | 70.0 | 60.0 | 45.0 | richiesti |
-| dji mini 4 pro | 85 | 1 | 1 | 650.0 | 599.0 | 449.25 | richiesti |
+| dji mini 4 pro | 85 | 0 | 0 | 650.0 | 599.0 | 449.25 | richiesti |
 | nintendo dsi | 84 | 1 | 1 | 53.45 | 45.0 | 33.75 | richiesti |
 | garmin fenix 6 pro | 83 | 1 | 1 | 170.0 | 139.0 | 104.25 | richiesti |
 | canon eos 2000d | 84 | 0 | 0 | 255.0 | 230.0 | 172.5 | richiesti |
 | bose qc ultra | 81 | 0 | 0 | 190.0 | 169.0 | 126.75 | richiesti |
-| dji mini 3 | 77 | 1 | 1 | 300.0 | 275.0 | 206.25 | richiesti |
-| garmin venu 2s | 78 | 0 | 0 | 90.0 | 70.0 | 52.5 | richiesti |
+| dji mini 3 | 78 | 1 | 1 | 310.0 | 275.0 | 206.25 | richiesti |
+| garmin venu 2s | 79 | 0 | 0 | 90.0 | 70.0 | 52.5 | richiesti |
+| game boy advance sp | 76 | 1 | 1 | 92.0 | 79.99 | 59.99 | richiesti |
 | casio f91w | 77 | 0 | 0 | 14.99 | 10.0 | 7.5 | richiesti |
-| game boy advance sp | 75 | 1 | 1 | 93.45 | 79.99 | 59.99 | richiesti |
 | garmin vivoactive 3 | 76 | 0 | 0 | 50.0 | 40.0 | 30.0 | richiesti |
-| playstation 5 slim | 67 | 7 | 7 | 799.0 | 700.0 | 799.5 | uscita |
+| playstation 5 slim | 68 | 7 | 7 | 799.0 | 700.0 | 799.5 | uscita |
 | garmin venu sq | 74 | 0 | 0 | 60.0 | 49.0 | 36.75 | richiesti |
 | sony wh-1000xm5 | 73 | 0 | 0 | 160.0 | 150.0 | 112.5 | richiesti |
 | casio a158w | 73 | 0 | 0 | 20.0 | 14.0 | 10.5 | richiesti |
@@ -220,38 +221,36 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 
 ## Diagnostica controlli annunci scomparsi
 
-- controllo_attivo: 17
-- controllo_incerto_http403: 18
-- controllo_incerto_http429: 1
-- controllo_uscito_http404: 11
-- controllo_uscito_is_closed: 13
+- controllo_attivo: 20
+- controllo_incerto_http403: 21
+- controllo_uscito_http404: 9
+- controllo_uscito_is_closed: 10
 
 ## Titoli non riconosciuti (campione ultima run)
 
-- Dji Mini Pro 4  DJI RC2
-- Tomodachi life Nintendo 3ds
-- Canon Prima Zoom 76 fotocamera a pellicola 35mm
-- Samyang 8mm f/3.5 UMC Fisheye CS ii
-obiettivo 
-CS
-- gioco
-- Cronografo Casio Edifice
-- Casio G-shock 
-- Radio grundig satellit
-- Ps4 slim 1tb+4 giochi
-- Fotocamwra subacquea
-- FOTOCAMERA CANON IXUS + SD SSK DA 1 GB E MINI TREP
-- Sony ICF-SW55 Radio a onde corte World Band
-- Minolta Dynax 40 + AF 28-100mm,  NOS, Scatola, Kit
-- Nikon D70S + 18/70mm- scatti 21/k
-- Canon EOS RP full frame + adattatore EF + grip
-- Stampante termica HP 82143A packard
-- Piano digitale Yamaha arius ydp 165
-- LETTORE CD SONY 51 DISCHI TELECOMANDO USCITA OTTIC
-- Leica M Minolta Rokkor 40 f/2
-- Pokemon Smeraldo italiano ORIGINALE GBA
-- DJI Mini 5 Pro Fly More Combo +Care refre14  mesi
-- Cinturino originale Garmin vari modelli
-- Fotocamera Canon IXUS
-- Obiettivo Pentax
-- Set documentazione SONY
+- Calcolatrice HP 48GII (HP 48 G2)
+- Set playstation 2-1
+- Discman Sony Walkman reproductor cd
+- Multimetro Trms Fluke Italia srl - FLK1592842 179
+- Casio G-shock
+- Controller xbox
+- padali per chitarra 
+- Nintendo DS Lite completa di accessori e giochi
+
+- Lecteur cd enfant philips
+- Sony Sports Walkman SRF-87 FM Radio with MDR-W14 Headphones
+- Canon eos R100
+- Lettore CD SONY DISCMAN D 35
+- cuffie bose
+- Dji Mavic 240W power adapter
+- Set 4 adattatori ricarica USB-C per Garmin Fenix
+- Supporto X mp gear roland
+- Lotto di fotocamere anni 2000 funzionanti
+- pedali Death metal  Acoustic simulator
+- Olympus μ [mju:] Zoom 140Fotocamera Analogica
+- Radio CD/mp3 Gulli
+- Raro walkman Punto Azul Rs-2 imitación Sony Tps L2
+- Ps4 Slim 1TB + Controller + 5 Giochi
+- DJI Mavic Air Fly More Combo – Pari al Nuovo
+- cavo KIMBER GQ -24 per cuffia Beyerdynamic DT 900
+- Picross DS + Sudoku Master Nintendo DS nuovi sigil
