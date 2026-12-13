@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797130987,
+ "aggiornato": 1797138865,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -47,11 +47,11 @@
   },
   "bimby tm31": {
    "famiglia": "casa",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.5,
    "med": 200.0,
-   "n_attivi": 20,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 19,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 160.0,
    "qualita": "richiesti",
    "rif": 120.0
@@ -1983,11 +1983,11 @@
   },
   "casio f91w": {
    "famiglia": "orologi",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.5,
    "med": 13.75,
-   "n_attivi": 79,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 78,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 10.0,
    "qualita": "richiesti",
    "rif": 7.5
@@ -2104,11 +2104,11 @@
   },
   "casio fx-991es": {
    "famiglia": "calcolatrici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.5,
    "med": 10.0,
-   "n_attivi": 7,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 6,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 10.0,
    "qualita": "insufficiente",
    "rif": null
@@ -2258,11 +2258,11 @@
   },
   "casio g-shock ga2100": {
    "famiglia": "orologi",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.5,
    "med": 60.0,
    "n_attivi": 73,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 49.0,
    "qualita": "richiesti",
    "rif": 36.75
@@ -2280,11 +2280,11 @@
   },
   "casio g-shock gba900": {
    "famiglia": "orologi",
-   "giorni_uscita_med": 1.0,
+   "giorni_uscita_med": 4.3,
    "med": 57.5,
-   "n_attivi": 5,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 4,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 45.0,
    "qualita": "insufficiente",
    "rif": null
@@ -3468,22 +3468,22 @@
   },
   "game boy classic": {
    "famiglia": "console",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.5,
    "med": 84.0,
-   "n_attivi": 27,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 26,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 79.0,
    "qualita": "richiesti",
    "rif": 59.25
   },
   "game boy color": {
    "famiglia": "console",
-   "giorni_uscita_med": 7.4,
+   "giorni_uscita_med": 7.5,
    "med": 82.5,
-   "n_attivi": 186,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 184,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 75.0,
    "qualita": "richiesti",
    "rif": 56.25
@@ -4359,11 +4359,11 @@
   },
   "garmin fenix 8": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 1.9,
+   "giorni_uscita_med": 3.8,
    "med": 535.0,
-   "n_attivi": 90,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 89,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 499.0,
    "qualita": "richiesti",
    "rif": 374.25
@@ -6086,11 +6086,11 @@
   },
   "nintendo 3ds": {
    "famiglia": "console",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.5,
    "med": 120.0,
-   "n_attivi": 59,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 58,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 110.0,
    "qualita": "richiesti",
    "rif": 82.5
@@ -6108,11 +6108,11 @@
   },
   "nintendo ds": {
    "famiglia": "console",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 7.5,
    "med": 50.0,
-   "n_attivi": 348,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 345,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 40.0,
    "qualita": "richiesti",
    "rif": 30.0
@@ -6218,25 +6218,25 @@
   },
   "nintendo switch": {
    "famiglia": "console",
-   "giorni_uscita_med": 3.9,
+   "giorni_uscita_med": 4.4,
    "med": 150.0,
-   "n_attivi": 705,
-   "n_usciti": 11,
-   "n_usciti_rapidi": 11,
+   "n_attivi": 702,
+   "n_usciti": 14,
+   "n_usciti_rapidi": 14,
    "p25": 125.0,
    "qualita": "uscita",
-   "rif": 155.0
+   "rif": 140.0
   },
   "nintendo switch 2": {
    "famiglia": "console",
-   "giorni_uscita_med": 3.9,
+   "giorni_uscita_med": 4.3,
    "med": 400.0,
-   "n_attivi": 154,
-   "n_usciti": 7,
-   "n_usciti_rapidi": 7,
+   "n_attivi": 153,
+   "n_usciti": 8,
+   "n_usciti_rapidi": 8,
    "p25": 380.0,
    "qualita": "uscita",
-   "rif": 420.0
+   "rif": 410.0
   },
   "nintendo switch lite": {
    "famiglia": "console",
@@ -6251,14 +6251,14 @@
   },
   "nintendo switch oled": {
    "famiglia": "console",
-   "giorni_uscita_med": 3.7,
+   "giorni_uscita_med": 5.3,
    "med": 210.0,
-   "n_attivi": 191,
-   "n_usciti": 6,
-   "n_usciti_rapidi": 6,
+   "n_attivi": 189,
+   "n_usciti": 8,
+   "n_usciti_rapidi": 8,
    "p25": 195.0,
    "qualita": "uscita",
-   "rif": 252.5
+   "rif": 202.5
   },
   "nintendo wii": {
    "famiglia": "console",
@@ -8594,14 +8594,14 @@
   },
   "playstation 4": {
    "famiglia": "console",
-   "giorni_uscita_med": 1.4,
+   "giorni_uscita_med": 7.5,
    "med": 100.0,
-   "n_attivi": 430,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 425,
+   "n_usciti": 7,
+   "n_usciti_rapidi": 7,
    "p25": 80.0,
-   "qualita": "richiesti",
-   "rif": 60.0
+   "qualita": "uscita",
+   "rif": 90.0
   },
   "playstation 4 fat": {
    "famiglia": "console",
@@ -8627,14 +8627,14 @@
   },
   "playstation 4 slim": {
    "famiglia": "console",
-   "giorni_uscita_med": 6.3,
+   "giorni_uscita_med": 7.4,
    "med": 120.0,
-   "n_attivi": 168,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "n_attivi": 166,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 100.0,
-   "qualita": "richiesti",
-   "rif": 75.0
+   "qualita": "uscita",
+   "rif": 110.0
   },
   "playstation 5": {
    "famiglia": "console",
