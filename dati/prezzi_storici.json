@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797292455,
+ "aggiornato": 1797299956,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -268,11 +268,11 @@
   "boss ce-3": {
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": null,
-   "med": 80.0,
-   "n_attivi": 3,
+   "med": 90.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 70.0,
+   "p25": 80.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -949,11 +949,11 @@
   },
   "canon eos 1100d": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 9.4,
    "med": 132.5,
-   "n_attivi": 63,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 62,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 100.0,
    "qualita": "richiesti",
    "rif": 75.0
@@ -1103,11 +1103,11 @@
   },
   "canon eos 4000d": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 9.4,
    "med": 215.0,
-   "n_attivi": 49,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 48,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 190.0,
    "qualita": "richiesti",
    "rif": 142.5
@@ -1225,11 +1225,11 @@
   "canon eos 50e": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 25.0,
-   "n_attivi": 3,
+   "med": 62.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 15.0,
+   "p25": 25.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -1268,11 +1268,11 @@
   },
   "canon eos 5d mark iii": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 9.4,
    "med": 565.0,
-   "n_attivi": 13,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 12,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 450.0,
    "qualita": "richiesti",
    "rif": 337.5
@@ -1290,11 +1290,11 @@
   },
   "canon eos 600d": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 9.4,
    "med": 200.0,
    "n_attivi": 38,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 150.0,
    "qualita": "richiesti",
    "rif": 112.5
@@ -1390,13 +1390,13 @@
   "canon eos 750d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 309.0,
-   "n_attivi": 18,
+   "med": 304.5,
+   "n_attivi": 19,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 290.0,
+   "p25": 270.0,
    "qualita": "richiesti",
-   "rif": 217.5
+   "rif": 202.5
   },
   "canon eos 760": {
    "famiglia": "fotocamera",
@@ -1929,8 +1929,8 @@
   "canon powershot a400": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 45.12,
-   "n_attivi": 5,
+   "med": 47.56,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 27.99,
@@ -2137,11 +2137,11 @@
   },
   "casio a158w": {
    "famiglia": "orologi",
-   "giorni_uscita_med": 9.0,
+   "giorni_uscita_med": 9.2,
    "med": 20.0,
-   "n_attivi": 71,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 70,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 14.0,
    "qualita": "richiesti",
    "rif": 10.5
@@ -2260,12 +2260,12 @@
    "famiglia": "orologi",
    "giorni_uscita_med": 8.9,
    "med": 15.0,
-   "n_attivi": 70,
-   "n_usciti": 5,
-   "n_usciti_rapidi": 5,
+   "n_attivi": 69,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 10.0,
-   "qualita": "richiesti",
-   "rif": 7.5
+   "qualita": "uscita",
+   "rif": 15.0
   },
   "casio fx-180p": {
    "famiglia": "calcolatrici",
@@ -2742,11 +2742,11 @@
   },
   "dji mavic mini": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 5.6,
+   "giorni_uscita_med": 7.5,
    "med": 170.0,
-   "n_attivi": 57,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 56,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 126.0,
    "qualita": "richiesti",
    "rif": 94.5
@@ -3965,7 +3965,7 @@
    "famiglia": "gps-bici",
    "giorni_uscita_med": 9.2,
    "med": 140.0,
-   "n_attivi": 118,
+   "n_attivi": 117,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 125.0,
@@ -3974,11 +3974,11 @@
   },
   "garmin edge 540": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": 8.8,
+   "giorni_uscita_med": null,
    "med": 210.0,
    "n_attivi": 55,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
    "p25": 200.0,
    "qualita": "richiesti",
    "rif": 150.0
@@ -4040,11 +4040,11 @@
   },
   "garmin edge 830": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": 8.9,
-   "med": 165.0,
+   "giorni_uscita_med": 9.0,
+   "med": 167.0,
    "n_attivi": 60,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 150.0,
    "qualita": "richiesti",
    "rif": 112.5
@@ -4735,9 +4735,9 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 9.0,
    "med": 150.0,
-   "n_attivi": 106,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 105,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 134.46,
    "qualita": "richiesti",
    "rif": 100.84
@@ -4845,12 +4845,12 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 9.0,
    "med": 99.0,
-   "n_attivi": 25,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "n_attivi": 23,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 80.0,
-   "qualita": "richiesti",
-   "rif": 60.0
+   "qualita": "uscita",
+   "rif": 115.0
   },
   "garmin forerunner 25": {
    "famiglia": "smartwatch",
@@ -4865,11 +4865,11 @@
   },
   "garmin forerunner 255": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 9.4,
    "med": 159.0,
-   "n_attivi": 101,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 100,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 145.0,
    "qualita": "richiesti",
    "rif": 108.75
@@ -4898,14 +4898,14 @@
   },
   "garmin forerunner 265": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 8.9,
+   "giorni_uscita_med": 9.4,
    "med": 240.0,
-   "n_attivi": 70,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 67,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 230.0,
-   "qualita": "richiesti",
-   "rif": 172.5
+   "qualita": "uscita",
+   "rif": 240.0
   },
   "garmin forerunner 265 music": {
    "famiglia": "smartwatch",
@@ -4953,11 +4953,11 @@
   },
   "garmin forerunner 45": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 9.0,
+   "giorni_uscita_med": 9.2,
    "med": 60.0,
-   "n_attivi": 45,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 44,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 50.0,
    "qualita": "richiesti",
    "rif": 37.5
@@ -4977,12 +4977,12 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 9.0,
    "med": 90.0,
-   "n_attivi": 223,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 222,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 79.0,
-   "qualita": "richiesti",
-   "rif": 59.25
+   "qualita": "uscita",
+   "rif": 90.0
   },
   "garmin forerunner 570": {
    "famiglia": "smartwatch",
@@ -5041,11 +5041,11 @@
   },
   "garmin forerunner 745": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 9.4,
    "med": 120.0,
-   "n_attivi": 33,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 30,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 89.0,
    "qualita": "richiesti",
    "rif": 66.75
@@ -5252,7 +5252,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 9.3,
    "med": 200.0,
-   "n_attivi": 101,
+   "n_attivi": 100,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 180.0,
@@ -5329,7 +5329,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
    "med": 50.0,
-   "n_attivi": 72,
+   "n_attivi": 71,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 39.0,
@@ -5384,7 +5384,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
    "med": 180.0,
-   "n_attivi": 66,
+   "n_attivi": 65,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 160.0,
@@ -6659,13 +6659,13 @@
   "obiettivo canon 10-18mm f4.5-5.6 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 109.0,
-   "n_attivi": 7,
+   "med": 114.5,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 95.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "p25": 99.0,
+   "qualita": "richiesti",
+   "rif": 74.25
   },
   "obiettivo canon 10-22mm f3.5-4.5 ef-s": {
    "famiglia": "obiettivo",
@@ -6714,13 +6714,13 @@
   "obiettivo canon 100mm f2.8 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 279.0,
-   "n_attivi": 7,
+   "med": 274.5,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 220.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "qualita": "richiesti",
+   "rif": 165.0
   },
   "obiettivo canon 135mm f3.5": {
    "famiglia": "obiettivo",
@@ -6730,6 +6730,17 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 22.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "obiettivo canon 135mm f3.5 fd": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 42.5,
+   "n_attivi": 4,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 40.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -6747,11 +6758,11 @@
   "obiettivo canon 15-85mm f3.5-5.6 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 150.0,
-   "n_attivi": 3,
+   "med": 190.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 149.0,
+   "p25": 150.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -6769,22 +6780,22 @@
   "obiettivo canon 16-35mm f2.8 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 410.0,
-   "n_attivi": 3,
+   "med": 455.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 260.0,
+   "p25": 410.0,
    "qualita": "insufficiente",
    "rif": null
   },
   "obiettivo canon 16-35mm f4 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 419.0,
-   "n_attivi": 3,
+   "med": 414.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 300.0,
+   "p25": 409.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -6802,30 +6813,30 @@
   "obiettivo canon 17-55mm f2.8 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 272.5,
-   "n_attivi": 4,
+   "med": 332.5,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 225.0,
+   "p25": 320.0,
    "qualita": "insufficiente",
    "rif": null
   },
   "obiettivo canon 17-85mm f4-5.6 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 67.5,
-   "n_attivi": 4,
+   "med": 75.0,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 60.0,
+   "p25": 74.99,
    "qualita": "insufficiente",
    "rif": null
   },
   "obiettivo canon 18-135mm f3.5-5.6 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 9.0,
-   "med": 157.5,
-   "n_attivi": 11,
+   "med": 165.0,
+   "n_attivi": 12,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 125.0,
@@ -6868,13 +6879,24 @@
   "obiettivo canon 18-55mm f3.5-5.6 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 4.3,
-   "med": 49.0,
-   "n_attivi": 16,
+   "med": 45.5,
+   "n_attivi": 17,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 40.0,
    "qualita": "richiesti",
    "rif": 30.0
+  },
+  "obiettivo canon 22mm f2 ef-m": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 210.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 180.0,
+   "qualita": "insufficiente",
+   "rif": null
   },
   "obiettivo canon 24-105mm f3.5-5.6 ef": {
    "famiglia": "obiettivo",
@@ -6890,8 +6912,8 @@
   "obiettivo canon 24-105mm f4 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 359.5,
-   "n_attivi": 8,
+   "med": 350.0,
+   "n_attivi": 9,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 290.0,
@@ -6956,13 +6978,13 @@
   "obiettivo canon 24mm f2.8 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 115.0,
-   "n_attivi": 7,
+   "med": 112.5,
+   "n_attivi": 10,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 90.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "p25": 100.0,
+   "qualita": "richiesti",
+   "rif": 75.0
   },
   "obiettivo canon 28-105mm f3.5-4.5 ef": {
    "famiglia": "obiettivo",
@@ -7033,13 +7055,13 @@
   "obiettivo canon 28mm f2.8 fd": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 65.0,
-   "n_attivi": 7,
+   "med": 70.0,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 55.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "p25": 59.0,
+   "qualita": "richiesti",
+   "rif": 44.25
   },
   "obiettivo canon 35-105mm f3.5 fd": {
    "famiglia": "obiettivo",
@@ -7055,13 +7077,13 @@
   "obiettivo canon 35-80mm f4-5.6 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 32.0,
-   "n_attivi": 6,
+   "med": 32.5,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 28.5,
-   "qualita": "insufficiente",
-   "rif": null
+   "p25": 30.0,
+   "qualita": "richiesti",
+   "rif": 22.5
   },
   "obiettivo canon 35mm f1.8 rf": {
    "famiglia": "obiettivo",
@@ -7082,6 +7104,17 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 350.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "obiettivo canon 40mm f2.8 ef": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 110.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 110.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -7122,7 +7155,7 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 140.0,
-   "n_attivi": 18,
+   "n_attivi": 20,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 129.0,
@@ -7133,18 +7166,18 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": 8.9,
    "med": 90.0,
-   "n_attivi": 9,
+   "n_attivi": 10,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 85.0,
+   "p25": 80.0,
    "qualita": "richiesti",
-   "rif": 63.75
+   "rif": 60.0
   },
   "obiettivo canon 50mm f1.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 8.8,
    "med": 77.0,
-   "n_attivi": 21,
+   "n_attivi": 24,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 70.0,
@@ -7154,8 +7187,8 @@
   "obiettivo canon 50mm f1.8 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 8.5,
-   "med": 75.0,
-   "n_attivi": 98,
+   "med": 77.5,
+   "n_attivi": 104,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 60.0,
@@ -7165,19 +7198,19 @@
   "obiettivo canon 50mm f1.8 fd": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 8.9,
-   "med": 50.0,
-   "n_attivi": 19,
+   "med": 49.5,
+   "n_attivi": 24,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 40.0,
+   "p25": 38.0,
    "qualita": "richiesti",
-   "rif": 30.0
+   "rif": 28.5
   },
   "obiettivo canon 50mm f1.8 rf": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 8.9,
-   "med": 167.0,
-   "n_attivi": 19,
+   "med": 169.0,
+   "n_attivi": 20,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 150.0,
@@ -7217,11 +7250,22 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "obiettivo canon 70-150mm f4.5 fd": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 35.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 25.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "obiettivo canon 70-200mm f2 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 825.0,
-   "n_attivi": 6,
+   "med": 850.0,
+   "n_attivi": 7,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 740.0,
@@ -7243,7 +7287,7 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 350.0,
-   "n_attivi": 13,
+   "n_attivi": 14,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 350.0,
@@ -7261,6 +7305,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "obiettivo canon 70-300mm f4-5.6 ef": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 204.5,
+   "n_attivi": 4,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 180.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "obiettivo canon 75-300mm f4-5.6 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
@@ -7275,8 +7330,8 @@
   "obiettivo canon 80-200mm f4.5-5.6 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 66.1,
-   "n_attivi": 3,
+   "med": 50.55,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 35.0,
@@ -7286,11 +7341,11 @@
   "obiettivo canon 85mm f1.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 175.0,
-   "n_attivi": 3,
+   "med": 180.0,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 55.0,
+   "p25": 175.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -8144,8 +8199,8 @@
   "obiettivo sigma 10-20mm f4-5.6": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 120.0,
-   "n_attivi": 11,
+   "med": 112.5,
+   "n_attivi": 10,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 95.0,
@@ -8199,13 +8254,13 @@
   "obiettivo sigma 16mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 269.5,
-   "n_attivi": 12,
+   "med": 269.0,
+   "n_attivi": 11,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 250.0,
+   "p25": 249.0,
    "qualita": "richiesti",
-   "rif": 187.5
+   "rif": 186.75
   },
   "obiettivo sigma 16mm f1.4 e-mount": {
    "famiglia": "obiettivo",
@@ -8507,22 +8562,22 @@
   "obiettivo sigma 70-200mm f2.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 400.0,
-   "n_attivi": 4,
+   "med": 315.0,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 350.0,
+   "p25": 280.0,
    "qualita": "insufficiente",
    "rif": null
   },
   "obiettivo sigma 70-210mm f4-5.6": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 37.5,
-   "n_attivi": 5,
+   "med": 30.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 35.0,
+   "p25": 25.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -8536,6 +8591,17 @@
    "p25": 50.0,
    "qualita": "richiesti",
    "rif": 37.5
+  },
+  "obiettivo sigma 70-300mm f4-5.6 af": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 60.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 57.0,
+   "qualita": "insufficiente",
+   "rif": null
   },
   "obiettivo sigma 70-300mm f4-5.6 ef": {
    "famiglia": "obiettivo",
@@ -8801,6 +8867,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "obiettivo tamron 10-24mm f3.5-4.5": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 250.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 84.99,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "obiettivo tamron 150-600mm f5-6.3": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 5.9,
@@ -8837,8 +8914,8 @@
   "obiettivo tamron 18-200mm f3.5-6.3": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 79.95,
-   "n_attivi": 4,
+   "med": 89.9,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 70.0,
@@ -9750,11 +9827,11 @@
   "sennheiser momentum 3": {
    "famiglia": "cuffie",
    "giorni_uscita_med": null,
-   "med": 122.5,
-   "n_attivi": 4,
+   "med": 135.0,
+   "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 110.0,
+   "p25": 100.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -11168,11 +11245,11 @@
   },
   "sony zve10": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": 8.8,
-   "med": 490.0,
+   "giorni_uscita_med": null,
+   "med": 487.5,
    "n_attivi": 13,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
    "p25": 450.0,
    "qualita": "richiesti",
    "rif": 337.5
