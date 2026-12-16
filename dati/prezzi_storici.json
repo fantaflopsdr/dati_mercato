@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797400491,
+ "aggiornato": 1797405486,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -5086,8 +5086,8 @@
   "garmin forerunner 165 music": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
-   "med": 174.5,
-   "n_attivi": 16,
+   "med": 170.0,
+   "n_attivi": 15,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 150.0,
@@ -5219,7 +5219,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
    "med": 245.0,
-   "n_attivi": 62,
+   "n_attivi": 61,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 230.0,
@@ -5703,7 +5703,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.2,
    "med": 125.0,
-   "n_attivi": 161,
+   "n_attivi": 160,
    "n_usciti": 13,
    "n_usciti_rapidi": 13,
    "p25": 109.0,
