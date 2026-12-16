@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797377707,
+ "aggiornato": 1797381877,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -300,11 +300,11 @@
   },
   "boss cs-3": {
    "famiglia": "tastiere-pedali",
-   "giorni_uscita_med": 9.9,
+   "giorni_uscita_med": 10.1,
    "med": 59.5,
-   "n_attivi": 15,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 14,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 53.0,
    "qualita": "richiesti",
    "rif": 39.75
@@ -443,11 +443,11 @@
   },
   "boss gt-1": {
    "famiglia": "tastiere-pedali",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 10.3,
    "med": 127.5,
-   "n_attivi": 8,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 7,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 120.0,
    "qualita": "richiesti",
    "rif": 90.0
@@ -553,11 +553,11 @@
   },
   "boss ml-2": {
    "famiglia": "tastiere-pedali",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 10.3,
    "med": 52.5,
-   "n_attivi": 6,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 5,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 48.0,
    "qualita": "insufficiente",
    "rif": null
@@ -1577,8 +1577,8 @@
   "canon eos r10": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 735.0,
-   "n_attivi": 12,
+   "med": 720.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 680.0,
@@ -4151,8 +4151,8 @@
   "garmin camper 795": {
    "famiglia": "gps-bici",
    "giorni_uscita_med": null,
-   "med": 240.0,
-   "n_attivi": 11,
+   "med": 230.0,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 200.0,
@@ -4183,11 +4183,11 @@
   },
   "garmin edge 1030": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 10.3,
    "med": 175.0,
-   "n_attivi": 44,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 43,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 159.95,
    "qualita": "richiesti",
    "rif": 119.96
@@ -4326,22 +4326,22 @@
   },
   "garmin edge 530": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": 9.4,
+   "giorni_uscita_med": 10.1,
    "med": 140.0,
-   "n_attivi": 114,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 112,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 125.0,
-   "qualita": "richiesti",
-   "rif": 93.75
+   "qualita": "uscita",
+   "rif": 135.0
   },
   "garmin edge 540": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": 9.9,
+   "giorni_uscita_med": 10.1,
    "med": 210.0,
-   "n_attivi": 47,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 46,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 200.0,
    "qualita": "richiesti",
    "rif": 150.0
@@ -4392,11 +4392,11 @@
   },
   "garmin edge 820": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 10.3,
    "med": 80.0,
-   "n_attivi": 17,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 16,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 79.0,
    "qualita": "richiesti",
    "rif": 59.25
@@ -5296,12 +5296,12 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
    "med": 89.0,
-   "n_attivi": 221,
+   "n_attivi": 220,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 78.0,
+   "p25": 75.0,
    "qualita": "richiesti",
-   "rif": 58.5
+   "rif": 56.25
   },
   "garmin forerunner 570": {
    "famiglia": "smartwatch",
@@ -5679,11 +5679,11 @@
   },
   "garmin vivoactive 4": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 10.1,
+   "giorni_uscita_med": 10.3,
    "med": 70.0,
-   "n_attivi": 61,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 59,
+   "n_usciti": 4,
+   "n_usciti_rapidi": 4,
    "p25": 50.0,
    "qualita": "richiesti",
    "rif": 37.5
@@ -5703,20 +5703,20 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.2,
    "med": 125.0,
-   "n_attivi": 166,
-   "n_usciti": 8,
-   "n_usciti_rapidi": 8,
+   "n_attivi": 165,
+   "n_usciti": 9,
+   "n_usciti_rapidi": 9,
    "p25": 109.0,
    "qualita": "uscita",
-   "rif": 114.5
+   "rif": 109.0
   },
   "garmin vivoactive 6": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 10.2,
+   "giorni_uscita_med": 10.3,
    "med": 180.0,
-   "n_attivi": 67,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 65,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 160.0,
    "qualita": "richiesti",
    "rif": 120.0
@@ -7122,10 +7122,10 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 99.0,
-   "n_attivi": 7,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 65.0,
+   "p25": 85.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -7275,13 +7275,13 @@
   "obiettivo canon 24-105mm f4 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 359.5,
-   "n_attivi": 10,
+   "med": 369.0,
+   "n_attivi": 9,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 290.0,
+   "p25": 319.0,
    "qualita": "richiesti",
-   "rif": 217.5
+   "rif": 239.25
   },
   "obiettivo canon 24-105mm f4-7.1 rf": {
    "famiglia": "obiettivo",
@@ -8539,11 +8539,11 @@
   },
   "obiettivo sigma 105mm f2.8": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 10.3,
    "med": 249.0,
-   "n_attivi": 14,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 13,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 199.0,
    "qualita": "richiesti",
    "rif": 149.25
@@ -10454,11 +10454,11 @@
   "sony a6500": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 560.0,
-   "n_attivi": 3,
+   "med": 570.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 450.0,
+   "p25": 560.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -10497,11 +10497,11 @@
   },
   "sony a7 iii": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 10.3,
    "med": 850.0,
-   "n_attivi": 58,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 57,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 710.0,
    "qualita": "richiesti",
    "rif": 532.5
@@ -11994,8 +11994,8 @@
   "tascam dr-07x": {
    "famiglia": "registratori",
    "giorni_uscita_med": null,
-   "med": 104.5,
-   "n_attivi": 4,
+   "med": 100.0,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 100.0,
