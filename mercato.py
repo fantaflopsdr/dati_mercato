@@ -44,7 +44,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.4.2"
+VERSIONE = "mercato v1.4.3"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -298,6 +298,7 @@ def _smartwatch(t):
             if linea in _GARMIN_SERVE_MARCA.split("|") and "garmin" not in t:
                 continue
             mod = re.sub(r"\s+", " ", m.group("mod")).strip()
+            mod = re.sub(r"^sq\s*2$", "sq 2", mod)                      # v1.4.3: "sq2" e "sq 2" sono lo stesso
             var = m.group("var")
             var = {"mkii": "mk2"}.get(var, var)
             return f"garmin {linea} {mod}" + (f" {var}" if var else "")
@@ -906,6 +907,24 @@ def _tastiere_pc(t):
     return None
 
 
+# v1.4.3: modelli che le regole generali scambiano per altro (stesse regole del monitor v56)
+_RE_ALTRE_MARCHE_OTTICHE = re.compile(r"\b(?:tokina|vivitar|exakta|sigma|tamron|soligor|hanimex|cosina|kenko|samyang|"
+                                      r"walimex|porst|revuenon|makinon|osawa|sunagor|vemar|beroflex)\b")
+
+
+def _casi_speciali(t):
+    """TCL-X100 (non e' una X100), mju II Zoom 80 (non e' una mju II), Canon FD 70-210 anche senza apertura."""
+    u = re.sub(r"[^a-z0-9]+", " ", t).strip()
+    if re.search(r"\btcl\s?x\s?100", u):
+        return "obiettivo", "fujifilm tcl-x100" + (" ii" if re.search(r"\btcl\s?x\s?100\s?(?:ii|2)\b", u) else "")
+    if re.search(r"\b(?:(?:mju|mu)\s?(?:ii|2)|stylus\s?epic)\s?zoom\s?80\b", u):
+        return "fotocamera", "olympus mju ii zoom 80"
+    if (re.search(r"\bcanon\b", u) and re.search(r"\bfd\b", u) and re.search(r"\b70\s?210(?:\s?mm)?\b", u)
+            and not _RE_ALTRE_MARCHE_OTTICHE.search(u)):
+        return "obiettivo", "obiettivo canon 70-210mm f4 fd"
+    return None
+
+
 def chiave_codice(titolo):
     """(famiglia, chiave) se il titolo contiene marca + sigla riconoscibili e non e' lotto/kit/ricambio/accessorio.
     Altrimenti None."""
@@ -913,6 +932,9 @@ def chiave_codice(titolo):
     t = re.sub(r"\bplay\s+station\b", "playstation", t)
     if not t or any(x in t for x in ESCLUDI) or _RE_ESCLUDI_PAROLE.search(t) or _e_accessorio(t):
         return None
+    k = _casi_speciali(t)                                     # v1.4.3
+    if k:
+        return k
     k = _obiettivo(t)
     if _RE_PER_MARCA.search(t) and not k:                     # "per Garmin" = compatibile; "per Canon" su un obiettivo = attacco
         return None
@@ -1227,15 +1249,41 @@ def controlla_annuncio(a):
 
 
 def controlla_scomparsi(annunci, visti_run, now, diag, max_controlli=None, scaduto=lambda: False, pausa=None):
-    """Controlla gli annunci attivi non comparsi in questa run (il piu' vecchio controllo per primo)."""
+    """Controlla gli annunci attivi non comparsi in questa run (ordine: vedi sotto, v1.4.3)."""
     max_controlli = MAX_CONTROLLI_RUN if max_controlli is None else max_controlli
     pausa = pausa or (lambda: time.sleep(random.uniform(PAUSA_MIN, PAUSA_MAX)))
     # v1.4.2: solo annunci comparsi da meno di GIORNI_USCITA_RAPIDA giorni (quelli che possono diventare "usciti in
-    # fretta"); prima chi non e' mai stato controllato, poi a rotazione. Prima si controllavano i piu' vecchi, che il
-    # file stava per tagliare: su 20.000 annunci ne erano stati controllati solo 322.
+    # fretta").
+    # v1.4.3: l'ordine (prova, first) controllava per primi i PIU' VECCHI mai controllati: con ~2.000 annunci nuovi al
+    # giorno e 60 controlli a run, i nuovi venivano controllati solo dopo ~10 giorni (uscite misurate tutte a ~10 giorni,
+    # "online >=6h" al 100%). Ora l'ordine e':
+    #   0) mai controllati e comparsi da meno di ORE_SOPRAVVIVENZA ore (almeno 30 min): si vede chi sparisce in fretta;
+    #   1) gia' controllati da giovani, non ancora certi di essere rimasti ORE_SOPRAVVIVENZA ore (entro 2 giorni);
+    #   2) mai controllati piu' vecchi, dal piu' giovane;
+    #   3) tutti gli altri, dal controllo piu' vecchio.
+    # In ogni gruppo prima i sottoprezzati (prezzo <= 80% della mediana degli attivi della stessa chiave).
     limite = now - GIORNI_USCITA_RAPIDA * 86400
     cand = [a for a in annunci.values() if a.stato == "A" and a.id not in visti_run and a.url and a.first >= limite]
-    cand.sort(key=lambda a: (a.prova, a.first))
+    prezzi = {}
+    for a in annunci.values():
+        if a.stato == "A" and a.p_last > 0:
+            prezzi.setdefault(a.chiave, []).append(a.p_last)
+    med = {k: median(v) for k, v in prezzi.items() if len(v) >= 3}
+    soglia = ORE_SOPRAVVIVENZA * 3600
+
+    def ordine(a):
+        eta = now - a.first
+        sotto = a.chiave in med and a.p_last <= 0.8 * med[a.chiave]
+        certo = max(a.last, a.ctrl) - a.first >= soglia
+        if not a.prova and 1800 <= eta < soglia:
+            return (0, not sotto, a.first)                    # il piu' vicino alle 6 ore per primo
+        if a.prova and not certo and soglia <= eta < 2 * 86400:
+            return (1, not sotto, a.prova)
+        if not a.prova and eta >= soglia:
+            return (2, not sotto, -a.first)                   # il piu' giovane per primo
+        return (3, not sotto, a.prova)
+    cand = [a for a in cand if now - a.first >= 1800]
+    cand.sort(key=ordine)
     for a in cand[:max_controlli]:
         if scaduto():
             break
