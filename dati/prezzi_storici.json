@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797547936,
+ "aggiornato": 1797551140,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -2500,11 +2500,11 @@
   },
   "canon powershot g7x mark iii": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.4,
    "med": 650.0,
-   "n_attivi": 15,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 14,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 400.0,
    "qualita": "richiesti",
    "rif": 300.0
@@ -3006,11 +3006,11 @@
   },
   "casio fx-991de": {
    "famiglia": "calcolatrici",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.3,
    "med": 18.49,
-   "n_attivi": 11,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 10,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 18.0,
    "qualita": "richiesti",
    "rif": 13.5
@@ -3138,11 +3138,11 @@
   },
   "casio g-shock ga110": {
    "famiglia": "orologi",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.3,
    "med": 46.5,
-   "n_attivi": 12,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 11,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 35.0,
    "qualita": "richiesti",
    "rif": 26.25
@@ -3160,11 +3160,11 @@
   },
   "casio g-shock ga2100": {
    "famiglia": "orologi",
-   "giorni_uscita_med": 9.9,
+   "giorni_uscita_med": 9.8,
    "med": 55.0,
-   "n_attivi": 62,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 61,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 49.0,
    "qualita": "richiesti",
    "rif": 36.75
@@ -3436,8 +3436,8 @@
   "dji mini 2": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 5.1,
-   "med": 227.0,
-   "n_attivi": 107,
+   "med": 225.0,
+   "n_attivi": 108,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 190.0,
@@ -3613,7 +3613,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
    "med": 45.0,
-   "n_attivi": 17,
+   "n_attivi": 16,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 39.0,
@@ -5318,7 +5318,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.3,
    "med": 149.0,
-   "n_attivi": 109,
+   "n_attivi": 108,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 130.0,
@@ -6220,7 +6220,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
    "med": 300.0,
-   "n_attivi": 16,
+   "n_attivi": 15,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 280.0,
@@ -6240,11 +6240,11 @@
   },
   "gopro hero3": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 10.7,
+   "giorni_uscita_med": 5.5,
    "med": 40.0,
-   "n_attivi": 28,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 27,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 30.0,
    "qualita": "richiesti",
    "rif": 22.5
@@ -6935,12 +6935,12 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 300.0,
-   "n_attivi": 9,
+   "n_attivi": 10,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 239.0,
+   "p25": 200.0,
    "qualita": "richiesti",
-   "rif": 179.25
+   "rif": 150.0
   },
   "nikon d5300": {
    "famiglia": "fotocamera",
@@ -9795,12 +9795,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 100.0,
-   "n_attivi": 330,
-   "n_usciti": 8,
-   "n_usciti_rapidi": 8,
+   "n_attivi": 329,
+   "n_usciti": 9,
+   "n_usciti_rapidi": 9,
    "p25": 80.0,
    "qualita": "uscita",
-   "rif": 60.0
+   "rif": 62.5
   },
   "playstation 4 fat": {
    "famiglia": "console",
@@ -12202,11 +12202,11 @@
   },
   "suunto vertical": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.1,
    "med": 380.0,
-   "n_attivi": 9,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 8,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 260.0,
    "qualita": "richiesti",
    "rif": 195.0
@@ -12578,12 +12578,12 @@
    "famiglia": "tavolette",
    "giorni_uscita_med": null,
    "med": 50.0,
-   "n_attivi": 25,
+   "n_attivi": 24,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 49.0,
+   "p25": 45.0,
    "qualita": "richiesti",
-   "rif": 36.75
+   "rif": 33.75
   },
   "wacom intuos pro large": {
    "famiglia": "tavolette",
