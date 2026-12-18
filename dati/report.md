@@ -1,4 +1,4 @@
-# Report mercato (mercato v1.4.3) - 2026-12-18 02:28 UTC
+# Report mercato (mercato v1.4.3) - 2026-12-18 03:27 UTC
 
 ## Scelta delle nicchie
 
@@ -6,22 +6,22 @@ Criteri: almeno 5 annunci riconosciuti nuovi a settimana, almeno 60% di titoli r
 
 | nicchia | nuovi/settimana | % riconosciuti (ultima run) | dispersione prezzi | sottoprezzati | con esito | online >= 6h | giudizio |
 |---|---|---|---|---|---|---|---|
-| fotocamera | 178 | 50% | 9% | 2 | 0 | - | pochi dati |
+| fotocamera | 180 | 49% | 9% | 2 | 0 | - | pochi dati |
 | smartwatch | 150 | 80% | 12% | 4 | 3 | 100% | pochi dati |
+| registratori | 120 | 81% | 12% | 4 | 1 | 100% | pochi dati |
 | obiettivo | 115 | 45% | 11% | 0 | 0 | - | pochi dati |
-| action-cam-droni | 104 | 66% | 18% | 3 | 0 | - | pochi dati |
-| console | 98 | 32% | 13% | 4 | 1 | 0% | pochi dati |
-| tastiere-pedali | 93 | 66% | - | 0 | 0 | - | pochi dati |
+| action-cam-droni | 107 | 66% | 18% | 3 | 0 | - | pochi dati |
+| console | 104 | 33% | 8% | 4 | 1 | 0% | pochi dati |
+| tastiere-pedali | 94 | 66% | - | 0 | 0 | - | pochi dati |
 | gps-bici | 93 | 64% | 9% | 1 | 0 | - | pochi dati |
 | cuffie | 89 | 73% | 16% | 1 | 0 | - | pochi dati |
-| minidisc | 67 | 25% | 31% | 1 | 0 | - | pochi dati |
+| minidisc | 67 | 17% | 31% | 1 | 0 | - | pochi dati |
+| walkman | 63 | 18% | - | 0 | 0 | - | pochi dati |
 | calcolatrici | 59 | 59% | 17% | 0 | 0 | - | pochi dati |
-| registratori | 56 | 81% | 14% | 2 | 1 | 100% | pochi dati |
+| radio | 30 | 61% | - | 0 | 0 | - | pochi dati |
 | tavolette | 30 | 52% | 14% | 1 | 0 | - | pochi dati |
-| radio | 29 | 61% | - | 0 | 0 | - | pochi dati |
 | orologi | 26 | 27% | - | 0 | 0 | - | pochi dati |
 | fluke | 23 | 61% | 18% | 0 | 0 | - | pochi dati |
-| walkman | 17 | 34% | - | 0 | 0 | - | pochi dati |
 | tastiere-pc | - | 25% | - | 0 | 0 | - | pochi dati |
 
 Nuovi/settimana: '-' finche' non c'e' almeno un giorno di dati dopo la prima run della nicchia.
@@ -42,14 +42,14 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 
 | piattaforma | sigla | prezzo | riferimento | ore online | titolo |
 |---|---|---|---|---|---|
-| Subito | wacom intuos pro medium | 60 | 104 | 0 | Tavoletta grafica wacom intuos pro medium |
-| Subito | garmin vivoactive 6 | 120 | 185 | 0 | Garmin Vivoactive 6 |
-| Subito | garmin edge 830 | 70 | 172 | 0 | Garmin Edge 830 |
-| Subito | sony rx100 | 200 | 262 | 0 | SONY RX100 - RX 100 MK 1 |
-| Subito | bose qc ultra | 110 | 200 | 0 | Cuffiette Bose Quietcomfort Ultra |
-| Subito | bose qc earbuds | 70 | 99 | 0 | Bose QuietComfort® Earbuds (2020) auricolari |
-| Subito | bose qc earbuds | 60 | 99 | 0 | Bose quietcomfort earbuds 1 serie auricolari |
-| Subito | nintendo switch | 70 | 150 | 0 | Nintendo switch |
+| Subito | bose qc earbuds | 60 | 99 | 1 | Bose quietcomfort earbuds 1 serie auricolari |
+| Subito | wacom intuos pro medium | 60 | 104 | 1 | Tavoletta grafica wacom intuos pro medium |
+| Subito | sony rx100 | 200 | 262 | 1 | SONY RX100 - RX 100 MK 1 |
+| Subito | nintendo switch | 70 | 150 | 1 | Nintendo switch |
+| Subito | bose qc ultra | 110 | 200 | 1 | Cuffiette Bose Quietcomfort Ultra |
+| Subito | garmin vivoactive 6 | 120 | 185 | 1 | Garmin Vivoactive 6 |
+| Subito | bose qc earbuds | 70 | 99 | 1 | Bose QuietComfort® Earbuds (2020) auricolari |
+| Subito | garmin edge 830 | 70 | 172 | 1 | Garmin Edge 830 |
 | Vinted | nintendo switch | 75 | 150 | 0 (sparito) | Nintendo switch 1 |
 | Vinted | nintendo switch | 80 | 150 | 0 (sparito) | Nintendo Switch Tablet einzeln / Funktionstüchtig / Ohne Zub |
 | Subito | nintendo switch oled | 160 | 225 | 0 (sparito) | Nintendo Switch Oled pari al nuovo! |
@@ -63,31 +63,31 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 
 | nicchia | annunci visti | riconosciuti | % | adatta? |
 |---|---|---|---|---|
-| action-cam-droni | 155 | 103 | 66% | si |
+| action-cam-droni | 153 | 101 | 66% | si |
 | calcolatrici | 97 | 57 | 59% | da valutare |
-| console | 247 | 78 | 32% | da valutare |
+| console | 248 | 83 | 33% | da valutare |
 | cuffie | 120 | 88 | 73% | si |
 | fluke | 59 | 36 | 61% | si |
-| fotocamera | 389 | 194 | 50% | da valutare |
+| fotocamera | 387 | 191 | 49% | da valutare |
 | gps-bici | 149 | 95 | 64% | si |
-| minidisc | 278 | 69 | 25% | da valutare |
-| obiettivo | 274 | 124 | 45% | da valutare |
+| minidisc | 41 | 7 | 17% | da valutare |
+| obiettivo | 273 | 124 | 45% | da valutare |
 | orologi | 59 | 16 | 27% | da valutare |
 | radio | 49 | 30 | 61% | si |
-| registratori | 70 | 57 | 81% | si |
+| registratori | 150 | 122 | 81% | si |
 | smartwatch | 180 | 144 | 80% | si |
 | tastiere-pc | 4 | 1 | 25% | da valutare |
 | tastiere-pedali | 142 | 94 | 66% | si |
 | tavolette | 60 | 31 | 52% | da valutare |
-| walkman | 56 | 19 | 34% | da valutare |
+| walkman | 440 | 78 | 18% | da valutare |
 
 ## Per query (ultima run)
 
 | famiglia | piattaforma | query | visti | riconosciuti |
 |---|---|---|---|---|
-| action-cam-droni | Subito | dji mavic | 28 | 15 |
+| action-cam-droni | Subito | dji mavic | 29 | 16 |
 | action-cam-droni | Subito | dji mic | 30 | 24 |
-| action-cam-droni | Subito | dji mini | 36 | 22 |
+| action-cam-droni | Subito | dji mini | 33 | 19 |
 | action-cam-droni | Subito | dji osmo | 31 | 23 |
 | action-cam-droni | Subito | gopro hero | 30 | 19 |
 | calcolatrici | Subito | calcolatrice hp 48 | 11 | 1 |
@@ -98,11 +98,11 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | calcolatrici | Subito | hp 50g | 6 | 4 |
 | calcolatrici | Subito | ti-nspire | 30 | 27 |
 | console | Subito | game boy advance | 29 | 6 |
-| console | Subito | nintendo 3ds | 33 | 8 |
+| console | Subito | nintendo 3ds | 33 | 9 |
 | console | Subito | nintendo ds lite | 29 | 8 |
-| console | Subito | nintendo switch | 37 | 13 |
+| console | Subito | nintendo switch | 38 | 16 |
 | console | Subito | playstation 2 slim | 31 | 22 |
-| console | Subito | playstation 4 slim | 29 | 13 |
+| console | Subito | playstation 4 slim | 29 | 14 |
 | console | Subito | psp | 28 | 7 |
 | console | Subito | xbox 360 | 31 | 1 |
 | cuffie | Subito | beyerdynamic dt | 29 | 24 |
@@ -111,7 +111,7 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | cuffie | Subito | sennheiser hd | 30 | 23 |
 | fluke | Subito | fluke | 29 | 14 |
 | fluke | Subito | multimetro fluke | 30 | 22 |
-| fotocamera | Subito | canon eos | 37 | 22 |
+| fotocamera | Subito | canon eos | 35 | 19 |
 | fotocamera | Subito | canon ixus | 30 | 15 |
 | fotocamera | Subito | canon powershot | 30 | 15 |
 | fotocamera | Subito | fujifilm x | 30 | 21 |
@@ -131,12 +131,10 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | gps-bici | Subito | garmin zumo | 30 | 22 |
 | minidisc | Subito | minidisc sony | 30 | 2 |
 | minidisc | Subito | walkman minidisc | 11 | 5 |
-| minidisc | Vinted | baladeur minidisc | 45 | 8 |
-| minidisc | Vinted | minidisc sony | 192 | 54 |
 | obiettivo | Subito | obiettivo 50mm 1.8 | 31 | 15 |
 | obiettivo | Subito | obiettivo canon ef | 35 | 19 |
 | obiettivo | Subito | obiettivo m42 | 31 | 7 |
-| obiettivo | Subito | obiettivo nikon af | 32 | 17 |
+| obiettivo | Subito | obiettivo nikon af | 31 | 17 |
 | obiettivo | Subito | obiettivo samyang | 29 | 18 |
 | obiettivo | Subito | obiettivo sigma | 30 | 18 |
 | obiettivo | Subito | obiettivo tamron | 32 | 13 |
@@ -151,6 +149,8 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | registratori | Subito | zoom h1n | 10 | 10 |
 | registratori | Subito | zoom h4n | 14 | 13 |
 | registratori | Subito | zoom h5 | 16 | 9 |
+| registratori | Vinted | tascam | 0 | 0 |
+| registratori | Vinted | zoom h4n | 80 | 65 |
 | smartwatch | Subito | garmin fenix | 30 | 26 |
 | smartwatch | Subito | garmin forerunner | 30 | 28 |
 | smartwatch | Subito | garmin venu | 30 | 26 |
@@ -169,14 +169,18 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | tavolette | Subito | wacom intuos pro | 30 | 25 |
 | walkman | Subito | discman sony | 29 | 10 |
 | walkman | Subito | walkman sony | 27 | 9 |
+| walkman | Vinted | discman | 192 | 8 |
+| walkman | Vinted | walkman sony | 192 | 51 |
 
 ## Chiavi con piu' osservazioni
 
 | chiave | attivi | usciti | usciti <=14g | mediana | p25 | riferimento | qualita |
 |---|---|---|---|---|---|---|---|
+| zoom h4n pro | 42 | 4 | 4 | 154.5 | 140.0 | 105.0 | richiesti |
+| zoom h4n | 35 | 2 | 2 | 125.0 | 110.0 | 82.5 | richiesti |
 | garmin vivoactive 5 | 7 | 20 | 20 | 120.0 | 105.0 | 122.5 | uscita |
 | garmin edge 530 | 5 | 17 | 17 | 135.0 | 130.0 | 135.0 | uscita |
-| nintendo switch | 7 | 10 | 10 | 160.0 | 135.0 | 150.0 | uscita |
+| nintendo switch | 8 | 10 | 10 | 160.0 | 135.0 | 150.0 | uscita |
 | garmin fenix 8 | 7 | 9 | 9 | 560.0 | 475.0 | 530.0 | uscita |
 | garmin vivoactive 3 | 9 | 7 | 7 | 40.0 | 35.0 | 40.0 | uscita |
 | playstation 5 slim | 12 | 2 | 2 | 849.0 | 815.0 | 611.25 | richiesti |
@@ -187,20 +191,19 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | garmin vivoactive 4s | 0 | 12 | 12 | 75.0 | 60.0 | 75.0 | uscita |
 | garmin edge 830 | 2 | 10 | 10 | 164.5 | 150.0 | 172.0 | uscita |
 | garmin venu sq | 3 | 9 | 9 | 70.0 | 65.0 | 70.0 | uscita |
+| playstation 4 slim | 10 | 2 | 2 | 142.0 | 130.0 | 97.5 | richiesti |
 | wacom intuos pro medium | 6 | 6 | 6 | 115.0 | 99.0 | 104.5 | uscita |
 | garmin venu 4 | 2 | 9 | 9 | 340.0 | 300.0 | 340.0 | uscita |
 | nintendo ds lite | 5 | 6 | 6 | 70.0 | 60.0 | 70.0 | uscita |
-| playstation 4 slim | 9 | 2 | 2 | 149.0 | 130.0 | 97.5 | richiesti |
-| zoom h4n | 9 | 2 | 2 | 130.0 | 110.0 | 82.5 | richiesti |
+| nintendo switch oled | 5 | 6 | 6 | 250.0 | 200.0 | 225.0 | uscita |
 | bose qc earbuds | 5 | 5 | 5 | 99.0 | 83.0 | 99.0 | uscita |
-| zoom h1n | 10 | 0 | 0 | 85.0 | 75.0 | 56.25 | richiesti |
-| garmin zumo xt | 10 | 0 | 0 | 230.0 | 210.0 | 157.5 | richiesti |
 | sony rx100 | 10 | 0 | 0 | 400.0 | 350.0 | 262.5 | richiesti |
 | dji mini 4 pro | 10 | 0 | 0 | 629.0 | 599.0 | 449.25 | richiesti |
+| garmin zumo xt | 10 | 0 | 0 | 230.0 | 210.0 | 157.5 | richiesti |
+| zoom h1n | 10 | 0 | 0 | 85.0 | 75.0 | 56.25 | richiesti |
 | garmin forerunner 255 | 4 | 5 | 5 | 159.0 | 155.0 | 155.0 | uscita |
 | sony a7 iii | 7 | 2 | 2 | 800.0 | 680.0 | 510.0 | richiesti |
 | garmin venu 3s | 2 | 7 | 7 | 220.0 | 160.0 | 200.0 | uscita |
-| nintendo switch oled | 3 | 6 | 6 | 250.0 | 200.0 | 225.0 | uscita |
 | dji mic | 8 | 1 | 1 | 100.0 | 70.0 | 52.5 | richiesti |
 | sony mz-r70 | 7 | 2 | 2 | 145.0 | 100.0 | 75.0 | richiesti |
 | bose qc ultra | 3 | 6 | 6 | 219.0 | 180.0 | 199.5 | uscita |
@@ -213,36 +216,36 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | sony wh-1000xm5 | 6 | 2 | 2 | 155.0 | 150.0 | 112.5 | richiesti |
 | ti-nspire cx ii | 6 | 2 | 2 | 107.5 | 100.0 | 75.0 | richiesti |
 | garmin vivoactive 6 | 2 | 6 | 6 | 180.0 | 150.0 | 185.0 | uscita |
-| garmin forerunner 55 | 3 | 5 | 5 | 85.0 | 80.0 | 90.0 | uscita |
 
 ## Diagnostica controlli annunci scomparsi
 
-- controllo_attivo: 3
+- controllo_attivo: 39
+- controllo_incerto_http403: 21
 
 ## Titoli non riconosciuti (campione ultima run)
 
-- Cavo Geekria 4,4 mm per Sennheiser
-- Fotocamera Canon
-- Multimetro da banco HP 3478A TrueRMS
-- Sony ZS-M1
-- silent hill downpour xbox 360 
-- Chargeur secteur Sony AC-E455D 4.5V 500mA Discman / Walkman
-- Custodia per fotocamera Sony serie RX100
-- kit supporto moto e cablaggio diretto - GARMIN
-- Batteria Grundig Type 476 / ACC-476 Satellit
-- cavo KIMBER GQ -24 per cuffia Beyerdynamic DT 900
-- DJI Mini 5 Pro Combo Fly More con DJI RC 2 e DJI
-- Sigma Obiettivo 10-20/3.5 EX DC HSM AF Nikon
-- macchina foto + grandangolo + tele 135
-- Olympus MJU II Zoom 115 classica
-- Nikon D5200 con AF-S 18-55mm f/3.5-5.6G VR II
-- Texas instruments calcolatrice
-- due ps4
-- Sony Cyber-shot DSC-R1 APS-C + Zeiss 24–120 mm
-- Canon EOS M + 2 obiettivi
-- Samyang sation aggiornamento obiettivo
-- Canon EOS R100 + RF-S 18-45mm + Doppia Batteria
-- Tokai Z-II TCO-2 compressore vintage 80s
-- Sony TCS  300 Sony TCM  111 Registratori Cassette
-- olympus mju zoom 105
-- Bag Tastiera (88 tasti) con ruote
+- Nikon F_801
+- Nintendo DS Lite rosa funzionante (cerniera rotta)
+- Walkman Grabadora Sony  Tcm-S6V VOICE
+- Tavoletta grafica one by wacom nuova
+- Pedali BOSS originali - NS2, CH1, CS3, TU2
+- Mirror's Edge XBOX 360 PAL Ita
+- Chaîne Barbie Lexibook
+- Batteria 3600mAh + Caricabatterie + Coperchio PSP
+- Registratore Cassette Sony TCM-38V Vintage
+- joystick arcade pc
+- Mini PC Gaming NEXTGEN AMD Ryzen 7 16GB 1TB
+-  Garmin per Camper   satellitare 
+- Navigatore Satellitare Garmin
+- Calrl Zeiss Touit 1.8/32mm.jpg -Attacco Fujifilm X
+- Sony walkman
+- Filtro HOYA PRO ND16 Ø82 mm
+- Lecteur CD Pyjamasks
+- Keychron Q60 Max – Tastiera Meccanica
+- DJI Osmo mobile SE
+- Garmin Gps Fenix 5Plus Sapphire edition
+- Pronomic RB-Flex Recorder- und Mikrofon Tasche
+- Sony M 425 Dictaphone Enregistreur Microcassette Vintage + Piles Neuves
+- Radio Sony SRF-S16 Walkman vintage AM/FM con auriculares y caja
+- Cuffie  Shennaiser 660 s con scatola
+- Compact- Digital - Audio

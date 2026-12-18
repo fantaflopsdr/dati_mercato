@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797560915,
+ "aggiornato": 1797564421,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -378,8 +378,8 @@
   "dji mini 3 pro": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 9.9,
-   "med": 459.5,
-   "n_attivi": 3,
+   "med": 450.0,
+   "n_attivi": 4,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 450.0,
@@ -1325,7 +1325,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 3.1,
    "med": 160.0,
-   "n_attivi": 7,
+   "n_attivi": 8,
    "n_usciti": 10,
    "n_usciti_rapidi": 10,
    "p25": 135.0,
@@ -1358,7 +1358,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 10.5,
    "med": 250.0,
-   "n_attivi": 3,
+   "n_attivi": 5,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
    "p25": 200.0,
@@ -1497,6 +1497,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "playstation 1": {
+   "famiglia": "console",
+   "giorni_uscita_med": 10.5,
+   "med": 45.0,
+   "n_attivi": 2,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
+   "p25": 45.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "playstation 2 slim": {
    "famiglia": "console",
    "giorni_uscita_med": 6.3,
@@ -1533,8 +1544,8 @@
   "playstation 4 slim": {
    "famiglia": "console",
    "giorni_uscita_med": 8.3,
-   "med": 149.0,
-   "n_attivi": 9,
+   "med": 142.0,
+   "n_attivi": 10,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 130.0,
@@ -1775,11 +1786,11 @@
   "sony d-151": {
    "famiglia": "walkman",
    "giorni_uscita_med": 10.4,
-   "med": 37.48,
-   "n_attivi": 2,
+   "med": 44.98,
+   "n_attivi": 3,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
-   "p25": 35.0,
+   "p25": 39.95,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -1955,6 +1966,39 @@
    "n_attivi": 3,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
+   "p25": 50.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "sony wm-31": {
+   "famiglia": "walkman",
+   "giorni_uscita_med": 10.8,
+   "med": 139.0,
+   "n_attivi": 2,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
+   "p25": 55.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "sony wm-d6c": {
+   "famiglia": "walkman",
+   "giorni_uscita_med": null,
+   "med": 399.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 370.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "sony wm-fx433": {
+   "famiglia": "walkman",
+   "giorni_uscita_med": 10.3,
+   "med": 54.0,
+   "n_attivi": 1,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 50.0,
    "qualita": "insufficiente",
    "rif": null
@@ -2215,8 +2259,8 @@
   "zoom h4n": {
    "famiglia": "registratori",
    "giorni_uscita_med": 10.9,
-   "med": 130.0,
-   "n_attivi": 9,
+   "med": 125.0,
+   "n_attivi": 35,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 110.0,
@@ -2226,13 +2270,13 @@
   "zoom h4n pro": {
    "famiglia": "registratori",
    "giorni_uscita_med": 10.5,
-   "med": 139.5,
-   "n_attivi": 4,
+   "med": 154.5,
+   "n_attivi": 42,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
-   "p25": 125.0,
+   "p25": 140.0,
    "qualita": "richiesti",
-   "rif": 93.75
+   "rif": 105.0
   },
   "zoom h5": {
    "famiglia": "registratori",
