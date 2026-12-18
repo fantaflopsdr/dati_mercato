@@ -44,7 +44,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.4.3"
+VERSIONE = "mercato v1.4.4"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -1024,7 +1024,9 @@ def salva_annunci(annunci, now, path=None):
     usciti = [a for a in tieni if a.stato == "V"]
     altri = sorted((a for a in tieni if a.stato != "V"), key=lambda a: a.last)
     posti = max(0, MAX_RIGHE_ANNUNCI - len(usciti))
-    tieni = usciti + altri[len(altri) - posti:]
+    # v1.4.4: con meno annunci del tetto, altri[len(altri) - posti:] partiva da un indice NEGATIVO e teneva solo
+    # gli ultimi pochi (18/12 01:44: da 20000 a 830 righe). Ora si tagliano solo i piu' vecchi, e solo se servono.
+    tieni = usciti + altri[max(0, len(altri) - posti):]
     tieni.sort(key=lambda a: (a.first, a.id))                 # ordine stabile: ogni commit cambia solo le righe toccate
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -1033,6 +1035,46 @@ def salva_annunci(annunci, now, path=None):
 
 
 FILE_RIPARAZIONE_141 = os.path.join(DIR_DATI, "riparazione_v141.txt")
+FILE_RECUPERO_144 = os.path.join(DIR_DATI, "recupero_v144.txt")
+URL_RECUPERO_144 = ("https://raw.githubusercontent.com/fantaflopsdr/dati_mercato/"
+                    "6e07f3a2f00e7b65400a2e665fbefba3be90e781/dati/annunci.txt")   # ultimo salvataggio sano (18/12 00:25)
+
+
+def recupera_annunci_144(annunci, now, path=None):
+    """v1.4.4, una volta sola: rimette gli annunci persi il 18/12 01:44 prendendoli dal salvataggio delle 00:25.
+    Annunci gia' presenti: si tiene la prima volta visto (e il suo prezzo) piu' vecchia. Se lo scaricamento
+    fallisce non scrive il segnaposto e riprova alla run dopo. Ritorna (aggiunti, corretti) o None."""
+    path = path or FILE_RECUPERO_144
+    if os.path.exists(path):
+        return None
+    import urllib.request
+    try:
+        with urllib.request.urlopen(URL_RECUPERO_144, timeout=60) as r:
+            righe = r.read().decode("utf-8").splitlines()
+    except Exception as e:
+        print(f"Recupero {VERSIONE}: scaricamento non riuscito ({type(e).__name__}), riprovo alla prossima run", flush=True)
+        return None
+    if len(righe) < 10000:
+        print(f"Recupero {VERSIONE}: file di recupero troppo corto ({len(righe)} righe), niente fatto", flush=True)
+        return None
+    aggiunti = corretti = 0
+    for riga in righe:
+        v = Annuncio.da_riga(riga)
+        if not v:
+            continue
+        a = annunci.get(v.id)
+        if a is None:
+            annunci[v.id] = v
+            aggiunti += 1
+        elif v.first < a.first:
+            a.first, a.p_first = v.first, v.p_first
+            a.ctrl, a.prova = max(a.ctrl, v.ctrl), max(a.prova, v.prova)
+            corretti += 1
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(f"{VERSIONE}: {aggiunti} annunci rimessi e {corretti} con la prima data corretta, dal salvataggio "
+                f"del 18/12 00:25, il {datetime.fromtimestamp(now, timezone.utc).strftime('%d/%m/%Y %H:%M UTC')}\n")
+    return aggiunti, corretti
 
 
 def ripara_usciti_vinted(annunci, now, path=None):
@@ -1626,6 +1668,9 @@ def main():
     annunci = carica_annunci()
     n0 = len(annunci)
     riparati = ripara_usciti_vinted(annunci, now)
+    recupero = recupera_annunci_144(annunci, now)
+    if recupero:
+        print(f"Recupero {VERSIONE}: {recupero[0]} annunci rimessi, {recupero[1]} con la prima data corretta", flush=True)
     if riparati:
         print(f"Riparazione {VERSIONE}: {riparati} annunci Vinted segnati 'usciti' per errore -> da ricontrollare", flush=True)
     tolti, cambiati = ricalcola_chiavi(annunci)
