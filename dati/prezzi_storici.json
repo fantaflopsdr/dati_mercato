@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797564421,
+ "aggiornato": 1797568168,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -378,8 +378,8 @@
   "dji mini 3 pro": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 9.9,
-   "med": 450.0,
-   "n_attivi": 4,
+   "med": 457.5,
+   "n_attivi": 5,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 450.0,
@@ -763,8 +763,8 @@
   "garmin fenix 8": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.5,
-   "med": 560.0,
-   "n_attivi": 7,
+   "med": 545.0,
+   "n_attivi": 8,
    "n_usciti": 9,
    "n_usciti_rapidi": 9,
    "p25": 475.0,
@@ -784,11 +784,11 @@
   },
   "garmin fenix 9 pro": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 10.6,
+   "giorni_uscita_med": 5.3,
    "med": 795.0,
-   "n_attivi": 2,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 1,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 79.0,
    "qualita": "insufficiente",
    "rif": null
@@ -1325,7 +1325,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 3.1,
    "med": 160.0,
-   "n_attivi": 8,
+   "n_attivi": 10,
    "n_usciti": 10,
    "n_usciti_rapidi": 10,
    "p25": 135.0,
@@ -1335,8 +1335,8 @@
   "nintendo switch 2": {
    "famiglia": "console",
    "giorni_uscita_med": 6.9,
-   "med": 420.0,
-   "n_attivi": 2,
+   "med": 425.0,
+   "n_attivi": 3,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 410.0,
@@ -1358,10 +1358,10 @@
    "famiglia": "console",
    "giorni_uscita_med": 10.5,
    "med": 250.0,
-   "n_attivi": 5,
+   "n_attivi": 6,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
-   "p25": 200.0,
+   "p25": 210.0,
    "qualita": "uscita",
    "rif": 225.0
   },
