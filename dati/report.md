@@ -1,4 +1,4 @@
-# Report mercato (mercato v1.4.3) - 2026-12-18 04:29 UTC
+# Report mercato (mercato v1.4.3) - 2026-12-18 05:26 UTC
 
 ## Scelta delle nicchie
 
@@ -6,21 +6,21 @@ Criteri: almeno 5 annunci riconosciuti nuovi a settimana, almeno 60% di titoli r
 
 | nicchia | nuovi/settimana | % riconosciuti (ultima run) | dispersione prezzi | sottoprezzati | con esito | online >= 6h | giudizio |
 |---|---|---|---|---|---|---|---|
-| fotocamera | 180 | 49% | 9% | 2 | 0 | - | pochi dati |
+| fotocamera | 181 | 50% | 9% | 2 | 0 | - | pochi dati |
 | smartwatch | 151 | 80% | 12% | 5 | 3 | 100% | pochi dati |
 | registratori | 120 | 81% | 12% | 4 | 1 | 100% | pochi dati |
 | obiettivo | 116 | 45% | 11% | 0 | 0 | - | pochi dati |
-| console | 108 | 33% | 8% | 4 | 1 | 0% | pochi dati |
-| action-cam-droni | 108 | 67% | 18% | 3 | 0 | - | pochi dati |
+| console | 111 | 34% | 8% | 4 | 1 | 0% | pochi dati |
+| action-cam-droni | 109 | 67% | 18% | 3 | 0 | - | pochi dati |
 | tastiere-pedali | 94 | 66% | - | 0 | 0 | - | pochi dati |
 | gps-bici | 93 | 64% | 9% | 1 | 0 | - | pochi dati |
 | cuffie | 89 | 73% | 16% | 1 | 0 | - | pochi dati |
-| minidisc | 67 | 17% | 31% | 1 | 0 | - | pochi dati |
-| walkman | 64 | 18% | - | 0 | 0 | - | pochi dati |
-| calcolatrici | 59 | 59% | 17% | 0 | 0 | - | pochi dati |
+| minidisc | 66 | 17% | 31% | 1 | 0 | - | pochi dati |
+| walkman | 64 | 29% | - | 0 | 0 | - | pochi dati |
+| calcolatrici | 59 | 58% | 17% | 0 | 0 | - | pochi dati |
 | radio | 30 | 61% | - | 0 | 0 | - | pochi dati |
 | tavolette | 30 | 52% | 14% | 1 | 0 | - | pochi dati |
-| orologi | 26 | 27% | - | 0 | 0 | - | pochi dati |
+| orologi | 26 | 26% | - | 0 | 0 | - | pochi dati |
 | fluke | 23 | 61% | 18% | 0 | 0 | - | pochi dati |
 | tastiere-pc | - | 25% | - | 0 | 0 | - | pochi dati |
 
@@ -42,15 +42,15 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 
 | piattaforma | sigla | prezzo | riferimento | ore online | titolo |
 |---|---|---|---|---|---|
-| Subito | garmin fenix 8 | 300 | 530 | 0 | Garmin Fenix 8 47 mm AMOLED |
-| Subito | bose qc earbuds | 60 | 99 | 2 | Bose quietcomfort earbuds 1 serie auricolari |
-| Subito | wacom intuos pro medium | 60 | 104 | 2 | Tavoletta grafica wacom intuos pro medium |
-| Subito | sony rx100 | 200 | 262 | 2 | SONY RX100 - RX 100 MK 1 |
-| Subito | nintendo switch | 70 | 150 | 2 | Nintendo switch |
-| Subito | bose qc ultra | 110 | 200 | 2 | Cuffiette Bose Quietcomfort Ultra |
-| Subito | garmin vivoactive 6 | 120 | 185 | 2 | Garmin Vivoactive 6 |
-| Subito | bose qc earbuds | 70 | 99 | 2 | Bose QuietComfort® Earbuds (2020) auricolari |
-| Subito | garmin edge 830 | 70 | 172 | 2 | Garmin Edge 830 |
+| Subito | garmin fenix 8 | 300 | 530 | 1 | Garmin Fenix 8 47 mm AMOLED |
+| Subito | bose qc earbuds | 60 | 99 | 3 | Bose quietcomfort earbuds 1 serie auricolari |
+| Subito | wacom intuos pro medium | 60 | 104 | 3 | Tavoletta grafica wacom intuos pro medium |
+| Subito | sony rx100 | 200 | 262 | 3 | SONY RX100 - RX 100 MK 1 |
+| Subito | nintendo switch | 70 | 150 | 3 | Nintendo switch |
+| Subito | bose qc ultra | 110 | 200 | 3 | Cuffiette Bose Quietcomfort Ultra |
+| Subito | garmin vivoactive 6 | 120 | 185 | 3 | Garmin Vivoactive 6 |
+| Subito | bose qc earbuds | 70 | 99 | 3 | Bose QuietComfort® Earbuds (2020) auricolari |
+| Subito | garmin edge 830 | 70 | 172 | 3 | Garmin Edge 830 |
 | Vinted | nintendo switch | 75 | 150 | 0 (sparito) | Nintendo switch 1 |
 | Vinted | nintendo switch | 80 | 150 | 0 (sparito) | Nintendo Switch Tablet einzeln / Funktionstüchtig / Ohne Zub |
 | Subito | nintendo switch oled | 160 | 225 | 0 (sparito) | Nintendo Switch Oled pari al nuovo! |
@@ -64,36 +64,36 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 
 | nicchia | annunci visti | riconosciuti | % | adatta? |
 |---|---|---|---|---|
-| action-cam-droni | 154 | 103 | 67% | si |
-| calcolatrici | 97 | 57 | 59% | da valutare |
-| console | 248 | 83 | 33% | da valutare |
+| action-cam-droni | 155 | 104 | 67% | si |
+| calcolatrici | 97 | 56 | 58% | da valutare |
+| console | 247 | 84 | 34% | da valutare |
 | cuffie | 120 | 88 | 73% | si |
 | fluke | 59 | 36 | 61% | si |
-| fotocamera | 387 | 190 | 49% | da valutare |
+| fotocamera | 388 | 194 | 50% | da valutare |
 | gps-bici | 149 | 95 | 64% | si |
 | minidisc | 41 | 7 | 17% | da valutare |
-| obiettivo | 273 | 123 | 45% | da valutare |
-| orologi | 59 | 16 | 27% | da valutare |
+| obiettivo | 275 | 123 | 45% | da valutare |
+| orologi | 58 | 15 | 26% | da valutare |
 | radio | 49 | 30 | 61% | si |
-| registratori | 150 | 122 | 81% | si |
+| registratori | 70 | 57 | 81% | si |
 | smartwatch | 180 | 144 | 80% | si |
 | tastiere-pc | 4 | 1 | 25% | da valutare |
 | tastiere-pedali | 142 | 94 | 66% | si |
 | tavolette | 60 | 31 | 52% | da valutare |
-| walkman | 440 | 78 | 18% | da valutare |
+| walkman | 152 | 44 | 29% | da valutare |
 
 ## Per query (ultima run)
 
 | famiglia | piattaforma | query | visti | riconosciuti |
 |---|---|---|---|---|
-| action-cam-droni | Subito | dji mavic | 29 | 16 |
+| action-cam-droni | Subito | dji mavic | 27 | 14 |
 | action-cam-droni | Subito | dji mic | 30 | 24 |
-| action-cam-droni | Subito | dji mini | 34 | 21 |
+| action-cam-droni | Subito | dji mini | 37 | 24 |
 | action-cam-droni | Subito | dji osmo | 31 | 23 |
 | action-cam-droni | Subito | gopro hero | 30 | 19 |
 | calcolatrici | Subito | calcolatrice hp 48 | 11 | 1 |
 | calcolatrici | Subito | calcolatrice ti 84 | 11 | 7 |
-| calcolatrici | Subito | casio fx | 30 | 10 |
+| calcolatrici | Subito | casio fx | 30 | 9 |
 | calcolatrici | Subito | hp 15c | 3 | 3 |
 | calcolatrici | Subito | hp 41cv | 6 | 5 |
 | calcolatrici | Subito | hp 50g | 6 | 4 |
@@ -101,7 +101,7 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | console | Subito | game boy advance | 29 | 6 |
 | console | Subito | nintendo 3ds | 33 | 9 |
 | console | Subito | nintendo ds lite | 29 | 8 |
-| console | Subito | nintendo switch | 38 | 16 |
+| console | Subito | nintendo switch | 37 | 17 |
 | console | Subito | playstation 2 slim | 31 | 22 |
 | console | Subito | playstation 4 slim | 29 | 14 |
 | console | Subito | psp | 28 | 7 |
@@ -112,13 +112,13 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | cuffie | Subito | sennheiser hd | 30 | 23 |
 | fluke | Subito | fluke | 29 | 14 |
 | fluke | Subito | multimetro fluke | 30 | 22 |
-| fotocamera | Subito | canon eos | 36 | 18 |
+| fotocamera | Subito | canon eos | 38 | 21 |
 | fotocamera | Subito | canon ixus | 30 | 15 |
 | fotocamera | Subito | canon powershot | 30 | 15 |
 | fotocamera | Subito | fujifilm x | 30 | 21 |
 | fotocamera | Subito | fujifilm x100 | 29 | 12 |
 | fotocamera | Subito | lumix | 31 | 12 |
-| fotocamera | Subito | nikon reflex | 32 | 17 |
+| fotocamera | Subito | nikon reflex | 31 | 18 |
 | fotocamera | Subito | olympus mju | 29 | 3 |
 | fotocamera | Subito | olympus tg | 21 | 4 |
 | fotocamera | Subito | ricoh gr | 30 | 16 |
@@ -133,7 +133,7 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | minidisc | Subito | minidisc sony | 30 | 2 |
 | minidisc | Subito | walkman minidisc | 11 | 5 |
 | obiettivo | Subito | obiettivo 50mm 1.8 | 31 | 15 |
-| obiettivo | Subito | obiettivo canon ef | 34 | 18 |
+| obiettivo | Subito | obiettivo canon ef | 36 | 18 |
 | obiettivo | Subito | obiettivo m42 | 31 | 7 |
 | obiettivo | Subito | obiettivo nikon af | 32 | 17 |
 | obiettivo | Subito | obiettivo samyang | 29 | 18 |
@@ -142,7 +142,7 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | obiettivo | Subito | rokkor | 26 | 8 |
 | obiettivo | Subito | takumar | 28 | 9 |
 | orologi | Subito | casio edifice | 29 | 0 |
-| orologi | Subito | casio g-shock | 30 | 16 |
+| orologi | Subito | casio g-shock | 29 | 15 |
 | radio | Subito | grundig satellit | 30 | 19 |
 | radio | Subito | radio sony onde corte | 12 | 6 |
 | radio | Subito | tecsun | 7 | 5 |
@@ -150,8 +150,6 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | registratori | Subito | zoom h1n | 10 | 10 |
 | registratori | Subito | zoom h4n | 14 | 13 |
 | registratori | Subito | zoom h5 | 16 | 9 |
-| registratori | Vinted | tascam | 0 | 0 |
-| registratori | Vinted | zoom h4n | 80 | 65 |
 | smartwatch | Subito | garmin fenix | 30 | 26 |
 | smartwatch | Subito | garmin forerunner | 30 | 28 |
 | smartwatch | Subito | garmin venu | 30 | 26 |
@@ -170,8 +168,7 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | tavolette | Subito | wacom intuos pro | 30 | 25 |
 | walkman | Subito | discman sony | 29 | 10 |
 | walkman | Subito | walkman sony | 27 | 9 |
-| walkman | Vinted | discman | 192 | 8 |
-| walkman | Vinted | walkman sony | 192 | 51 |
+| walkman | Vinted | walkman sony | 96 | 25 |
 
 ## Chiavi con piu' osservazioni
 
@@ -181,18 +178,18 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | zoom h4n | 35 | 2 | 2 | 125.0 | 110.0 | 82.5 | richiesti |
 | garmin vivoactive 5 | 7 | 20 | 20 | 120.0 | 105.0 | 122.5 | uscita |
 | garmin edge 530 | 5 | 17 | 17 | 135.0 | 130.0 | 135.0 | uscita |
-| nintendo switch | 10 | 10 | 10 | 160.0 | 135.0 | 150.0 | uscita |
+| nintendo switch | 12 | 10 | 10 | 164.5 | 150.0 | 150.0 | uscita |
 | garmin fenix 8 | 8 | 9 | 9 | 545.0 | 475.0 | 530.0 | uscita |
 | garmin vivoactive 3 | 9 | 7 | 7 | 40.0 | 35.0 | 40.0 | uscita |
 | playstation 5 slim | 12 | 2 | 2 | 849.0 | 815.0 | 611.25 | richiesti |
 | obiettivo canon 50mm f1.8 ef | 7 | 7 | 7 | 77.5 | 69.0 | 75.0 | uscita |
 | dji osmo pocket 3 | 10 | 4 | 4 | 325.0 | 280.0 | 210.0 | richiesti |
 | garmin vivoactive 4 | 5 | 8 | 8 | 70.0 | 50.0 | 60.0 | uscita |
+| playstation 4 slim | 11 | 2 | 2 | 135.0 | 130.0 | 97.5 | richiesti |
 | playstation 4 | 2 | 11 | 11 | 65.0 | 60.0 | 62.5 | uscita |
 | garmin vivoactive 4s | 0 | 12 | 12 | 75.0 | 60.0 | 75.0 | uscita |
 | garmin edge 830 | 2 | 10 | 10 | 164.5 | 150.0 | 172.0 | uscita |
 | garmin venu sq | 3 | 9 | 9 | 70.0 | 65.0 | 70.0 | uscita |
-| playstation 4 slim | 10 | 2 | 2 | 142.0 | 130.0 | 97.5 | richiesti |
 | nintendo switch oled | 6 | 6 | 6 | 250.0 | 210.0 | 225.0 | uscita |
 | wacom intuos pro medium | 6 | 6 | 6 | 115.0 | 99.0 | 104.5 | uscita |
 | garmin venu 4 | 2 | 9 | 9 | 340.0 | 300.0 | 340.0 | uscita |
@@ -220,34 +217,34 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 
 ## Diagnostica controlli annunci scomparsi
 
-- controllo_attivo: 49
-- controllo_incerto_http403: 10
-- controllo_uscito_is_closed: 1
+- controllo_attivo: 36
+- controllo_incerto_http403: 24
 
 ## Titoli non riconosciuti (campione ultima run)
 
-- Fotocamera digitale CANON PowerShot pro 1
-- Discman CD Sony 
-- Minidisc MD Walkman Sony per riparazione o ricambi
-- *NUOVE SIGILLATE* Bose QuietComfort Bluetooth 5.1
+- Set 4 adattatori ricarica USB-C per Garmin Fenix
+- supporto GPS MAP 60 TOURATECH 
+- Quadro dipinto a mano – Ponte Vecchio Firenze
 - tavola da disegno
-- Nikkei Rekorder CD Radio Bluetooth Aux Weihnachten
-- Olympus mju-I fotocamera 35 mm con custodia
-- Skylanders Giants Xbox 360
-- Synido Live Dock A20 Audio Adapter
-- Micro registratore a cassette Sony vinteg
-- Pianoforte digitale Yamaha P- 145BT
-- Tamron 18-300 per sony E
-- Nikon D3100 + ob.18/55mm -solo 7700 scatti
-- Canon EOS M + 2 obiettivi
-- Sony d-132CK
-- Radio tascabile vintage Sony SRF-220
-- Cinturino originale Garmin vari modelli
-- Pokémon Versione Rubino GBA – Originale PAL ITA 
-- Animal crossing nintendo switch
-- Sony Alpha a6000 + kit 55mm f/1.8 ZA
-- videogioco per PSP - Fifa09
-- Lettore CD Portatile Vintage Aiwa XP-V50 Completo + Scatola e Accessori
-- ZOOM pch-4n beschermhoes voor H4n / H4n Pro veldrecorder
-- Casio G-SHOCK AWG-M500R-1AJF  RARO
-- Bloqueur d'appels CPR
+- Orologio Polar
+- Nissin i40 Fujifilm – Flash TTL + Eneloop Pro
+- Minolta 16 P spy camera anni 60 set scatola
+
+- Wing foil Takuma completo
+- fotocamera compatta analogica 35mm
+- joystick arcade pc
+- Panasonic Lumix DMC-FZ18 – Leica zoom 18x con scat
+- 30 Calcolatrici da collezione 1980/1990
+- Wacom intuos pro
+- Thumb grip Tilta (X100 VI) e Haoge (Sony A7C II)
+- megger fluke 
+- Pokemon Mystery Dungeon Squadra Blu DS PAL ITA
+- set completo registratore Minidisc Sony
+- Fujifilm Wide Conversion Lens WCL-X70 (Silver)
+- SONY Walkman WM-F2081 à réparer ou pour pièce
+- Cavo USB ricarica e sincronizza originale POLAR
+- Suunto Run 2 All Black 4GB nuovo mai usato
+- silent hill downpour xbox 360 
+- Sony | Aiwa HS-PM183 | Walkman | Kassettenplayer | Vintige
+- PlayStation 4 2 joystick 
+- Cavo ARACHNE per cuffie Seenheiser HD600-650-660s2

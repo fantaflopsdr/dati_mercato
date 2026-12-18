@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797568168,
+ "aggiornato": 1797571597,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -378,11 +378,11 @@
   "dji mini 3 pro": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 9.9,
-   "med": 457.5,
-   "n_attivi": 5,
+   "med": 450.0,
+   "n_attivi": 6,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 450.0,
+   "p25": 430.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -1324,11 +1324,11 @@
   "nintendo switch": {
    "famiglia": "console",
    "giorni_uscita_med": 3.1,
-   "med": 160.0,
-   "n_attivi": 10,
+   "med": 164.5,
+   "n_attivi": 12,
    "n_usciti": 10,
    "n_usciti_rapidi": 10,
-   "p25": 135.0,
+   "p25": 150.0,
    "qualita": "uscita",
    "rif": 150.0
   },
@@ -1544,8 +1544,8 @@
   "playstation 4 slim": {
    "famiglia": "console",
    "giorni_uscita_med": 8.3,
-   "med": 142.0,
-   "n_attivi": 10,
+   "med": 135.0,
+   "n_attivi": 11,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 130.0,
