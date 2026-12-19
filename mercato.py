@@ -44,7 +44,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.4.4"
+VERSIONE = "mercato v1.5.0"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -68,7 +68,7 @@ SCONTO_RICHIESTI = 0.75
 GIORNI_ATTIVO_FINESTRA = 14
 GIORNI_CONSERVA_USCITI = 120
 GIORNI_CONSERVA_SCADUTI = 30
-MAX_RIGHE_ANNUNCI = 20000
+MAX_RIGHE_ANNUNCI = 26000                 # v1.5.0: piu' posto per le nicchie in osservazione
 MIN_RICONOSCIMENTO = 0.60                 # criterio nicchia: almeno il 60% dei titoli riconosciuti
 MIN_ANNUNCI_SETTIMANA = 5                 # criterio nicchia: almeno 5 annunci riconosciuti nuovi a settimana
 ORE_SOPRAVVIVENZA = 6                     # criterio nicchia: i sottoprezzati restano online almeno 6 ore
@@ -130,6 +130,20 @@ NICCHIE = [
                   ["wacom intuos"]),
     ("tastiere-pc", ["hhkb", "realforce", "tastiera filco"],
                     ["hhkb", "realforce"]),
+    # v1.5.0: nicchie IN OSSERVAZIONE (19/12, prova generale di 1-2 settimane): nessun avviso, solo dati.
+    # Hanno nomi di famiglia nuovi: il monitor usa solo le sue nicchie, quindi non le cerca e non le avvisa.
+    ("misure", ["leica disto", "bosch glm", "livella laser bosch", "termocamera flir"],
+               ["leica disto", "bosch glm", "bosch gll", "flir"]),
+    ("sport-altri", ["coros", "polar grit", "polar pacer", "wahoo elemnt"],
+                    ["coros", "polar", "suunto", "wahoo"]),
+    ("gps-outdoor", ["garmin inreach", "garmin oregon", "garmin montana"],
+                    ["garmin gpsmap", "garmin inreach", "garmin oregon"]),
+    ("cuffie-hifi", ["akg k", "sennheiser hd 6", "beyerdynamic dt 990"],
+                    ["beyerdynamic", "akg k"]),
+    ("ereader", ["kindle paperwhite", "kindle oasis", "kobo"],
+                ["kindle paperwhite", "kindle oasis", "kobo"]),
+    ("ipod", ["ipod classic", "ipod nano", "ipod video"],
+             ["ipod classic", "ipod nano"]),
 ]
 
 # ------------------------------------------------------------------------------
@@ -907,6 +921,125 @@ def _tastiere_pc(t):
     return None
 
 
+# --- v1.5.0: nicchie in osservazione ------------------------------------------
+_RE_DISTO = re.compile(r"\bdisto\b\s*-?\s*(d\s?\d{1,3}[a-z]?|x\s?[3-6]|e\s?7\d{3}\s?i?|s\s?910|a\s?[2-8])(?![a-z0-9])")
+_RE_BOSCH_LASER = re.compile(r"\b(glm|gll|gcl|grl|plr)\s*-?\s*(\d{1,3})(?:\s*-\s*(\d{1,3}))?\s*(cg|c|g|h)?(?![a-z0-9])")
+_RE_FLIR = re.compile(r"\bflir\b(?:\s+\w+){0,2}?\s+(c\s?[2-5](?:\s?-?\s?x)?|e\s?\d{1,2}(?:\s?xt)?|one(?:\s*(?:pro|edge))?(?:\s*lt)?|"
+                      r"tg\s?\d{3})(?![a-z0-9])")
+
+
+def _misure(t):
+    """Leica Disto, Bosch GLM/GLL/GCL/GRL/PLR, termocamere FLIR."""
+    m = _RE_DISTO.search(t)
+    if m:
+        return "leica disto " + re.sub(r"\s+", "", m.group(1))
+    if "bosch" in t or re.search(r"\b(glm|gll|gcl)\b", t):
+        m = _RE_BOSCH_LASER.search(t)
+        if m and (m.group(1) != "plr" or "bosch" in t):
+            return f"bosch {m.group(1)} {m.group(2)}" + (f"-{m.group(3)}" if m.group(3) else "") + \
+                (f" {m.group(4)}" if m.group(4) else "")
+    m = _RE_FLIR.search(t)
+    if m:
+        mod = re.sub(r"\s+", " ", m.group(1)).strip()
+        return "flir " + (mod if mod.startswith("one") else re.sub(r"[\s-]+", "", mod))
+    return None
+
+
+_RE_COROS = re.compile(r"\bcoros\b(?:\s+\w+){0,2}?\s+(pace\s*(?:pro|[234])?|apex\s*(?:2\s*pro|4[26]|2|pro)?|vertix\s*(?:2s|2)?|"
+                       r"dura|nomad)(?![a-z0-9])")
+_RE_WAHOO = re.compile(r"\b(?:wahoo\b(?:\s+\w+){0,1}?\s+(?:elemnt\s*)?|elemnt\s+)(bolt|roam|rival|ace)\s*(v?[23])?(?![a-z0-9])")
+
+
+def _sport_altri(t):
+    """Coros (orologi e Dura) e ciclocomputer Wahoo ELEMNT."""
+    m = _RE_COROS.search(t)
+    if m:
+        return "coros " + re.sub(r"\s+", " ", m.group(1)).strip()
+    m = _RE_WAHOO.search(t)
+    if m:
+        return f"wahoo elemnt {m.group(1)}" + (" " + m.group(2).replace("v", "") if m.group(2) else "")
+    return None
+
+
+_RE_INREACH = re.compile(r"\binreach\b\s*(mini\s*2|mini|messenger(?:\s*plus)?|explorer\s*\+?|se\s*\+?)?")
+
+
+def _gps_outdoor(t):
+    """Garmin inReach (eTrex, GPSMAP, Oregon, Montana li riconosce gia' _gps)."""
+    m = _RE_INREACH.search(t)
+    if m and m.group(1):
+        mod = re.sub(r"\s+", " ", m.group(1)).replace(" +", "+").strip()
+        return "garmin inreach " + mod.replace("explorer+", "explorer plus").replace("explorer", "explorer").replace("se+", "se plus")
+    return None
+
+
+_RE_AKG = re.compile(r"\bakg\b(?:\s+\w+){0,2}?\s+(k\s?-?\s?\d{2,3}[a-z]{0,3})(?:\s*(mk\s?ii|mk\s?2))?(?![a-z0-9])")
+
+
+def _cuffie_hifi(t):
+    """AKG K (Sennheiser e Beyerdynamic restano nella famiglia cuffie)."""
+    m = _RE_AKG.search(t)
+    if m:
+        return "akg " + re.sub(r"[\s-]+", "", m.group(1)) + (" mk2" if m.group(2) else "")
+    return None
+
+
+_RE_GEN = re.compile(r"\b(\d{1,2})\s*(?:a|o|e|°|th|st|nd|rd|eme|te|ste)?\s*(?:gen\w*|generation\w*|generazione|generacion)\b|"
+                     r"\bgen\w*\.?\s*(\d{1,2})\b")
+_RE_KOBO = re.compile(r"\bkobo\b(?:\s+\w+){0,2}?\s+(clara\s*(?:hd|2e|bw|colou?r)?|libra\s*(?:h2o|2|colou?r)?|sage|"
+                      r"elipsa\s*(?:2e)?|aura\s*(?:one|h2o|hd)?|forma|nia|glo\s*(?:hd)?)(?![a-z0-9])")
+
+
+def _ereader(t):
+    """Kindle Paperwhite/Oasis (solo con generazione scritta), Scribe, Colorsoft; Kobo."""
+    if "kindle" in t:
+        for nome in ("scribe", "colorsoft"):
+            if re.search(r"\b" + nome + r"\b", t):
+                return "kindle " + nome
+        for linea in ("paperwhite", "oasis"):
+            if linea in t:
+                if linea == "paperwhite" and "signature" in t:
+                    return "kindle paperwhite signature"
+                g = _RE_GEN.search(t)
+                if g:
+                    return f"kindle {linea} {g.group(1) or g.group(2)}a gen"
+                m = re.search(linea + r"\s*([1-6])(?![a-z0-9])", t)
+                if m:
+                    return f"kindle {linea} {m.group(1)}"
+                return None
+        return None
+    m = _RE_KOBO.search(t)
+    if m:
+        return "kobo " + re.sub(r"\s+", " ", m.group(1)).replace("colour", "color").strip()
+    return None
+
+
+_RE_CAPACITA = re.compile(r"\b(\d{2,3}|1|2)\s*(?:gb|go|giga|tb|to)\b")
+
+
+def _ipod(t):
+    """iPod Classic per capacita' (80/120/160 GB), iPod Video (30/60/80 GB), Nano per generazione, modificati a parte."""
+    if "ipod" not in t:
+        return None
+    if re.search(r"\b(classic|video)\b", t):
+        if re.search(r"\b(iflash|ssd|modd\w*|modific\w*|modifi\w*|sd\s*card|scheda sd)\b", t):
+            return "ipod classic modificato"
+        c = _RE_CAPACITA.search(t)
+        cap = c.group(1) if c else ""
+        if cap in ("128", "256", "512", "1", "2"):
+            return "ipod classic modificato"
+        if "classic" in t and cap in ("80", "120", "160"):
+            return f"ipod classic {cap}gb"
+        if cap in ("30", "60", "80"):
+            return f"ipod video {cap}gb"
+        return None
+    if "nano" in t:
+        g = _RE_GEN.search(t)
+        if g:
+            return f"ipod nano {g.group(1) or g.group(2)}a gen"
+    return None
+
+
 # v1.4.3: modelli che le regole generali scambiano per altro (stesse regole del monitor v56)
 _RE_ALTRE_MARCHE_OTTICHE = re.compile(r"\b(?:tokina|vivitar|exakta|sigma|tamron|soligor|hanimex|cosina|kenko|samyang|"
                                       r"walimex|porst|revuenon|makinon|osawa|sunagor|vemar|beroflex)\b")
@@ -949,6 +1082,8 @@ def chiave_codice(titolo):
                          ("smartwatch", _smartwatch), ("minidisc", _minidisc), ("walkman", _walkman),
                          ("registratori", _registratori), ("fluke", _fluke), ("radio", _radio),
                          ("tavolette", _tavolette), ("tastiere-pc", _tastiere_pc),
+                         ("misure", _misure), ("sport-altri", _sport_altri), ("gps-outdoor", _gps_outdoor),
+                         ("cuffie-hifi", _cuffie_hifi), ("ereader", _ereader), ("ipod", _ipod),
                          ("cuffie", _cuffie), ("action-cam-droni", _actioncam), ("casa", _casa),
                          ("console", _console), ("tastiere-pedali", _musica)):
         k = fn(t)
