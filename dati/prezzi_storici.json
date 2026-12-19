@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797654211,
+ "aggiornato": 1797657460,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -4768,7 +4768,7 @@
    "famiglia": "gps-bici",
    "giorni_uscita_med": 10.5,
    "med": 140.0,
-   "n_attivi": 98,
+   "n_attivi": 99,
    "n_usciti": 18,
    "n_usciti_rapidi": 18,
    "p25": 125.0,
@@ -7243,7 +7243,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 92.0,
-   "n_attivi": 6,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 75.0,
