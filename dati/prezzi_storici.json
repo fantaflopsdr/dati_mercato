@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797657460,
+ "aggiornato": 1797661061,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -3525,7 +3525,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 10.2,
    "med": 1225.0,
-   "n_attivi": 33,
+   "n_attivi": 35,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 1000.0,
@@ -3667,8 +3667,8 @@
   "dji mini 4 pro": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
-   "med": 637.0,
-   "n_attivi": 101,
+   "med": 635.0,
+   "n_attivi": 102,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 550.0,
@@ -7430,7 +7430,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.4,
    "med": 150.0,
-   "n_attivi": 562,
+   "n_attivi": 563,
    "n_usciti": 22,
    "n_usciti_rapidi": 22,
    "p25": 130.0,
@@ -7584,7 +7584,7 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 300.0,
-   "n_attivi": 9,
+   "n_attivi": 10,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 289.0,
