@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797711252,
+ "aggiornato": 1797713524,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -1852,8 +1852,8 @@
   "canon eos 650d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 9.8,
-   "med": 165.0,
-   "n_attivi": 5,
+   "med": 180.0,
+   "n_attivi": 6,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 150.0,
@@ -6042,11 +6042,11 @@
   },
   "garmin fenix 7s sapphire": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 290.0,
-   "n_attivi": 12,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 11,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 249.0,
    "qualita": "richiesti",
    "rif": 186.75
@@ -9003,7 +9003,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 150.0,
-   "n_attivi": 615,
+   "n_attivi": 616,
    "n_usciti": 35,
    "n_usciti_rapidi": 35,
    "p25": 130.0,
@@ -9365,13 +9365,13 @@
   "obiettivo canon 24-70mm f2.8 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 10.5,
-   "med": 680.0,
-   "n_attivi": 6,
+   "med": 615.0,
+   "n_attivi": 7,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 499.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "qualita": "richiesti",
+   "rif": 374.25
   },
   "obiettivo canon 24mm f2.8": {
    "famiglia": "obiettivo",
@@ -10410,13 +10410,13 @@
   "obiettivo nikon 70-300mm f4.5-5.6g af-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 270.0,
-   "n_attivi": 7,
+   "med": 260.0,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 250.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "qualita": "richiesti",
+   "rif": 187.5
   },
   "obiettivo nikon 70-300mm f4.5-6.3g af-p": {
    "famiglia": "obiettivo",
@@ -10597,13 +10597,13 @@
   "obiettivo samyang 14mm f2.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 10.0,
-   "med": 170.0,
-   "n_attivi": 6,
+   "med": 165.0,
+   "n_attivi": 7,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 125.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "p25": 129.0,
+   "qualita": "richiesti",
+   "rif": 96.75
   },
   "obiettivo sigma 10-20mm f3.5": {
    "famiglia": "obiettivo",
@@ -10756,6 +10756,17 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 80.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "obiettivo sigma 18-250mm f3.5-6.3": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 126.9,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 110.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -10917,7 +10928,7 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 350.0,
-   "n_attivi": 20,
+   "n_attivi": 21,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 300.0,
@@ -11196,6 +11207,17 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 70.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "obiettivo super takumar 50mm f1.4": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 220.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 150.0,
    "qualita": "insufficiente",
    "rif": null
   },
