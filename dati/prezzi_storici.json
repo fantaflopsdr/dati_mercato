@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797718425,
+ "aggiornato": 1797720513,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -3953,11 +3953,11 @@
   "casio g-shock ga2100": {
    "famiglia": "orologi",
    "giorni_uscita_med": 0.5,
-   "med": 50.0,
-   "n_attivi": 62,
+   "med": 49.0,
+   "n_attivi": 71,
    "n_usciti": 8,
    "n_usciti_rapidi": 8,
-   "p25": 45.0,
+   "p25": 40.0,
    "qualita": "uscita",
    "rif": 40.0
   },
@@ -4262,7 +4262,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 4.6,
    "med": 320.0,
-   "n_attivi": 23,
+   "n_attivi": 24,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 250.0,
@@ -4427,7 +4427,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 0.1,
    "med": 135.0,
-   "n_attivi": 91,
+   "n_attivi": 92,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 109.0,
@@ -5944,8 +5944,8 @@
   "garmin fenix 6": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.2,
-   "med": 165.0,
-   "n_attivi": 37,
+   "med": 160.0,
+   "n_attivi": 38,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 150.0,
@@ -6429,7 +6429,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.3,
    "med": 245.0,
-   "n_attivi": 68,
+   "n_attivi": 69,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 230.0,
@@ -8533,9 +8533,9 @@
    "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 950.0,
+   "p25": 880.0,
    "qualita": "richiesti",
-   "rif": 712.5
+   "rif": 660.0
   },
   "leica disto x3": {
    "famiglia": "misure",
@@ -8632,7 +8632,7 @@
    "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 190.0,
+   "p25": 180.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -9036,9 +9036,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 10.2,
    "med": 50.0,
-   "n_attivi": 259,
-   "n_usciti": 8,
-   "n_usciti_rapidi": 8,
+   "n_attivi": 258,
+   "n_usciti": 9,
+   "n_usciti_rapidi": 9,
    "p25": 40.0,
    "qualita": "uscita",
    "rif": 60.0
@@ -9124,7 +9124,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.7,
    "med": 400.0,
-   "n_attivi": 183,
+   "n_attivi": 184,
    "n_usciti": 11,
    "n_usciti_rapidi": 11,
    "p25": 350.0,
@@ -9640,13 +9640,13 @@
   "obiettivo canon 50mm f1.4 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 10.5,
-   "med": 149.0,
-   "n_attivi": 18,
+   "med": 149.5,
+   "n_attivi": 19,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
-   "p25": 129.0,
+   "p25": 129.99,
    "qualita": "richiesti",
-   "rif": 96.75
+   "rif": 97.49
   },
   "obiettivo canon 50mm f1.4 fd": {
    "famiglia": "obiettivo",
