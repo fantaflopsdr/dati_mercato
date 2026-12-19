@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797647184,
+ "aggiornato": 1797650537,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -1017,7 +1017,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 130.0,
-   "n_attivi": 50,
+   "n_attivi": 51,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 100.0,
@@ -3050,11 +3050,11 @@
   },
   "casio ae1200": {
    "famiglia": "orologi",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.1,
    "med": 72.5,
-   "n_attivi": 5,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 4,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 65.0,
    "qualita": "insufficiente",
    "rif": null
@@ -7243,7 +7243,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 92.0,
-   "n_attivi": 5,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 75.0,
@@ -7994,7 +7994,7 @@
    "n_attivi": 7,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 540.0,
+   "p25": 480.0,
    "qualita": "insufficiente",
    "rif": null
   },
