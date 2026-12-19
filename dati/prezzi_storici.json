@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797702236,
+ "aggiornato": 1797703919,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -290,8 +290,8 @@
   "bosch gll 3-80 c": {
    "famiglia": "misure",
    "giorni_uscita_med": null,
-   "med": 300.0,
-   "n_attivi": 3,
+   "med": 250.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 200.0,
@@ -1479,12 +1479,12 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 195.0,
-   "n_attivi": 51,
+   "n_attivi": 52,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 160.0,
+   "p25": 169.0,
    "qualita": "richiesti",
-   "rif": 120.0
+   "rif": 126.75
   },
   "canon eos 1d": {
    "famiglia": "fotocamera",
@@ -1582,6 +1582,17 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 50.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "canon eos 300v": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 100.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 60.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -3909,11 +3920,11 @@
   "casio g-shock ga2100": {
    "famiglia": "orologi",
    "giorni_uscita_med": 0.7,
-   "med": 49.0,
-   "n_attivi": 60,
+   "med": 50.0,
+   "n_attivi": 61,
    "n_usciti": 7,
    "n_usciti_rapidi": 7,
-   "p25": 40.0,
+   "p25": 45.0,
    "qualita": "uscita",
    "rif": 40.0
   },
@@ -5108,13 +5119,13 @@
   "fujifilm x-t5": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 1300.0,
-   "n_attivi": 17,
+   "med": 1299.5,
+   "n_attivi": 18,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 1100.0,
+   "p25": 1150.0,
    "qualita": "richiesti",
-   "rif": 825.0
+   "rif": 862.5
   },
   "fujifilm x100": {
    "famiglia": "fotocamera",
@@ -5219,7 +5230,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.6,
    "med": 75.0,
-   "n_attivi": 93,
+   "n_attivi": 94,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 70.0,
@@ -5966,8 +5977,8 @@
   "garmin fenix 6x sapphire": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.4,
-   "med": 219.0,
-   "n_attivi": 14,
+   "med": 224.0,
+   "n_attivi": 15,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 190.0,
@@ -6418,7 +6429,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.2,
    "med": 90.0,
-   "n_attivi": 226,
+   "n_attivi": 227,
    "n_usciti": 7,
    "n_usciti_rapidi": 7,
    "p25": 79.9,
@@ -8771,8 +8782,8 @@
   "nikon d7200": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 385.0,
-   "n_attivi": 8,
+   "med": 395.0,
+   "n_attivi": 9,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 359.0,
@@ -8882,7 +8893,7 @@
    "famiglia": "console",
    "giorni_uscita_med": null,
    "med": 129.0,
-   "n_attivi": 51,
+   "n_attivi": 52,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 100.0,
@@ -8992,7 +9003,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 150.0,
-   "n_attivi": 611,
+   "n_attivi": 612,
    "n_usciti": 35,
    "n_usciti_rapidi": 35,
    "p25": 130.0,
@@ -9905,7 +9916,7 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": 0.2,
    "med": 99.0,
-   "n_attivi": 13,
+   "n_attivi": 14,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 90.0,
@@ -11510,8 +11521,8 @@
   "panasonic lumix gh5": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 484.0,
-   "n_attivi": 6,
+   "med": 478.0,
+   "n_attivi": 7,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 450.0,
@@ -15306,12 +15317,12 @@
    "famiglia": "registratori",
    "giorni_uscita_med": null,
    "med": 80.0,
-   "n_attivi": 15,
+   "n_attivi": 16,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 70.0,
+   "p25": 69.0,
    "qualita": "richiesti",
-   "rif": 52.5
+   "rif": 51.75
   },
   "zoom h4n": {
    "famiglia": "registratori",
