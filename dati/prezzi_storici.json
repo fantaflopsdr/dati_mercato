@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797716768,
+ "aggiornato": 1797718425,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -203,7 +203,7 @@
    "famiglia": "cuffie",
    "giorni_uscita_med": 9.8,
    "med": 105.0,
-   "n_attivi": 6,
+   "n_attivi": 5,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 100.0,
@@ -4372,7 +4372,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 9.9,
    "med": 300.0,
-   "n_attivi": 105,
+   "n_attivi": 106,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 270.0,
@@ -4394,7 +4394,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
    "med": 629.0,
-   "n_attivi": 117,
+   "n_attivi": 116,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 550.0,
@@ -9124,7 +9124,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.7,
    "med": 400.0,
-   "n_attivi": 182,
+   "n_attivi": 183,
    "n_usciti": 11,
    "n_usciti_rapidi": 11,
    "p25": 350.0,
@@ -10432,13 +10432,13 @@
   "obiettivo nikon 50mm f1.8g af-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 0.1,
-   "med": 117.0,
-   "n_attivi": 17,
+   "med": 115.0,
+   "n_attivi": 18,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 99.0,
+   "p25": 90.0,
    "qualita": "richiesti",
-   "rif": 74.25
+   "rif": 67.5
   },
   "obiettivo nikon 50mm f2": {
    "famiglia": "obiettivo",
@@ -11180,8 +11180,8 @@
   "obiettivo smc takumar 50mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 130.0,
-   "n_attivi": 5,
+   "med": 127.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 80.0,
@@ -11345,8 +11345,8 @@
   "obiettivo super takumar 50mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 180.0,
-   "n_attivi": 5,
+   "med": 220.0,
+   "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 150.0,
