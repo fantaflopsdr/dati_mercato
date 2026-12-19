@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797661061,
+ "aggiornato": 1797665643,
  "chiavi": {
   "beyerdynamic dt1990 pro": {
    "famiglia": "cuffie",
@@ -2399,6 +2399,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "canon powershot a480": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 60.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 48.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "canon powershot a490": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
@@ -2644,8 +2655,8 @@
   "canon powershot g7x mark iii": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 0.5,
-   "med": 499.0,
-   "n_attivi": 15,
+   "med": 449.5,
+   "n_attivi": 16,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 385.0,
@@ -4382,8 +4393,8 @@
   "fujifilm x-t5": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 1329.0,
-   "n_attivi": 15,
+   "med": 1339.5,
+   "n_attivi": 16,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 1150.0,
@@ -5031,8 +5042,8 @@
   "garmin etrex touch 35": {
    "famiglia": "gps-bici",
    "giorni_uscita_med": 10.7,
-   "med": 115.0,
-   "n_attivi": 28,
+   "med": 120.0,
+   "n_attivi": 29,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 110.0,
@@ -6319,7 +6330,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 10.5,
    "med": 200.0,
-   "n_attivi": 28,
+   "n_attivi": 29,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 169.99,
@@ -7430,7 +7441,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.4,
    "med": 150.0,
-   "n_attivi": 563,
+   "n_attivi": 564,
    "n_usciti": 22,
    "n_usciti_rapidi": 22,
    "p25": 130.0,
@@ -7463,7 +7474,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 10.4,
    "med": 220.0,
-   "n_attivi": 183,
+   "n_attivi": 184,
    "n_usciti": 7,
    "n_usciti_rapidi": 7,
    "p25": 200.0,
@@ -8094,6 +8105,17 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 400.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "obiettivo fujifilm 16mm f1.4": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 340.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 340.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -9662,7 +9684,7 @@
   "obiettivo tamron 70-200mm f2.8 af": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 245.0,
+   "med": 230.0,
    "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
@@ -10026,7 +10048,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.1,
    "med": 830.0,
-   "n_attivi": 71,
+   "n_attivi": 70,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
    "p25": 710.0,
@@ -10158,7 +10180,7 @@
    "famiglia": "console",
    "giorni_uscita_med": null,
    "med": 150.0,
-   "n_attivi": 21,
+   "n_attivi": 22,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 130.0,
