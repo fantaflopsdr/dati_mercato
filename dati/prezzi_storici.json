@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797753556,
+ "aggiornato": 1797756950,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -203,7 +203,7 @@
    "famiglia": "cuffie",
    "giorni_uscita_med": 9.8,
    "med": 105.0,
-   "n_attivi": 6,
+   "n_attivi": 5,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 100.0,
@@ -1996,7 +1996,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 450.0,
-   "n_attivi": 12,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 422.0,
@@ -3569,7 +3569,7 @@
    "famiglia": "orologi",
    "giorni_uscita_med": null,
    "med": 24.0,
-   "n_attivi": 29,
+   "n_attivi": 30,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 19.99,
@@ -3656,13 +3656,13 @@
   "casio f91w": {
    "famiglia": "orologi",
    "giorni_uscita_med": 0.2,
-   "med": 15.0,
-   "n_attivi": 54,
+   "med": 15.5,
+   "n_attivi": 55,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
-   "p25": 12.0,
+   "p25": 13.0,
    "qualita": "richiesti",
-   "rif": 9.0
+   "rif": 9.75
   },
   "casio fx-180p": {
    "famiglia": "calcolatrici",
@@ -3876,8 +3876,8 @@
   "casio g-shock dw003": {
    "famiglia": "orologi",
    "giorni_uscita_med": null,
-   "med": 85.0,
-   "n_attivi": 5,
+   "med": 90.0,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 80.0,
@@ -4394,7 +4394,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 0.4,
    "med": 225.0,
-   "n_attivi": 120,
+   "n_attivi": 121,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 200.0,
@@ -4405,7 +4405,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 5.5,
    "med": 300.0,
-   "n_attivi": 107,
+   "n_attivi": 108,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 270.0,
@@ -4427,7 +4427,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
    "med": 629.0,
-   "n_attivi": 117,
+   "n_attivi": 116,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 550.0,
@@ -4756,11 +4756,11 @@
   "dji rsc 2": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
-   "med": 169.0,
-   "n_attivi": 3,
+   "med": 184.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 90.0,
+   "p25": 169.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -5207,8 +5207,8 @@
   "fujifilm x-t5": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 1299.5,
-   "n_attivi": 18,
+   "med": 1300.0,
+   "n_attivi": 19,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 1150.0,
@@ -6571,13 +6571,13 @@
   "garmin forerunner 570": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.7,
-   "med": 385.0,
-   "n_attivi": 34,
+   "med": 382.5,
+   "n_attivi": 35,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 349.0,
+   "p25": 350.0,
    "qualita": "richiesti",
-   "rif": 261.75
+   "rif": 262.5
   },
   "garmin forerunner 645": {
    "famiglia": "smartwatch",
@@ -7221,12 +7221,12 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.5,
    "med": 200.0,
-   "n_attivi": 85,
-   "n_usciti": 7,
-   "n_usciti_rapidi": 7,
+   "n_attivi": 84,
+   "n_usciti": 8,
+   "n_usciti_rapidi": 8,
    "p25": 170.0,
    "qualita": "uscita",
-   "rif": 200.0
+   "rif": 180.0
   },
   "garmin venu 4": {
    "famiglia": "smartwatch",
@@ -7561,8 +7561,8 @@
   "gopro hero12": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
-   "med": 289.99,
-   "n_attivi": 17,
+   "med": 285.0,
+   "n_attivi": 18,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 210.0,
@@ -7572,8 +7572,8 @@
   "gopro hero12 black": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 10.4,
-   "med": 255.0,
-   "n_attivi": 32,
+   "med": 250.0,
+   "n_attivi": 33,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 225.0,
@@ -9158,11 +9158,11 @@
    "giorni_uscita_med": 0.3,
    "med": 150.0,
    "n_attivi": 648,
-   "n_usciti": 41,
-   "n_usciti_rapidi": 41,
+   "n_usciti": 42,
+   "n_usciti_rapidi": 42,
    "p25": 129.0,
    "qualita": "uscita",
-   "rif": 120.0
+   "rif": 117.5
   },
   "nintendo switch 2": {
    "famiglia": "console",
@@ -11224,8 +11224,8 @@
   "obiettivo smc takumar 50mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 130.0,
-   "n_attivi": 5,
+   "med": 127.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 80.0,
@@ -11389,8 +11389,8 @@
   "obiettivo super takumar 50mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 180.0,
-   "n_attivi": 5,
+   "med": 220.0,
+   "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 150.0,
@@ -11874,7 +11874,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 120.0,
-   "n_attivi": 142,
+   "n_attivi": 143,
    "n_usciti": 13,
    "n_usciti_rapidi": 13,
    "p25": 99.9,
