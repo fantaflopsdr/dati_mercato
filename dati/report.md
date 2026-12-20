@@ -1,4 +1,4 @@
-# Report mercato (mercato v1.6.1) - 2026-12-20 19:00 UTC
+# Report mercato (mercato v1.6.1) - 2026-12-20 19:50 UTC
 
 ## Scelta delle nicchie
 
@@ -6,29 +6,29 @@ Criteri: almeno 5 annunci riconosciuti nuovi a settimana, almeno 60% di titoli r
 
 | nicchia | nuovi/settimana | % riconosciuti (ultima run) | dispersione prezzi | sottoprezzati | con esito | online >= 6h | giudizio |
 |---|---|---|---|---|---|---|---|
-| console | 3485 | 32% | 18% | 266 | 114 | 86% | no: sigle poco riconosciute |
-| fotocamera | 3426 | 51% | 14% | 156 | 89 | 97% | no: sigle poco riconosciute |
-| smartwatch | 2837 | 80% | 14% | 104 | 69 | 96% | adatta |
-| obiettivo | 1772 | 43% | 15% | 45 | 27 | 100% | no: sigle poco riconosciute |
-| action-cam-droni | 1704 | 66% | 15% | 89 | 56 | 98% | adatta |
+| console | 3475 | 31% | 18% | 266 | 114 | 86% | no: sigle poco riconosciute |
+| fotocamera | 3423 | 52% | 14% | 156 | 89 | 97% | no: sigle poco riconosciute |
+| smartwatch | 2834 | 79% | 14% | 104 | 69 | 96% | adatta |
+| obiettivo | 1774 | 41% | 15% | 45 | 27 | 100% | no: sigle poco riconosciute |
+| action-cam-droni | 1702 | 67% | 15% | 82 | 52 | 98% | adatta |
 | cuffie | 918 | 69% | 13% | 46 | 27 | 100% | adatta |
-| gps-bici | 751 | 60% | 11% | 30 | 24 | 100% | adatta |
-| orologi | 639 | 25% | 16% | 35 | 18 | 94% | no: sigle poco riconosciute |
+| gps-bici | 750 | 60% | 11% | 30 | 24 | 100% | adatta |
+| orologi | 639 | 25% | 16% | 35 | 19 | 89% | no: sigle poco riconosciute |
 | tastiere-pedali | 543 | 66% | 12% | 8 | 7 | 100% | adatta |
+| ereader | 482 | 42% | 10% | 4 | 3 | 100% | pochi dati |
 | calcolatrici | 280 | 55% | 20% | 12 | 8 | 88% | no: sigle poco riconosciute |
-| fluke | 168 | 61% | 5% | 0 | 0 | - | pochi dati |
+| ipod | 279 | 34% | 22% | 11 | 8 | 100% | no: sigle poco riconosciute |
+| sport-altri | 175 | 73% | 18% | 3 | 3 | 100% | pochi dati |
+| fluke | 167 | 61% | 5% | 0 | 0 | - | pochi dati |
 | walkman | 150 | 39% | - | 0 | 0 | - | pochi dati |
 | tavolette | 112 | 53% | 20% | 19 | 14 | 100% | no: sigle poco riconosciute |
 | radio | 86 | 61% | 33% | 3 | 3 | 100% | pochi dati |
+| misure | 56 | 35% | 9% | 1 | 1 | 100% | pochi dati |
 | registratori | 39 | 81% | 9% | 5 | 4 | 100% | pochi dati |
-| minidisc | 39 | 19% | 6% | 1 | 1 | 100% | pochi dati |
+| minidisc | 26 | 19% | 6% | 1 | 1 | 100% | pochi dati |
+| gps-outdoor | 7 | 70% | - | 0 | 0 | - | pochi dati |
 | tastiere-pc | 1 | 25% | - | 0 | 0 | - | pochi dati |
-| sport-altri | - | 73% | 18% | 3 | 3 | 100% | pochi dati |
-| cuffie-hifi | - | 71% | 27% | 1 | 1 | 100% | pochi dati |
-| ereader | - | 42% | 10% | 4 | 3 | 100% | pochi dati |
-| misure | - | 35% | 9% | 1 | 1 | 100% | pochi dati |
-| ipod | - | 34% | 22% | 11 | 8 | 100% | pochi dati |
-| gps-outdoor | - | 70% | - | 0 | 0 | - | pochi dati |
+| cuffie-hifi | 0 | 71% | 27% | 1 | 1 | 100% | pochi dati |
 | casa | - | - | - | 0 | 0 | - | pochi dati |
 
 Nuovi/settimana: '-' finche' non c'e' almeno un giorno di dati dopo la prima run della nicchia.
@@ -50,7 +50,7 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | piattaforma | sigla | prezzo | riferimento | ore online | titolo |
 |---|---|---|---|---|---|
 | Subito | nintendo switch oled | 100 | 180 | 2 | Nintendo Switch OLED 2/Resort+ Kit Gaming |
-| Vinted | garmin venu 3s | 110 | 180 | 0 | Garmin Venu 3S – Fully Functional – |
+| Vinted | garmin venu 3s | 110 | 180 | 3 | Garmin Venu 3S – Fully Functional – |
 | Vinted | garmin venu 3s | 110 | 180 | 0 | Montre Garmin Venu 3S |
 | Vinted | dji osmo pocket 3 | 210 | 300 | 0 | DJI osmo pocket 3 |
 | Vinted | bose qc earbuds | 60 | 99 | 0 | Bose Quiet Comfort Earbuds |
@@ -61,38 +61,38 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | Vinted | nintendo switch | 80 | 120 | 0 | Console Nintendo Switch V1 (Console + Joy-Con + Chargeur) -  |
 | Vinted | nintendo switch | 80 | 120 | 0 | Nintendo switch |
 | Vinted | nintendo switch | 75 | 120 | 0 | Nintendo Switch édition Fortnite avec accessoires |
-| Subito | rollei 35 | 90 | 128 | 4 | Rollei 35 |
+| Subito | rollei 35 | 90 | 128 | 5 | Rollei 35 |
 | Vinted | nintendo ds lite | 20 | 60 | 9 | vendo nintendo ds lite |
 | Vinted | nintendo ds lite | 25 | 60 | 8 | Nintendo DS Lite |
 | Vinted | nintendo switch | 75 | 120 | 9 | Nintendo Switch mit Animal crosing new horrizon |
 | Vinted | bose qc ultra | 120 | 200 | 0 | Bose QC Ultra 2 HP |
 | Vinted | xbox series s | 180 | 285 | 0 (sparito) | Xbox Series S – 512 GB – Weiß – Fast wie neu |
 | Vinted | nintendo switch | 80 | 120 | 8 | Nintendo switch |
-| Subito | dji mavic air 2 | 135 | 188 | 21 | 2 batterie DJI Mavic Air 2 / Air 2S, solo 2 cicli |
+| Subito | dji mavic air 2 | 135 | 188 | 22 | 2 batterie DJI Mavic Air 2 / Air 2S, solo 2 cicli |
 
 ## Riconoscimento per nicchia (ultima run)
 
 | nicchia | annunci visti | riconosciuti | % | adatta? |
 |---|---|---|---|---|
-| action-cam-droni | 155 | 103 | 66% | si |
+| action-cam-droni | 157 | 105 | 67% | si |
 | calcolatrici | 96 | 53 | 55% | da valutare |
-| console | 240 | 78 | 32% | da valutare |
+| console | 243 | 76 | 31% | da valutare |
 | cuffie | 120 | 83 | 69% | si |
 | cuffie-hifi | 34 | 24 | 71% | si |
 | ereader | 67 | 28 | 42% | da valutare |
 | fluke | 59 | 36 | 61% | si |
-| fotocamera | 396 | 203 | 51% | da valutare |
-| fotocamera-pellicola | 220 | 54 | 25% | da valutare |
+| fotocamera | 395 | 205 | 52% | da valutare |
+| fotocamera-pellicola | 221 | 56 | 25% | da valutare |
 | gps-bici | 149 | 90 | 60% | si |
 | gps-outdoor | 76 | 53 | 70% | si |
 | ipod | 88 | 30 | 34% | da valutare |
 | minidisc | 42 | 8 | 19% | da valutare |
 | misure | 92 | 32 | 35% | da valutare |
-| obiettivo | 275 | 117 | 43% | da valutare |
+| obiettivo | 275 | 114 | 41% | da valutare |
 | orologi | 59 | 15 | 25% | da valutare |
 | radio | 51 | 31 | 61% | si |
 | registratori | 75 | 61 | 81% | si |
-| smartwatch | 181 | 144 | 80% | si |
+| smartwatch | 181 | 143 | 79% | si |
 | sport-altri | 98 | 72 | 73% | si |
 | tastiere-pc | 4 | 1 | 25% | da valutare |
 | tastiere-pedali | 143 | 94 | 66% | si |
@@ -103,9 +103,9 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 
 | famiglia | piattaforma | query | visti | riconosciuti |
 |---|---|---|---|---|
-| action-cam-droni | Subito | dji mavic | 30 | 13 |
+| action-cam-droni | Subito | dji mavic | 30 | 12 |
 | action-cam-droni | Subito | dji mic | 29 | 24 |
-| action-cam-droni | Subito | dji mini | 35 | 21 |
+| action-cam-droni | Subito | dji mini | 37 | 24 |
 | action-cam-droni | Subito | dji osmo | 31 | 20 |
 | action-cam-droni | Subito | gopro hero | 30 | 25 |
 | calcolatrici | Subito | calcolatrice hp 48 | 11 | 1 |
@@ -116,13 +116,13 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | calcolatrici | Subito | hp 50g | 6 | 4 |
 | calcolatrici | Subito | ti-nspire | 30 | 27 |
 | console | Subito | game boy advance | 28 | 5 |
-| console | Subito | nintendo 3ds | 27 | 5 |
+| console | Subito | nintendo 3ds | 29 | 4 |
 | console | Subito | nintendo ds lite | 28 | 8 |
-| console | Subito | nintendo switch | 34 | 25 |
-| console | Subito | playstation 2 slim | 31 | 13 |
-| console | Subito | playstation 4 slim | 30 | 14 |
+| console | Subito | nintendo switch | 35 | 23 |
+| console | Subito | playstation 2 slim | 30 | 13 |
+| console | Subito | playstation 4 slim | 30 | 15 |
 | console | Subito | psp | 30 | 3 |
-| console | Subito | xbox 360 | 32 | 5 |
+| console | Subito | xbox 360 | 33 | 5 |
 | cuffie | Subito | beyerdynamic dt | 29 | 23 |
 | cuffie | Subito | bose quietcomfort | 31 | 19 |
 | cuffie | Subito | cuffie sony wh | 30 | 20 |
@@ -136,9 +136,9 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | ereader | Vinted | kindle paperwhite | 0 | 0 |
 | fluke | Subito | fluke | 29 | 15 |
 | fluke | Subito | multimetro fluke | 30 | 21 |
-| fotocamera | Subito | canon eos | 40 | 22 |
+| fotocamera | Subito | canon eos | 39 | 25 |
 | fotocamera | Subito | canon ixus | 30 | 15 |
-| fotocamera | Subito | canon powershot | 30 | 15 |
+| fotocamera | Subito | canon powershot | 30 | 14 |
 | fotocamera | Subito | fujifilm x | 32 | 21 |
 | fotocamera | Subito | fujifilm x100 | 29 | 13 |
 | fotocamera | Subito | lumix | 32 | 16 |
@@ -149,14 +149,14 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | fotocamera | Subito | sony alpha | 30 | 16 |
 | fotocamera | Subito | sony cyber-shot | 30 | 18 |
 | fotocamera | Subito | sony rx100 | 29 | 23 |
-| fotocamera-pellicola | Subito | contax | 30 | 8 |
-| fotocamera-pellicola | Subito | fotocamera analogica | 31 | 4 |
+| fotocamera-pellicola | Subito | contax | 30 | 9 |
+| fotocamera-pellicola | Subito | fotocamera analogica | 32 | 4 |
 | fotocamera-pellicola | Subito | konica | 29 | 2 |
 | fotocamera-pellicola | Subito | macchina fotografica analogica | 30 | 4 |
 | fotocamera-pellicola | Subito | olympus trip | 29 | 7 |
 | fotocamera-pellicola | Subito | olympus xa | 11 | 11 |
 | fotocamera-pellicola | Subito | rollei 35 | 29 | 15 |
-| fotocamera-pellicola | Subito | yashica | 31 | 3 |
+| fotocamera-pellicola | Subito | yashica | 31 | 4 |
 | gps-bici | Subito | garmin camper | 30 | 13 |
 | gps-bici | Subito | garmin edge | 30 | 20 |
 | gps-bici | Subito | garmin etrex | 30 | 19 |
@@ -174,15 +174,15 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | misure | Subito | leica disto | 29 | 12 |
 | misure | Subito | livella laser bosch | 30 | 3 |
 | misure | Subito | termocamera flir | 25 | 11 |
-| obiettivo | Subito | obiettivo 50mm 1.8 | 31 | 14 |
-| obiettivo | Subito | obiettivo canon ef | 37 | 20 |
-| obiettivo | Subito | obiettivo m42 | 30 | 5 |
-| obiettivo | Subito | obiettivo nikon af | 31 | 15 |
+| obiettivo | Subito | obiettivo 50mm 1.8 | 30 | 13 |
+| obiettivo | Subito | obiettivo canon ef | 37 | 19 |
+| obiettivo | Subito | obiettivo m42 | 30 | 6 |
+| obiettivo | Subito | obiettivo nikon af | 30 | 15 |
 | obiettivo | Subito | obiettivo samyang | 29 | 17 |
-| obiettivo | Subito | obiettivo sigma | 30 | 16 |
-| obiettivo | Subito | obiettivo tamron | 31 | 13 |
+| obiettivo | Subito | obiettivo sigma | 30 | 14 |
+| obiettivo | Subito | obiettivo tamron | 32 | 12 |
 | obiettivo | Subito | rokkor | 27 | 7 |
-| obiettivo | Subito | takumar | 29 | 10 |
+| obiettivo | Subito | takumar | 30 | 11 |
 | orologi | Subito | casio edifice | 29 | 0 |
 | orologi | Subito | casio g-shock | 30 | 15 |
 | radio | Subito | grundig satellit | 30 | 20 |
@@ -192,7 +192,7 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | registratori | Subito | zoom h1n | 13 | 13 |
 | registratori | Subito | zoom h4n | 15 | 14 |
 | registratori | Subito | zoom h5 | 17 | 9 |
-| smartwatch | Subito | garmin fenix | 32 | 28 |
+| smartwatch | Subito | garmin fenix | 32 | 27 |
 | smartwatch | Subito | garmin forerunner | 29 | 26 |
 | smartwatch | Subito | garmin venu | 30 | 27 |
 | smartwatch | Subito | garmin vivoactive | 30 | 25 |
@@ -219,7 +219,7 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 
 | chiave | attivi | usciti | usciti <=14g | mediana | p25 | riferimento | qualita |
 |---|---|---|---|---|---|---|---|
-| nintendo switch | 717 | 53 | 53 | 150.0 | 125.0 | 120.0 | uscita |
+| nintendo switch | 722 | 53 | 53 | 150.0 | 125.0 | 120.0 | uscita |
 | psp | 455 | 13 | 13 | 80.0 | 60.0 | 55.0 | uscita |
 | playstation 4 | 347 | 55 | 55 | 100.0 | 80.0 | 70.0 | uscita |
 | nintendo ds lite | 288 | 9 | 9 | 50.0 | 40.0 | 60.0 | uscita |
@@ -229,12 +229,12 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 | nintendo switch 2 | 201 | 14 | 14 | 400.0 | 350.0 | 300.0 | uscita |
 | garmin vivoactive 5 | 162 | 22 | 22 | 122.0 | 110.0 | 120.0 | uscita |
 | dji osmo pocket 3 | 168 | 9 | 9 | 290.0 | 250.0 | 300.0 | uscita |
-| playstation 4 slim | 153 | 16 | 16 | 120.0 | 99.0 | 90.0 | uscita |
+| playstation 4 slim | 154 | 16 | 16 | 120.0 | 99.9 | 90.0 | uscita |
 | garmin forerunner 165 | 138 | 5 | 5 | 149.0 | 130.0 | 140.0 | uscita |
-| dji mini 2 | 129 | 5 | 5 | 225.0 | 199.0 | 149.25 | richiesti |
+| dji mini 2 | 130 | 5 | 5 | 225.0 | 199.0 | 149.25 | richiesti |
 | garmin fenix 8 | 118 | 12 | 12 | 524.5 | 480.0 | 487.0 | uscita |
 | game boy color | 119 | 7 | 7 | 75.0 | 69.99 | 50.0 | uscita |
-| dji mini 4 pro | 123 | 0 | 0 | 629.0 | 550.0 | 412.5 | richiesti |
+| dji mini 4 pro | 124 | 0 | 0 | 627.0 | 550.0 | 412.5 | richiesti |
 | nintendo switch lite | 113 | 8 | 8 | 110.0 | 95.0 | 100.0 | uscita |
 | canon eos 2000d | 120 | 1 | 1 | 287.5 | 229.99 | 172.49 | richiesti |
 | dji mini 3 | 114 | 4 | 4 | 300.0 | 270.0 | 202.5 | richiesti |
@@ -262,34 +262,36 @@ Occasione = annuncio che al suo prezzo iniziale sarebbe stato un affare con le r
 
 ## Diagnostica controlli annunci scomparsi
 
-- controllo_attivo: 33
-- controllo_incerto_http403: 25
-- controllo_uscito_is_closed: 2
+- controllo_attivo: 32
+- controllo_incerto_Timeout: 1
+- controllo_incerto_http403: 24
+- controllo_uscito_is_closed: 3
 
 ## Titoli non riconosciuti (campione ultima run)
 
-- Onkyo TX -NR414
-- 3 Walkman lettori musicassette vintage 
-- LEICA  S910 PRO PACK
-- Software analisi matematica per calcolatrici HP 48
-- Reflex Analogica Praktica BX20 + Obiettivi + Flash
-- Sony Discman Lettore CD Portatile Anni ’90
-- Tastiera pianoforte digitale Yamaha
-- Tavoletta Intuos pro Wacom 
-- Ibanez Dual Digital Delay DD1000 DD-1000 japan
-- Adattatore Novoflex Contax/Yashica - Sony E mount
-- Cavo dati 30 pin Puro Apple iPhone iPad iPod 1m
-- FOTOCAMERE VARIE
-- Sony WH-CH720N Blu + cuscinetti pelle di agnello
-- CAT S60 rugged con termocamera FLIR
-- Nike Kobe 8 Protro Shanghai Fireworks EU 47.5
-- Garmin inreach
-- Smartphone CAT S60 con Termocamera FLIR
-- macchina fotografica yashica 
-- Amazon Kindle Paperwhite 11
-- smartwatch GPS900 Coros
-- takumi tt level 1.1
-- Action Replay Pokémon per Nintendo DSi
-- MAGLIA BARCELLONA KOBE BRYANT – TAGLIA M
-- Manuale operativo calcolatrice HP 48 G/GX
-- GPS Garmin GPS60
+- Wipeout Pure PSP - Italiano
+- Garmin Tread® 2 navigatore satellitare
+- Corredo fotografico  Canon
+- Canon PowerShot SX530 HS WiFi Superzoom 50x
+
+- Yashica Mat 124g
+- Thumb grip Tilta (X100 VI) e Haoge (Sony A7C II)
+- Contenitore portarullino vintage Ferraniacolor
+- Casio G-Shock GA-B2100-3AER
+- tester professional
+- Fotocamera Vintage Olympus Trip AF 51 Funzionante.
+- Supporto Touratech per Garmin Zumo XT
+- CUFFIA HQ SENNHEISER
+- Cinturino compatibile Garmin vivoactive  6 5 3
+- Cartolina MAROTTA Scorcio Panoramico VG 1958
+- Dji mini4k
+- STAMPANTE MULTIFUNZIONE FOTOCOPIATORE KONICA
+- grandangolo macro Sony rx 100
+- Sony MDM-X4 Multitrack Recorder ( da revisionare)
+- Flash Contax TLA140 come nuovo. Custodia + scstola
+- Left 4 Dead - Left 4 Dead 2 Xbox 360
+- Tubo prolunga Panagor attacco Konica Minolta (3...
+- Sony Alpha DSLR-A300 per ricambi o riparazione
+- Kit Accessori Nintendo 2DS 3DS New 3DS XL
+- Yashica City 200 – Come nuova, acquistata il 28/09
+- Stampante termica infraross 82240B Hewlett Packard
