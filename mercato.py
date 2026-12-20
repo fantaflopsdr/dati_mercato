@@ -19,6 +19,9 @@ Prezzo di riferimento esportato per ogni chiave ("rif"):
     davvero mossa in fretta;
   - "richiesti": altrimenti 25° percentile dei prezzi richiesti attivi x 0,75 (>= 8 osservazioni);
   - None se i dati non bastano.
+v1.6.0: compatte a pellicola e digitali "cult" (Olympus mju/XA/Trip/Pen, Konica Big Mini/Hexar, Yashica T/Electro,
+Contax T/TVS, Ricoh GR1/R1, Fuji Natura/Klasse/Tiara/F31fd, Nikon 35Ti/L35AF, Minolta TC-1, Leica Mini, Rollei 35,
+Minox 35, Canonet...) riconosciute prima del controllo kit; famiglia di ricerca nuova "fotocamera-pellicola".
 Sono PREZZI RICHIESTI, non venduti: lo scanner li usa solo come riferimento prudente e li conferma coi venduti eBay.
 
 Solo librerie: curl_cffi, beautifulsoup4. Nessun token nel codice.
@@ -44,7 +47,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.5.0"
+VERSIONE = "mercato v1.6.0"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -98,6 +101,14 @@ NICCHIE = [
                    ["canon eos", "nikon reflex", "sony alpha",
                     "canon ixus", "canon powershot", "sony cyber-shot", "sony rx100", "ricoh gr", "olympus mju",
                     "fujifilm x100"]),
+    # v1.6.0: compatte a pellicola (e qualche digicam). Solo le QUERY stanno sotto "fotocamera-pellicola": le chiavi
+    # trovate sono di famiglia "fotocamera" (chiave_codice), quindi il monitor le riconosce gia' nella categoria
+    # Vinted delle fotocamere. Il monitor fa queste ricerche solo se aggiunge la nicchia "fotocamera-pellicola".
+    ("fotocamera-pellicola", ["fotocamera analogica", "macchina fotografica analogica", "yashica", "konica", "olympus xa",
+                    "olympus trip", "rollei 35", "contax"],
+                   ["fotocamera analogica", "compatta 35mm", "yashica", "konica", "olympus xa", "olympus trip",
+                    "olympus pen", "rollei 35", "contax", "kyocera", "fujifilm tiara", "nikon lite touch",
+                    "pentax espio", "minox", "canonet", "leica mini", "fujifilm natura", "finepix f31"]),
     ("obiettivo", ["obiettivo canon ef", "obiettivo nikon af", "obiettivo sigma", "obiettivo tamron",
                    "obiettivo 50mm 1.8", "obiettivo samyang", "takumar", "obiettivo m42", "rokkor"],
                   ["obiettivo canon", "obiettivo nikon", "obiettivo sigma", "obiettivo 50mm", "takumar", "objektiv m42"]),
@@ -359,6 +370,151 @@ _RE_LENTE = re.compile(r"\b\d{2,3}\s*(?:-\s*\d{2,3})?\s*mm\b")
 
 
 _RE_ADATTATORE = re.compile(r"\b(?:adapt\w*|adatt\w*|adaptador\w*|mount|ef\s*-?\s*eos\s*-?\s*[rm])\b")
+
+
+# --- v1.6.0: compatte a pellicola (obiettivo fisso) ----------------------------------------------------
+# Hanno sempre "35mm" o "f2.8" nel titolo: per questo si riconoscono PRIMA del controllo kit/obiettivo di
+# _fotocamera_corpo (che scarterebbe "Olympus mju II 35mm"). Le versioni ZOOM valgono poco: escluse
+# (la mju II Zoom 80 ha la sua chiave in _casi_speciali).
+_RE_PELL_ZOOM = re.compile(r"\bzoom\b|\bbm\s?[56]10\s?z\b|\b\d{2,3}\s?-\s?\d{2,3}\s?mm\b")
+
+
+def _compatte_pellicola(t):
+    u = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9.]+", " ", t)).strip()      # "bm-300" -> "bm 300", "[mju:]" -> "mju"
+    if _RE_PELL_ZOOM.search(u):
+        return None
+    def c(rx):
+        return re.search(rx, u)
+    if c(r"\bolympus\b|\bmju\b|\bstylus epic\b"):
+        if c(r"\bmju\s?(?:ii|2)\b|\bstylus epic\b"):
+            return "olympus mju ii"
+        m = c(r"\bxa\s?([1-4])?\b")
+        if m and "olympus" in u:
+            return "olympus xa" + (m.group(1) or "")
+        if c(r"\btrip\s?35\b"):
+            return "olympus trip 35"
+        m = c(r"\b35\s?(rc|rd)\b")
+        if m and "olympus" in u:
+            return "olympus 35 " + m.group(1)
+        m = c(r"\bpen\s?(ees|ee)\s?([23])?\b")
+        if m:
+            return "olympus pen " + m.group(1) + ("-" + m.group(2) if m.group(2) else "")
+        if (c(r"\bmju\s?(?:i|1)?\b(?!\s?(?:ii|iii|2|\d))") and not c(r"\bmju\s?\d{3,4}")
+                and not c(r"\b(?:tough|sw|digital|megapixel|mp)\b")):
+            return "olympus mju i"
+        return None
+    if c(r"\bkonica\b|\bbig mini\b|\bhexar\b"):
+        if c(r"\bhexar\b") and not c(r"\bhexar\s?rf\b|\bhexanon\b"):
+            return "konica hexar af"
+        if c(r"\bbig\s?mini\b"):
+            if c(r"\bneo\b|\bbm\s?s"):
+                return None
+            return "konica big mini hg" if c(r"\bhg\b|\bbm\s?300\b") else "konica big mini"
+        return None
+    if c(r"\bespio\s?mini\b") or (c(r"\bpentax\b") and c(r"\buc\s?1\b")):
+        return "pentax espio mini"
+    if c(r"\byashica\b"):
+        m = c(r"\belectro\s?35\s?(gsn|gtn|gs|gt|cc|mc|g)?\b")
+        if m:
+            return "yashica electro 35" + (" " + m.group(1) if m.group(1) else "")
+        if c(r"\bt\s?4\s?super\b"):
+            return "yashica t4"
+        if c(r"\bt\s?super\b"):
+            return "yashica t super"
+        m = c(r"\bt\s?([2-5])\b")
+        if m:
+            return "yashica t" + m.group(1)
+        if c(r"\bt\s?af\b"):
+            return "yashica taf"
+        return None
+    if c(r"\bkyocera\b"):
+        if c(r"\bslim\s?t\b"):
+            return "kyocera slim t"
+        if c(r"\bt\s?proof\b"):
+            return "kyocera t proof"
+        return None
+    if c(r"\bcontax\b"):
+        m = c(r"\btvs\s?(iii|ii|3|2)?\b")
+        if m:
+            return "contax tvs" + ({"2": " ii", "3": " iii"}.get(m.group(1) or "", " " + m.group(1) if m.group(1) else ""))
+        m = c(r"\bt\s?([23])\b")
+        if m:
+            return "contax t" + m.group(1)
+        if c(r"\bcontax\s?t\b(?!\s?\d)"):
+            return "contax t"
+        return None
+    if c(r"\bricoh\b"):
+        m = c(r"\bgr\s?1\s?(s|v)?\b")
+        if m:
+            return "ricoh gr1" + (m.group(1) or "")
+        if c(r"\bgr\s?10\b"):
+            return "ricoh gr10"
+        m = c(r"\br\s?1\s?(s)?\b")
+        if m:
+            return "ricoh r1" + (m.group(1) or "")
+        return None
+    if c(r"\bfuji\w*\b|\bfinepix\b|\bcardia\b"):
+        m = c(r"\bnatura\s?(classica|black)\b")
+        if m:
+            return "fujifilm natura " + m.group(1)
+        m = c(r"\bklasse\s?(s|w)?\b")
+        if m:
+            return "fujifilm klasse" + (" " + m.group(1) if m.group(1) else "")
+        m = c(r"\btiara\s?(ii|2)?\b")
+        if m:
+            return "fujifilm tiara" + (" ii" if m.group(1) else "")
+        if c(r"\bsilvi\b"):
+            return "fujifilm silvi f2.8"
+        m = c(r"\bf\s?(30|31)\s?(fd)?\b")
+        if m and c(r"\bfinepix\b|\bfuji\w*\b"):
+            return "fujifilm finepix f30" if m.group(1) == "30" else "fujifilm finepix f31fd"
+        return None
+    if c(r"\bnikon\b"):
+        if c(r"\blite\s?touch\b|\baf\s?600\b"):
+            return "nikon lite touch"
+        if c(r"\bl\s?35\s?af\b"):
+            return "nikon l35af"
+        if c(r"\baw\s?35\s?af\b"):
+            return "nikon aw35af"
+        m = c(r"\b(28|35)\s?ti\b")
+        if m:
+            return "nikon " + m.group(1) + "ti"
+        return None
+    if c(r"\bminolta\b"):
+        if c(r"\bhi\s?matic\s?af\s?2\b"):
+            return "minolta hi-matic af2"
+        if c(r"\bprod\s?20\s?s?\b"):
+            return "minolta prod 20s"
+        if c(r"\btc\s?1\b"):
+            return "minolta tc-1"
+        return None
+    if c(r"\bleica\b"):
+        if c(r"\bminilux\b"):
+            return "leica minilux"
+        m = c(r"\bmini\s?(ii|2|3)?\b")
+        if m:
+            return "leica mini" + {"ii": " ii", "2": " ii", "3": " 3"}.get(m.group(1) or "", "")
+        return None
+    if c(r"\bcanon\b|\bcanonet\b"):
+        if c(r"\bprima\s?mini\b"):
+            return "canon prima mini"
+        if c(r"\bdemi\b"):
+            return "canon demi"
+        if c(r"\bcanonet\b|\bql\s?17\b"):
+            if c(r"\bg\s?iii\b|\bgiii\b"):
+                return "canon canonet ql17 giii"
+            if c(r"\bql\s?17\b"):
+                return "canon canonet ql17"
+        return None
+    if c(r"\brollei\s?35\b") and not c(r"\b[bc]\s?35\b"):
+        m = c(r"\brollei\s?35\s?(classic|se|te|led|af|s|t)?\b")
+        return "rollei 35" + (" " + m.group(1) if m.group(1) else "")
+    if c(r"\bminox\b"):
+        m = c(r"\b35\s?(gt\s?e|gte|gt|gl|el|ml|pe|pl)?\b")
+        if m:
+            suf = (m.group(1) or "").replace(" ", "")
+            return "minox 35" + (" " + {"gte": "gt-e"}.get(suf, suf) if suf else "")
+    return None
 
 
 def _fotocamera_corpo(t):
@@ -1071,6 +1227,9 @@ def chiave_codice(titolo):
     k = _obiettivo(t)
     if _RE_PER_MARCA.search(t) and not k:                     # "per Garmin" = compatibile; "per Canon" su un obiettivo = attacco
         return None
+    pell = _compatte_pellicola(t)                             # v1.6.0: prima del controllo kit ("35mm", "zoom")
+    if pell:
+        return "fotocamera", pell
     corpo = _fotocamera_corpo(t)
     if corpo:                                                 # corpo macchina: ma non kit ne' corpo + ottica
         if _RE_LENTE.search(t) or any(k in t for k in KIT_PAROLE):
