@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797786236,
+ "aggiornato": 1797786920,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -709,7 +709,7 @@
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": 10.3,
    "med": 60.0,
-   "n_attivi": 15,
+   "n_attivi": 16,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 53.0,
@@ -720,7 +720,7 @@
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": 10.3,
    "med": 80.0,
-   "n_attivi": 7,
+   "n_attivi": 8,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 75.0,
@@ -1841,7 +1841,7 @@
   "canon eos 5d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 1024.5,
+   "med": 994.5,
    "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
@@ -1973,13 +1973,13 @@
   "canon eos 700d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 225.0,
-   "n_attivi": 34,
+   "med": 220.0,
+   "n_attivi": 35,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 200.0,
+   "p25": 195.0,
    "qualita": "richiesti",
-   "rif": 150.0
+   "rif": 146.25
   },
   "canon eos 70d": {
    "famiglia": "fotocamera",
@@ -4667,11 +4667,11 @@
   },
   "dji neo": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 0.4,
+   "giorni_uscita_med": 0.6,
    "med": 135.0,
-   "n_attivi": 100,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 99,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 109.0,
    "qualita": "richiesti",
    "rif": 81.75
@@ -5558,14 +5558,14 @@
   },
   "game boy color": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.4,
+   "giorni_uscita_med": 0.5,
    "med": 75.0,
-   "n_attivi": 120,
-   "n_usciti": 6,
-   "n_usciti_rapidi": 6,
+   "n_attivi": 119,
+   "n_usciti": 7,
+   "n_usciti_rapidi": 7,
    "p25": 69.99,
    "qualita": "uscita",
-   "rif": 54.5
+   "rif": 50.0
   },
   "game boy micro": {
    "famiglia": "console",
@@ -8627,11 +8627,11 @@
   },
   "kindle paperwhite signature": {
    "famiglia": "ereader",
-   "giorni_uscita_med": 0.1,
+   "giorni_uscita_med": 0.5,
    "med": 170.0,
-   "n_attivi": 21,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 20,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 120.0,
    "qualita": "richiesti",
    "rif": 90.0
@@ -9419,14 +9419,14 @@
   },
   "nintendo 3ds xl": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.1,
+   "giorni_uscita_med": 0.2,
    "med": 170.0,
-   "n_attivi": 61,
-   "n_usciti": 6,
-   "n_usciti_rapidi": 6,
+   "n_attivi": 60,
+   "n_usciti": 7,
+   "n_usciti_rapidi": 7,
    "p25": 149.0,
    "qualita": "uscita",
-   "rif": 135.0
+   "rif": 140.0
   },
   "nintendo ds": {
    "famiglia": "console",
@@ -9465,12 +9465,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 76.5,
-   "n_attivi": 35,
-   "n_usciti": 5,
-   "n_usciti_rapidi": 5,
+   "n_attivi": 34,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 64.4,
    "qualita": "uscita",
-   "rif": 85.0
+   "rif": 82.5
   },
   "nintendo gamecube": {
    "famiglia": "console",
@@ -9529,11 +9529,11 @@
   },
   "nintendo switch": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.2,
+   "giorni_uscita_med": 0.3,
    "med": 150.0,
-   "n_attivi": 713,
-   "n_usciti": 49,
-   "n_usciti_rapidi": 49,
+   "n_attivi": 709,
+   "n_usciti": 53,
+   "n_usciti_rapidi": 53,
    "p25": 125.0,
    "qualita": "uscita",
    "rif": 120.0
@@ -9542,9 +9542,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.6,
    "med": 400.0,
-   "n_attivi": 201,
-   "n_usciti": 13,
-   "n_usciti_rapidi": 13,
+   "n_attivi": 200,
+   "n_usciti": 14,
+   "n_usciti_rapidi": 14,
    "p25": 350.0,
    "qualita": "uscita",
    "rif": 300.0
@@ -11796,8 +11796,8 @@
   "obiettivo smc takumar 50mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 130.0,
-   "n_attivi": 5,
+   "med": 127.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 80.0,
@@ -11972,8 +11972,8 @@
   "obiettivo super takumar 50mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 165.0,
-   "n_attivi": 6,
+   "med": 185.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 150.0,
@@ -12255,17 +12255,6 @@
    "qualita": "insufficiente",
    "rif": null
   },
-  "obiettivo zeiss 35mm f2.8": {
-   "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
-   "med": 129.0,
-   "n_attivi": 3,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
-   "p25": 39.0,
-   "qualita": "insufficiente",
-   "rif": null
-  },
   "obiettivo zeiss 50mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
@@ -12292,10 +12281,10 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 90.0,
-   "n_attivi": 7,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 45.0,
+   "p25": 60.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -12644,20 +12633,20 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 100.0,
-   "n_attivi": 347,
-   "n_usciti": 53,
-   "n_usciti_rapidi": 53,
+   "n_attivi": 345,
+   "n_usciti": 55,
+   "n_usciti_rapidi": 55,
    "p25": 80.0,
    "qualita": "uscita",
    "rif": 70.0
   },
   "playstation 4 fat": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.4,
+   "giorni_uscita_med": 0.3,
    "med": 91.5,
-   "n_attivi": 22,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 21,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 65.0,
    "qualita": "richiesti",
    "rif": 48.75
@@ -12675,14 +12664,14 @@
   },
   "playstation 4 slim": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.2,
+   "giorni_uscita_med": 0.3,
    "med": 120.0,
-   "n_attivi": 151,
-   "n_usciti": 15,
-   "n_usciti_rapidi": 15,
+   "n_attivi": 150,
+   "n_usciti": 16,
+   "n_usciti_rapidi": 16,
    "p25": 99.0,
    "qualita": "uscita",
-   "rif": 95.0
+   "rif": 90.0
   },
   "playstation 5": {
    "famiglia": "console",
@@ -12752,11 +12741,11 @@
   },
   "polar m430": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.4,
    "med": 32.5,
-   "n_attivi": 4,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 3,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 30.0,
    "qualita": "insufficiente",
    "rif": null
@@ -12862,14 +12851,14 @@
   },
   "psp": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.6,
+   "giorni_uscita_med": 0.5,
    "med": 80.0,
-   "n_attivi": 456,
-   "n_usciti": 12,
-   "n_usciti_rapidi": 12,
+   "n_attivi": 455,
+   "n_usciti": 13,
+   "n_usciti_rapidi": 13,
    "p25": 60.0,
    "qualita": "uscita",
-   "rif": 56.5
+   "rif": 55.0
   },
   "psp 1000": {
    "famiglia": "console",
@@ -15172,11 +15161,11 @@
   },
   "sony wh-1000xm4": {
    "famiglia": "cuffie",
-   "giorni_uscita_med": 10.6,
+   "giorni_uscita_med": 5.8,
    "med": 125.0,
-   "n_attivi": 86,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 85,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 109.0,
    "qualita": "richiesti",
    "rif": 81.75
