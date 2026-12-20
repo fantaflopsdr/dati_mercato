@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797778730,
+ "aggiornato": 1797781917,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -136,8 +136,8 @@
   "beyerdynamic dt770 pro": {
    "famiglia": "cuffie",
    "giorni_uscita_med": null,
-   "med": 132.5,
-   "n_attivi": 5,
+   "med": 140.0,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 125.0,
@@ -147,13 +147,13 @@
   "beyerdynamic dt770 pro 250ohm": {
    "famiglia": "cuffie",
    "giorni_uscita_med": null,
-   "med": 102.0,
-   "n_attivi": 10,
+   "med": 99.0,
+   "n_attivi": 11,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 90.0,
+   "p25": 78.0,
    "qualita": "richiesti",
-   "rif": 67.5
+   "rif": 58.5
   },
   "beyerdynamic dt770 pro 80ohm": {
    "famiglia": "cuffie",
@@ -169,8 +169,8 @@
   "beyerdynamic dt880": {
    "famiglia": "cuffie",
    "giorni_uscita_med": null,
-   "med": 99.0,
-   "n_attivi": 5,
+   "med": 99.5,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 85.0,
@@ -2619,6 +2619,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "canon ixus 750": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 80.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 40.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "canon ixus 80 is": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
@@ -3578,11 +3589,11 @@
   },
   "casio a168w": {
    "famiglia": "orologi",
-   "giorni_uscita_med": 0.2,
+   "giorni_uscita_med": 0.5,
    "med": 28.0,
-   "n_attivi": 51,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 50,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 20.0,
    "qualita": "richiesti",
    "rif": 15.0
@@ -3855,7 +3866,7 @@
    "famiglia": "calcolatrici",
    "giorni_uscita_med": 5.2,
    "med": 70.0,
-   "n_attivi": 71,
+   "n_attivi": 72,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 60.0,
@@ -4669,7 +4680,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 1.7,
    "med": 290.0,
-   "n_attivi": 160,
+   "n_attivi": 161,
    "n_usciti": 9,
    "n_usciti_rapidi": 9,
    "p25": 250.0,
@@ -4679,8 +4690,8 @@
   "dji osmo pocket 4": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
-   "med": 430.0,
-   "n_attivi": 48,
+   "med": 427.5,
+   "n_attivi": 49,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 390.0,
@@ -4757,7 +4768,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
    "med": 149.0,
-   "n_attivi": 12,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 140.0,
@@ -5230,7 +5241,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 980.0,
-   "n_attivi": 10,
+   "n_attivi": 11,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 925.0,
@@ -6264,7 +6275,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.4,
    "med": 520.0,
-   "n_attivi": 111,
+   "n_attivi": 112,
    "n_usciti": 12,
    "n_usciti_rapidi": 12,
    "p25": 480.0,
@@ -9201,9 +9212,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 150.0,
-   "n_attivi": 695,
-   "n_usciti": 46,
-   "n_usciti_rapidi": 46,
+   "n_attivi": 696,
+   "n_usciti": 49,
+   "n_usciti_rapidi": 49,
    "p25": 125.0,
    "qualita": "uscita",
    "rif": 120.0
@@ -9232,14 +9243,14 @@
   },
   "nintendo switch oled": {
    "famiglia": "console",
-   "giorni_uscita_med": 5.5,
+   "giorni_uscita_med": 3.5,
    "med": 220.0,
-   "n_attivi": 222,
-   "n_usciti": 11,
-   "n_usciti_rapidi": 11,
+   "n_attivi": 223,
+   "n_usciti": 12,
+   "n_usciti_rapidi": 12,
    "p25": 200.0,
    "qualita": "uscita",
-   "rif": 189.0
+   "rif": 179.5
   },
   "nintendo wii": {
    "famiglia": "console",
@@ -9452,11 +9463,11 @@
   },
   "obiettivo canon 18-45mm f4.5-6.3 rf-s": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 1.0,
    "med": 75.0,
-   "n_attivi": 7,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 6,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 70.0,
    "qualita": "insufficiente",
    "rif": null
@@ -9596,8 +9607,8 @@
   "obiettivo canon 24mm f2.8 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 115.0,
-   "n_attivi": 19,
+   "med": 117.5,
+   "n_attivi": 20,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 100.0,
@@ -9827,13 +9838,13 @@
   "obiettivo canon 55-250mm f4-5.6 ef-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 140.0,
-   "n_attivi": 19,
+   "med": 145.0,
+   "n_attivi": 20,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 125.0,
+   "p25": 129.9,
    "qualita": "richiesti",
-   "rif": 93.75
+   "rif": 97.43
   },
   "obiettivo canon 60mm f2.8 ef-s": {
    "famiglia": "obiettivo",
@@ -11960,11 +11971,11 @@
   },
   "playstation 4 fat": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.5,
+   "giorni_uscita_med": 0.4,
    "med": 78.0,
-   "n_attivi": 22,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 21,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 64.0,
    "qualita": "richiesti",
    "rif": 48.0
@@ -11984,12 +11995,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 120.0,
-   "n_attivi": 150,
-   "n_usciti": 14,
-   "n_usciti_rapidi": 14,
+   "n_attivi": 149,
+   "n_usciti": 15,
+   "n_usciti_rapidi": 15,
    "p25": 95.0,
    "qualita": "uscita",
-   "rif": 100.0
+   "rif": 95.0
   },
   "playstation 5": {
    "famiglia": "console",
@@ -12028,7 +12039,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.1,
    "med": 830.0,
-   "n_attivi": 83,
+   "n_attivi": 84,
    "n_usciti": 10,
    "n_usciti_rapidi": 10,
    "p25": 750.0,
@@ -12213,11 +12224,11 @@
   },
   "psp go": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.0,
+   "giorni_uscita_med": 0.2,
    "med": 150.0,
-   "n_attivi": 32,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 31,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 130.0,
    "qualita": "richiesti",
    "rif": 97.5
@@ -14756,12 +14767,12 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.6,
    "med": 120.0,
-   "n_attivi": 14,
+   "n_attivi": 15,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 99.0,
+   "p25": 100.0,
    "qualita": "richiesti",
-   "rif": 74.25
+   "rif": 75.0
   },
   "suunto 9 peak pro": {
    "famiglia": "smartwatch",
@@ -14832,8 +14843,8 @@
   "suunto vertical": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.1,
-   "med": 390.0,
-   "n_attivi": 21,
+   "med": 380.0,
+   "n_attivi": 22,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 260.0,
@@ -15491,11 +15502,11 @@
   },
   "xbox series s": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.2,
+   "giorni_uscita_med": 0.4,
    "med": 410.0,
-   "n_attivi": 21,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 20,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 380.0,
    "qualita": "richiesti",
    "rif": 285.0
