@@ -22,6 +22,7 @@ Prezzo di riferimento esportato per ogni chiave ("rif"):
 v1.6.0: compatte a pellicola e digitali "cult" (Olympus mju/XA/Trip/Pen, Konica Big Mini/Hexar, Yashica T/Electro,
 Contax T/TVS, Ricoh GR1/R1, Fuji Natura/Klasse/Tiara/F31fd, Nikon 35Ti/L35AF, Minolta TC-1, Leica Mini, Rollei 35,
 Minox 35, Canonet...) riconosciute prima del controllo kit; famiglia di ricerca nuova "fotocamera-pellicola".
+v1.6.1: Konica Big Mini zoom (BM-311Z, BM-510Z...) e Big Mini Jr (BM-20) esclusi.
 Sono PREZZI RICHIESTI, non venduti: lo scanner li usa solo come riferimento prudente e li conferma coi venduti eBay.
 
 Solo librerie: curl_cffi, beautifulsoup4. Nessun token nel codice.
@@ -47,7 +48,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.6.0"
+VERSIONE = "mercato v1.6.1"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -407,7 +408,7 @@ def _compatte_pellicola(t):
         if c(r"\bhexar\b") and not c(r"\bhexar\s?rf\b|\bhexanon\b"):
             return "konica hexar af"
         if c(r"\bbig\s?mini\b"):
-            if c(r"\bneo\b|\bbm\s?s"):
+            if c(r"\bneo\b|\bbm\s?s|\bbm\s?\d{3}\s?z\b|\bbm\s?20\b|\bjr\b|\bjunior\b"):   # v1.6.1: zoom (311Z, 510Z...) e Big Mini Jr
                 return None
             return "konica big mini hg" if c(r"\bhg\b|\bbm\s?300\b") else "konica big mini"
         return None
