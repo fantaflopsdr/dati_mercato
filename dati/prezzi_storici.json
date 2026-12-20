@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797725227,
+ "aggiornato": 1797729330,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -8308,11 +8308,11 @@
   },
   "kindle paperwhite signature": {
    "famiglia": "ereader",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.1,
    "med": 160.0,
-   "n_attivi": 21,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 20,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 120.0,
    "qualita": "richiesti",
    "rif": 90.0
@@ -9135,9 +9135,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 150.0,
-   "n_attivi": 638,
-   "n_usciti": 36,
-   "n_usciti_rapidi": 36,
+   "n_attivi": 637,
+   "n_usciti": 37,
+   "n_usciti_rapidi": 37,
    "p25": 130.0,
    "qualita": "uscita",
    "rif": 120.0
@@ -11773,11 +11773,11 @@
   },
   "playstation 2 slim": {
    "famiglia": "console",
-   "giorni_uscita_med": 3.2,
+   "giorni_uscita_med": 0.0,
    "med": 65.0,
-   "n_attivi": 29,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 28,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 50.0,
    "qualita": "richiesti",
    "rif": 37.5
@@ -11819,7 +11819,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 100.0,
-   "n_attivi": 310,
+   "n_attivi": 311,
    "n_usciti": 42,
    "n_usciti_rapidi": 42,
    "p25": 80.0,
