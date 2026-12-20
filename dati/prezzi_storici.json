@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797735340,
+ "aggiornato": 1797738950,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -478,7 +478,7 @@
    "famiglia": "cuffie",
    "giorni_uscita_med": 10.6,
    "med": 190.0,
-   "n_attivi": 77,
+   "n_attivi": 78,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
    "p25": 160.0,
@@ -9146,7 +9146,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.6,
    "med": 400.0,
-   "n_attivi": 186,
+   "n_attivi": 187,
    "n_usciti": 12,
    "n_usciti_rapidi": 12,
    "p25": 350.0,
@@ -12028,7 +12028,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.6,
    "med": 80.0,
-   "n_attivi": 407,
+   "n_attivi": 408,
    "n_usciti": 11,
    "n_usciti_rapidi": 11,
    "p25": 60.0,
