@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797738950,
+ "aggiornato": 1797742460,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -455,8 +455,8 @@
   "bose qc earbuds": {
    "famiglia": "cuffie",
    "giorni_uscita_med": 10.5,
-   "med": 95.0,
-   "n_attivi": 48,
+   "med": 99.0,
+   "n_attivi": 50,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 70.0,
@@ -1268,14 +1268,14 @@
   },
   "boss sd-1": {
    "famiglia": "tastiere-pedali",
-   "giorni_uscita_med": 10.5,
+   "giorni_uscita_med": 9.6,
    "med": 55.0,
-   "n_attivi": 11,
-   "n_usciti": 5,
-   "n_usciti_rapidi": 5,
+   "n_attivi": 10,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 45.0,
-   "qualita": "richiesti",
-   "rif": 33.75
+   "qualita": "uscita",
+   "rif": 45.0
   },
   "boss syb-5": {
    "famiglia": "tastiere-pedali",
@@ -4623,11 +4623,11 @@
   },
   "dji osmo pocket 3": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 10.3,
+   "giorni_uscita_med": 6.0,
    "med": 290.0,
-   "n_attivi": 161,
-   "n_usciti": 7,
-   "n_usciti_rapidi": 7,
+   "n_attivi": 160,
+   "n_usciti": 8,
+   "n_usciti_rapidi": 8,
    "p25": 250.0,
    "qualita": "uscita",
    "rif": 305.0
@@ -7221,9 +7221,9 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.5,
    "med": 60.0,
-   "n_attivi": 70,
-   "n_usciti": 9,
-   "n_usciti_rapidi": 9,
+   "n_attivi": 69,
+   "n_usciti": 10,
+   "n_usciti_rapidi": 10,
    "p25": 45.0,
    "qualita": "uscita",
    "rif": 70.0
@@ -9001,11 +9001,11 @@
   },
   "nintendo 2ds": {
    "famiglia": "console",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 1.5,
    "med": 70.0,
-   "n_attivi": 20,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 19,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 55.0,
    "qualita": "richiesti",
    "rif": 41.25
@@ -9047,9 +9047,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 50.0,
-   "n_attivi": 181,
-   "n_usciti": 6,
-   "n_usciti_rapidi": 6,
+   "n_attivi": 180,
+   "n_usciti": 7,
+   "n_usciti_rapidi": 7,
    "p25": 40.0,
    "qualita": "uscita",
    "rif": 35.0
@@ -9135,9 +9135,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 150.0,
-   "n_attivi": 638,
-   "n_usciti": 37,
-   "n_usciti_rapidi": 37,
+   "n_attivi": 637,
+   "n_usciti": 38,
+   "n_usciti_rapidi": 38,
    "p25": 130.0,
    "qualita": "uscita",
    "rif": 120.0
@@ -9166,11 +9166,11 @@
   },
   "nintendo switch oled": {
    "famiglia": "console",
-   "giorni_uscita_med": 8.0,
+   "giorni_uscita_med": 5.5,
    "med": 220.0,
-   "n_attivi": 209,
-   "n_usciti": 8,
-   "n_usciti_rapidi": 8,
+   "n_attivi": 208,
+   "n_usciti": 9,
+   "n_usciti_rapidi": 9,
    "p25": 200.0,
    "qualita": "uscita",
    "rif": 200.0
@@ -11819,9 +11819,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 100.0,
-   "n_attivi": 311,
-   "n_usciti": 42,
-   "n_usciti_rapidi": 42,
+   "n_attivi": 310,
+   "n_usciti": 43,
+   "n_usciti_rapidi": 43,
    "p25": 80.0,
    "qualita": "uscita",
    "rif": 70.0
@@ -12543,11 +12543,11 @@
   },
   "sennheiser momentum": {
    "famiglia": "cuffie",
-   "giorni_uscita_med": 10.5,
+   "giorni_uscita_med": 5.6,
    "med": 50.0,
-   "n_attivi": 14,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 13,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 37.0,
    "qualita": "richiesti",
    "rif": 27.75
