@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797807463,
+ "aggiornato": 1797810802,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -1412,8 +1412,8 @@
   "canon canonet ql17": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 130.0,
-   "n_attivi": 12,
+   "med": 140.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 120.0,
@@ -5723,11 +5723,11 @@
   },
   "garmin edge 1040": {
    "famiglia": "gps-bici",
-   "giorni_uscita_med": 5.4,
+   "giorni_uscita_med": 0.2,
    "med": 310.0,
-   "n_attivi": 46,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 45,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 280.0,
    "qualita": "richiesti",
    "rif": 210.0
@@ -8660,11 +8660,11 @@
   },
   "kindle paperwhite signature": {
    "famiglia": "ereader",
-   "giorni_uscita_med": 0.5,
+   "giorni_uscita_med": 0.2,
    "med": 167.5,
-   "n_attivi": 23,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 22,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 120.0,
    "qualita": "richiesti",
    "rif": 90.0
@@ -9562,11 +9562,11 @@
   },
   "nintendo switch": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.3,
+   "giorni_uscita_med": 0.2,
    "med": 150.0,
    "n_attivi": 729,
-   "n_usciti": 56,
-   "n_usciti_rapidi": 56,
+   "n_usciti": 57,
+   "n_usciti_rapidi": 57,
    "p25": 125.0,
    "qualita": "uscita",
    "rif": 115.0
@@ -16031,13 +16031,13 @@
   "wacom ctl-490": {
    "famiglia": "tavolette",
    "giorni_uscita_med": null,
-   "med": 22.5,
-   "n_attivi": 12,
+   "med": 20.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 20.0,
+   "p25": 17.0,
    "qualita": "richiesti",
-   "rif": 15.0
+   "rif": 12.75
   },
   "wacom ctl-6100": {
    "famiglia": "tavolette",
