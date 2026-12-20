@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797729330,
+ "aggiornato": 1797731832,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -6009,11 +6009,11 @@
   },
   "garmin fenix 6s": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 10.7,
+   "giorni_uscita_med": 5.4,
    "med": 129.5,
-   "n_attivi": 16,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 15,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 120.0,
    "qualita": "richiesti",
    "rif": 90.0
@@ -9135,7 +9135,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 150.0,
-   "n_attivi": 637,
+   "n_attivi": 638,
    "n_usciti": 37,
    "n_usciti_rapidi": 37,
    "p25": 130.0,
@@ -14150,13 +14150,13 @@
   "sony wf-c500": {
    "famiglia": "cuffie",
    "giorni_uscita_med": null,
-   "med": 23.5,
-   "n_attivi": 10,
+   "med": 22.0,
+   "n_attivi": 11,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 22.0,
+   "p25": 18.0,
    "qualita": "richiesti",
-   "rif": 16.5
+   "rif": 13.5
   },
   "sony wf-c510": {
    "famiglia": "cuffie",
