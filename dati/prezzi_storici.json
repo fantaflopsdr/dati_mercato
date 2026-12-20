@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797775390,
+ "aggiornato": 1797778730,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -1863,13 +1863,13 @@
   "canon eos 650d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 9.8,
-   "med": 180.0,
-   "n_attivi": 6,
+   "med": 190.0,
+   "n_attivi": 7,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 150.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "qualita": "richiesti",
+   "rif": 112.5
   },
   "canon eos 6d": {
    "famiglia": "fotocamera",
@@ -4115,6 +4115,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "contax t2": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 1190.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 1090.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "coros apex": {
    "famiglia": "sport-altri",
    "giorni_uscita_med": 0.5,
@@ -4392,11 +4403,11 @@
   },
   "dji mini 2": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 0.4,
+   "giorni_uscita_med": 0.6,
    "med": 225.0,
-   "n_attivi": 123,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 122,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 200.0,
    "qualita": "richiesti",
    "rif": 150.0
@@ -4438,7 +4449,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
    "med": 629.0,
-   "n_attivi": 117,
+   "n_attivi": 118,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 550.0,
@@ -5208,7 +5219,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 820.0,
-   "n_attivi": 11,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 680.0,
@@ -5472,7 +5483,7 @@
    "famiglia": "gps-bici",
    "giorni_uscita_med": 10.4,
    "med": 180.0,
-   "n_attivi": 36,
+   "n_attivi": 37,
    "n_usciti": 7,
    "n_usciti_rapidi": 7,
    "p25": 159.95,
@@ -6319,7 +6330,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.1,
    "med": 900.0,
-   "n_attivi": 58,
+   "n_attivi": 60,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 860.0,
@@ -6341,7 +6352,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.3,
    "med": 149.0,
-   "n_attivi": 132,
+   "n_attivi": 133,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 130.0,
@@ -6824,8 +6835,8 @@
   "garmin gpsmap 62s": {
    "famiglia": "gps-bici",
    "giorni_uscita_med": null,
-   "med": 125.0,
-   "n_attivi": 10,
+   "med": 130.0,
+   "n_attivi": 11,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 115.0,
@@ -7749,7 +7760,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
    "med": 90.0,
-   "n_attivi": 11,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 80.0,
@@ -8220,11 +8231,11 @@
   },
   "ipod nano 6a gen": {
    "famiglia": "ipod",
-   "giorni_uscita_med": 0.4,
+   "giorni_uscita_med": 0.5,
    "med": 45.0,
-   "n_attivi": 17,
-   "n_usciti": 2,
-   "n_usciti_rapidi": 2,
+   "n_attivi": 16,
+   "n_usciti": 3,
+   "n_usciti_rapidi": 3,
    "p25": 35.0,
    "qualita": "richiesti",
    "rif": 26.25
@@ -8969,8 +8980,8 @@
   "nikon d7200": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 385.0,
-   "n_attivi": 10,
+   "med": 375.0,
+   "n_attivi": 11,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 350.0,
@@ -9091,12 +9102,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.1,
    "med": 170.0,
-   "n_attivi": 60,
-   "n_usciti": 5,
-   "n_usciti_rapidi": 5,
+   "n_attivi": 59,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 149.0,
    "qualita": "uscita",
-   "rif": 130.0
+   "rif": 135.0
   },
   "nintendo ds": {
    "famiglia": "console",
@@ -9113,7 +9124,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 10.2,
    "med": 50.0,
-   "n_attivi": 277,
+   "n_attivi": 278,
    "n_usciti": 9,
    "n_usciti_rapidi": 9,
    "p25": 40.0,
@@ -9135,12 +9146,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 76.5,
-   "n_attivi": 36,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 35,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 64.4,
-   "qualita": "richiesti",
-   "rif": 48.3
+   "qualita": "uscita",
+   "rif": 85.0
   },
   "nintendo gamecube": {
    "famiglia": "console",
@@ -9190,9 +9201,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 150.0,
-   "n_attivi": 692,
-   "n_usciti": 45,
-   "n_usciti_rapidi": 45,
+   "n_attivi": 695,
+   "n_usciti": 46,
+   "n_usciti_rapidi": 46,
    "p25": 125.0,
    "qualita": "uscita",
    "rif": 120.0
@@ -9210,20 +9221,20 @@
   },
   "nintendo switch lite": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.5,
+   "giorni_uscita_med": 0.4,
    "med": 110.0,
-   "n_attivi": 109,
-   "n_usciti": 7,
-   "n_usciti_rapidi": 7,
+   "n_attivi": 110,
+   "n_usciti": 8,
+   "n_usciti_rapidi": 8,
    "p25": 95.0,
    "qualita": "uscita",
-   "rif": 90.0
+   "rif": 100.0
   },
   "nintendo switch oled": {
    "famiglia": "console",
    "giorni_uscita_med": 5.5,
    "med": 220.0,
-   "n_attivi": 219,
+   "n_attivi": 222,
    "n_usciti": 11,
    "n_usciti_rapidi": 11,
    "p25": 200.0,
@@ -11444,8 +11455,8 @@
   "obiettivo super takumar 50mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 220.0,
-   "n_attivi": 3,
+   "med": 185.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 150.0,
@@ -11738,16 +11749,27 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "olympus mju i": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 104.5,
+   "n_attivi": 6,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 90.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "olympus mju ii": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 300.0,
-   "n_attivi": 19,
+   "n_attivi": 21,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 250.0,
+   "p25": 260.0,
    "qualita": "richiesti",
-   "rif": 187.5
+   "rif": 195.0
   },
   "olympus mju ii zoom 80": {
    "famiglia": "fotocamera",
@@ -11768,6 +11790,39 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 240.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "olympus trip 35": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 87.5,
+   "n_attivi": 7,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 70.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "olympus xa": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 167.5,
+   "n_attivi": 8,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 150.0,
+   "qualita": "richiesti",
+   "rif": 112.5
+  },
+  "olympus xa2": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 100.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 80.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -11973,12 +12028,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.1,
    "med": 830.0,
-   "n_attivi": 84,
-   "n_usciti": 9,
-   "n_usciti_rapidi": 9,
+   "n_attivi": 83,
+   "n_usciti": 10,
+   "n_usciti_rapidi": 10,
    "p25": 750.0,
    "qualita": "uscita",
-   "rif": 815.0
+   "rif": 812.5
   },
   "polar grit x": {
    "famiglia": "smartwatch",
@@ -12181,8 +12236,8 @@
   "ricoh gr": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 30.0,
-   "n_attivi": 14,
+   "med": 35.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 25.0,
@@ -12428,6 +12483,39 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 300.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "rollei 35": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 160.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 90.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "rollei 35 s": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 260.0,
+   "n_attivi": 4,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 240.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
+  "rollei 35 t": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 290.0,
+   "n_attivi": 5,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 220.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -12808,13 +12896,13 @@
   "sony a6100": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 510.0,
-   "n_attivi": 8,
+   "med": 520.0,
+   "n_attivi": 9,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 490.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "p25": 500.0,
+   "qualita": "richiesti",
+   "rif": 375.0
   },
   "sony a6300": {
    "famiglia": "fotocamera",
@@ -15403,11 +15491,11 @@
   },
   "xbox series s": {
    "famiglia": "console",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 410.0,
-   "n_attivi": 22,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 21,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 380.0,
    "qualita": "richiesti",
    "rif": 285.0
@@ -15688,7 +15776,7 @@
    "rif": 86.25
   }
  },
- "regole": "mercato v1.5.0",
+ "regole": "mercato v1.6.0",
  "ricerche": {
   "action-cam-droni": {
    "subito": [
@@ -15811,6 +15899,38 @@
     "ricoh gr",
     "olympus mju",
     "fujifilm x100"
+   ]
+  },
+  "fotocamera-pellicola": {
+   "subito": [
+    "fotocamera analogica",
+    "macchina fotografica analogica",
+    "yashica",
+    "konica",
+    "olympus xa",
+    "olympus trip",
+    "rollei 35",
+    "contax"
+   ],
+   "vinted": [
+    "fotocamera analogica",
+    "compatta 35mm",
+    "yashica",
+    "konica",
+    "olympus xa",
+    "olympus trip",
+    "olympus pen",
+    "rollei 35",
+    "contax",
+    "kyocera",
+    "fujifilm tiara",
+    "nikon lite touch",
+    "pentax espio",
+    "minox",
+    "canonet",
+    "leica mini",
+    "fujifilm natura",
+    "finepix f31"
    ]
   },
   "gps-bici": {
