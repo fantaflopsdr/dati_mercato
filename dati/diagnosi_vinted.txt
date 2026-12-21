@@ -1,0 +1,38 @@
+Diagnosi Vinted | mercato v1.6.5 | 21/12 20:06 UTC | curl_cffi 0.17.1
+home: 200 cache=DYNAMIC age=- colo=SEA | cookie: access_token_web, anon_id, anonymous-iso-locale, non_dot_com_www_domain_cookie_buster, refresh_token_web, v_udt
+formato: query | variante | HTTP | annunci | totale dichiarato | cache | primo titolo
+
+nintendo switch | come_collector | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+    tracking: {"search_correlation_id": "e73a565c-3273-411a-93d6-dd486580a3ed", "search_session_id": "820ea3f4-d6d4-4927-84af-ea522b7d9aa5"}
+nintendo switch | prezzo_variato | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+nintendo switch | senza_prezzi | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+nintendo switch | senza_time | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+nintendo switch | pagina_html | 200 | 96 | - | cache=DYNAMIC age=- colo=SEA | -
+
+rollei 35 | come_collector | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+    tracking: {"search_correlation_id": "35dabc8e-e88e-4d24-b013-1c0ecf5b776e", "search_session_id": "fbe41624-ce2f-450d-b50a-6f9a0cca9be2"}
+rollei 35 | prezzo_variato | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+rollei 35 | senza_prezzi | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+rollei 35 | senza_time | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+rollei 35 | pagina_html | 200 | 96 | - | cache=DYNAMIC age=- colo=SEA | -
+
+calcolatrice hp | come_collector | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+    tracking: {"search_correlation_id": "c93082c1-03d3-4864-aa2e-92e6c34c7aa7", "search_session_id": "f533fe76-e956-416f-b58c-ce4fd188e691"}
+calcolatrice hp | prezzo_variato | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+calcolatrice hp | senza_prezzi | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+calcolatrice hp | senza_time | 200 | 0 | 0 | cache=DYNAMIC age=- colo=SEA | -
+calcolatrice hp | pagina_html | 200 | 96 | - | cache=DYNAMIC age=- colo=SEA | -
+
+garmin fenix | come_collector | 200 | 96 | 228 | cache=DYNAMIC age=- colo=SEA | Garmin Fenix 7 Pro Sapphire Solar SmartW
+    tracking: {"search_correlation_id": "8e854745-e4c3-476e-aa1e-c1ea893939da", "search_session_id": "cfbd1b48-d609-4a6e-973b-66ac2b089d7c"}
+garmin fenix | prezzo_variato | 200 | 96 | 228 | cache=DYNAMIC age=- colo=SEA | Garmin Fenix 7 Pro Sapphire Solar SmartW
+garmin fenix | senza_prezzi | 200 | 96 | 252 | cache=DYNAMIC age=- colo=SEA | Garmin Fenix 7 Pro Sapphire Solar SmartW
+garmin fenix | senza_time | 200 | 96 | 228 | cache=DYNAMIC age=- colo=SEA | Garmin Fenix 7 Pro Sapphire Solar SmartW
+garmin fenix | pagina_html | 200 | 96 | - | cache=DYNAMIC age=- colo=SEA | -
+
+playstation 4 | come_collector | 200 | 96 | 960 | cache=DYNAMIC age=- colo=SEA | God of War (PlayStation Hits) - Sony Pla
+    tracking: {"search_correlation_id": "9137c6ed-4328-4f78-8d4e-e879b3b71658", "search_session_id": "31e451ce-9042-46ce-a6e3-38f4376929db"}
+playstation 4 | prezzo_variato | 200 | 96 | 960 | cache=DYNAMIC age=- colo=SEA | God of War (PlayStation Hits) - Sony Pla
+playstation 4 | senza_prezzi | 200 | 96 | 960 | cache=DYNAMIC age=- colo=SEA | God of War (PlayStation Hits) - Sony Pla
+playstation 4 | senza_time | 200 | 96 | 960 | cache=DYNAMIC age=- colo=SEA | God of War (PlayStation Hits) - Sony Pla
+playstation 4 | pagina_html | 200 | 96 | - | cache=DYNAMIC age=- colo=SEA | -
