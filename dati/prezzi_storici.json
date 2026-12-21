@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797817511,
+ "aggiornato": 1797820940,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -1534,7 +1534,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 195.0,
-   "n_attivi": 56,
+   "n_attivi": 57,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 169.0,
@@ -9564,9 +9564,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 150.0,
-   "n_attivi": 729,
-   "n_usciti": 58,
-   "n_usciti_rapidi": 58,
+   "n_attivi": 726,
+   "n_usciti": 61,
+   "n_usciti_rapidi": 61,
    "p25": 125.0,
    "qualita": "uscita",
    "rif": 115.0
