@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797810802,
+ "aggiornato": 1797817511,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -478,12 +478,12 @@
    "famiglia": "cuffie",
    "giorni_uscita_med": 10.6,
    "med": 190.0,
-   "n_attivi": 84,
-   "n_usciti": 6,
-   "n_usciti_rapidi": 6,
+   "n_attivi": 83,
+   "n_usciti": 7,
+   "n_usciti_rapidi": 7,
    "p25": 170.0,
    "qualita": "uscita",
-   "rif": 199.5
+   "rif": 180.0
   },
   "bose qc ultra 2": {
    "famiglia": "cuffie",
@@ -4821,11 +4821,11 @@
   },
   "dji osmo mobile 8": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 97.5,
-   "n_attivi": 14,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 13,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 90.0,
    "qualita": "richiesti",
    "rif": 67.5
@@ -6570,11 +6570,11 @@
   },
   "garmin forerunner 165": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 10.3,
+   "giorni_uscita_med": 5.2,
    "med": 145.0,
-   "n_attivi": 146,
-   "n_usciti": 5,
-   "n_usciti_rapidi": 5,
+   "n_attivi": 147,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 130.0,
    "qualita": "uscita",
    "rif": 140.0
@@ -6670,8 +6670,8 @@
   "garmin forerunner 245": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.2,
-   "med": 99.0,
-   "n_attivi": 70,
+   "med": 97.0,
+   "n_attivi": 71,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 85.0,
@@ -6746,11 +6746,11 @@
   },
   "garmin forerunner 265": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": 10.3,
+   "giorni_uscita_med": 5.2,
    "med": 245.0,
-   "n_attivi": 77,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 76,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 230.0,
    "qualita": "richiesti",
    "rif": 172.5
@@ -6846,11 +6846,11 @@
   "garmin forerunner 55": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 5.9,
-   "med": 90.0,
-   "n_attivi": 258,
+   "med": 89.0,
+   "n_attivi": 260,
    "n_usciti": 8,
    "n_usciti_rapidi": 8,
-   "p25": 77.0,
+   "p25": 75.99,
    "qualita": "uscita",
    "rif": 82.5
   },
@@ -6858,12 +6858,12 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.7,
    "med": 380.0,
-   "n_attivi": 38,
+   "n_attivi": 39,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 349.0,
+   "p25": 350.0,
    "qualita": "richiesti",
-   "rif": 261.75
+   "rif": 262.5
   },
   "garmin forerunner 645": {
    "famiglia": "smartwatch",
@@ -6935,7 +6935,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 5.4,
    "med": 149.0,
-   "n_attivi": 19,
+   "n_attivi": 21,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 125.0,
@@ -6968,7 +6968,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 5.8,
    "med": 350.0,
-   "n_attivi": 68,
+   "n_attivi": 69,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 320.0,
@@ -6989,13 +6989,13 @@
   "garmin forerunner 970": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.1,
-   "med": 505.0,
-   "n_attivi": 41,
+   "med": 510.0,
+   "n_attivi": 43,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 480.0,
+   "p25": 490.0,
    "qualita": "richiesti",
-   "rif": 360.0
+   "rif": 367.5
   },
   "garmin gpsmap 276cx": {
    "famiglia": "gps-bici",
@@ -9474,14 +9474,14 @@
   },
   "nintendo ds lite": {
    "famiglia": "console",
-   "giorni_uscita_med": 10.1,
+   "giorni_uscita_med": 5.7,
    "med": 50.0,
-   "n_attivi": 288,
-   "n_usciti": 10,
-   "n_usciti_rapidi": 10,
+   "n_attivi": 286,
+   "n_usciti": 12,
+   "n_usciti_rapidi": 12,
    "p25": 40.0,
    "qualita": "uscita",
-   "rif": 60.0
+   "rif": 40.0
   },
   "nintendo dsi": {
    "famiglia": "console",
@@ -9562,11 +9562,11 @@
   },
   "nintendo switch": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.2,
+   "giorni_uscita_med": 0.3,
    "med": 150.0,
    "n_attivi": 729,
-   "n_usciti": 57,
-   "n_usciti_rapidi": 57,
+   "n_usciti": 58,
+   "n_usciti_rapidi": 58,
    "p25": 125.0,
    "qualita": "uscita",
    "rif": 115.0
@@ -9575,7 +9575,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.6,
    "med": 400.0,
-   "n_attivi": 204,
+   "n_attivi": 205,
    "n_usciti": 14,
    "n_usciti_rapidi": 14,
    "p25": 350.0,
@@ -12730,11 +12730,11 @@
   },
   "playstation 5": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.3,
-   "med": 770.0,
+   "giorni_uscita_med": 0.4,
+   "med": 765.0,
    "n_attivi": 77,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "n_usciti": 4,
+   "n_usciti_rapidi": 4,
    "p25": 650.0,
    "qualita": "richiesti",
    "rif": 487.5
@@ -12906,14 +12906,14 @@
   },
   "psp": {
    "famiglia": "console",
-   "giorni_uscita_med": 0.3,
+   "giorni_uscita_med": 0.5,
    "med": 80.0,
-   "n_attivi": 454,
-   "n_usciti": 16,
-   "n_usciti_rapidi": 16,
+   "n_attivi": 452,
+   "n_usciti": 18,
+   "n_usciti_rapidi": 18,
    "p25": 60.0,
    "qualita": "uscita",
-   "rif": 52.5
+   "rif": 50.0
   },
   "psp 1000": {
    "famiglia": "console",
@@ -13524,12 +13524,12 @@
    "famiglia": "cuffie",
    "giorni_uscita_med": 10.3,
    "med": 145.0,
-   "n_attivi": 33,
-   "n_usciti": 4,
-   "n_usciti_rapidi": 4,
+   "n_attivi": 32,
+   "n_usciti": 5,
+   "n_usciti_rapidi": 5,
    "p25": 120.0,
-   "qualita": "richiesti",
-   "rif": 90.0
+   "qualita": "uscita",
+   "rif": 119.0
   },
   "sennheiser momentum 5": {
    "famiglia": "cuffie",
@@ -13766,7 +13766,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": 5.2,
    "med": 1450.0,
-   "n_attivi": 12,
+   "n_attivi": 13,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 1200.0,
