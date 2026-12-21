@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797835545,
+ "aggiornato": 1797840517,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -301,13 +301,13 @@
   "bosch gll 3-80 cg": {
    "famiglia": "misure",
    "giorni_uscita_med": 0.2,
-   "med": 375.0,
-   "n_attivi": 6,
+   "med": 362.5,
+   "n_attivi": 7,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 350.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "qualita": "richiesti",
+   "rif": 262.5
   },
   "bosch glm 120 c": {
    "famiglia": "misure",
@@ -6484,7 +6484,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.4,
    "med": 520.0,
-   "n_attivi": 118,
+   "n_attivi": 119,
    "n_usciti": 12,
    "n_usciti_rapidi": 12,
    "p25": 480.0,
@@ -8738,8 +8738,8 @@
   "kobo clara color": {
    "famiglia": "ereader",
    "giorni_uscita_med": 0.2,
-   "med": 150.0,
-   "n_attivi": 20,
+   "med": 152.5,
+   "n_attivi": 21,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 140.0,
@@ -9564,7 +9564,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 150.0,
-   "n_attivi": 727,
+   "n_attivi": 728,
    "n_usciti": 61,
    "n_usciti_rapidi": 61,
    "p25": 125.0,
@@ -9597,7 +9597,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 3.5,
    "med": 220.0,
-   "n_attivi": 238,
+   "n_attivi": 240,
    "n_usciti": 12,
    "n_usciti_rapidi": 12,
    "p25": 200.0,
@@ -11991,6 +11991,17 @@
    "qualita": "insufficiente",
    "rif": null
   },
+  "obiettivo super takumar 105mm f2.8": {
+   "famiglia": "obiettivo",
+   "giorni_uscita_med": null,
+   "med": 129.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 70.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "obiettivo super takumar 135mm f3.5": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
@@ -12566,8 +12577,8 @@
   "panasonic lumix g80": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 400.0,
-   "n_attivi": 5,
+   "med": 365.0,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 300.0,
@@ -13038,11 +13049,11 @@
   },
   "ricoh gr iv": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.1,
    "med": 1200.0,
-   "n_attivi": 23,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 22,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 1000.0,
    "qualita": "richiesti",
    "rif": 750.0
@@ -15415,8 +15426,8 @@
   "sony wm-d6c": {
    "famiglia": "walkman",
    "giorni_uscita_med": 4.5,
-   "med": 524.5,
-   "n_attivi": 5,
+   "med": 450.0,
+   "n_attivi": 6,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 399.0,
