@@ -26,6 +26,7 @@ v1.6.1: Konica Big Mini zoom (BM-311Z, BM-510Z...) e Big Mini Jr (BM-20) esclusi
 v1.6.2: Kindle Paperwhite/Oasis con la generazione scritta come numero semplice ("Paperwhite 11", "Oasis 10").
 v1.6.3: Vinted letto dall'API del catalogo (come il monitor) invece che dalla pagina HTML; sessione con le intestazioni del browser imitato.
 v1.6.4: Vinted piu' lento (2.5-4 s tra le richieste, 1 pagina) e conteggio delle risposte vuote nel report.
+v1.6.5: solo misura, una volta: confronta 5 ricerche Vinted in 5 modi e scrive dati/diagnosi_vinted.txt. La raccolta non cambia.
 Sono PREZZI RICHIESTI, non venduti: lo scanner li usa solo come riferimento prudente e li conferma coi venduti eBay.
 
 Solo librerie: curl_cffi, beautifulsoup4. Nessun token nel codice.
@@ -51,7 +52,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.6.4"
+VERSIONE = "mercato v1.6.5"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -1341,6 +1342,86 @@ def salva_annunci(annunci, now, path=None):
 
 FILE_RIPARAZIONE_141 = os.path.join(DIR_DATI, "riparazione_v141.txt")
 FILE_RECUPERO_144 = os.path.join(DIR_DATI, "recupero_v144.txt")
+FILE_DIAGNOSI_VINTED = os.path.join(DIR_DATI, "diagnosi_vinted.txt")
+
+
+def diagnosi_vinted():
+    """v1.6.5: una volta sola (se il file non c'e'). Stesse 5 ricerche in 5 modi, per capire perche' da GitHub
+    l'API di Vinted dichiara meno annunci che dal telefono. Non tocca annunci e listino."""
+    if os.path.exists(FILE_DIAGNOSI_VINTED) or cffi_requests is None:
+        return
+    righe = []
+
+    def scrivi(t=""):
+        print("   [diagnosi] " + t, flush=True)
+        righe.append(t)
+
+    def info(r):
+        h = {k.lower(): v for k, v in r.headers.items()}
+        ray = h.get("cf-ray", "")
+        colo = ray.rsplit("-", 1)[-1] if "-" in ray else "-"
+        return f"cache={h.get('cf-cache-status', h.get('x-cache', '-'))} age={h.get('age', '-')} colo={colo}"
+
+    try:
+        import curl_cffi
+        ver = getattr(curl_cffi, "__version__", "?")
+    except Exception:
+        ver = "?"
+    try:
+        scrivi(f"Diagnosi Vinted | {VERSIONE} | {datetime.now(timezone.utc).strftime('%d/%m %H:%M UTC')} | curl_cffi {ver}")
+        s = cffi_requests.Session(impersonate="chrome")
+        s.headers.update({"Accept-Language": "it-IT,it;q=0.9,en-US;q=0.8,en;q=0.7"})
+        h = s.get(DOM_VINTED + "/", timeout=15)
+        scrivi(f"home: {h.status_code} {info(h)} | cookie: {', '.join(sorted(s.cookies.keys()))}")
+        scrivi("formato: query | variante | HTTP | annunci | totale dichiarato | cache | primo titolo")
+        for q in ("nintendo switch", "rollei 35", "calcolatrice hp", "garmin fenix", "playstation 4"):
+            scrivi("")
+            for variante in ("come_collector", "prezzo_variato", "senza_prezzi", "senza_time"):
+                time.sleep(3.5)
+                par = [("page", "1"), ("per_page", "96")]
+                if variante != "senza_time":
+                    par.append(("time", str(int(time.time()))))
+                par.append(("search_text", q))
+                if variante == "prezzo_variato":
+                    par += [("price_from", f"{5 - random.randint(1, 999) / 100000:.5f}"), ("price_to", "3000")]
+                elif variante != "senza_prezzi":
+                    par += [("price_from", "5"), ("price_to", "3000")]
+                if variante != "senza_prezzi":
+                    par.append(("currency", "EUR"))
+                par.append(("order", "newest_first"))
+                try:
+                    r = s.get("https://api.vinted.it/svc-catalogue/items?" + urllib.parse.urlencode(par),
+                              headers={"Accept": "application/json, text/plain, */*", "Referer": DOM_VINTED + "/catalog"},
+                              timeout=15)
+                    try:
+                        d = r.json()
+                    except ValueError:
+                        scrivi(f"{q} | {variante} | {r.status_code} | NON JSON | - | {info(r)} | {r.text[:60]!r}")
+                        continue
+                    it = d.get("items") or []
+                    tot = (d.get("pagination") or {}).get("total_entries")
+                    primo = (it[0].get("title") or "")[:40] if it else "-"
+                    scrivi(f"{q} | {variante} | {r.status_code} | {len(it)} | {tot} | {info(r)} | {primo}")
+                    if variante == "come_collector":
+                        scrivi("    tracking: " + json.dumps(d.get("search_tracking_params"), ensure_ascii=False)[:160])
+                except Exception as e:
+                    scrivi(f"{q} | {variante} | errore {type(e).__name__}: {str(e)[:80]}")
+            time.sleep(3.5)
+            try:
+                r = s.get(f"{DOM_VINTED}/catalog?search_text={urllib.parse.quote_plus(q)}&price_from=5&price_to=3000"
+                          f"&order=newest_first", timeout=15)
+                n_html = len(set(re.findall(r"/items/(\d+)", r.text)))
+                scrivi(f"{q} | pagina_html | {r.status_code} | {n_html} | - | {info(r)} | -")
+            except Exception as e:
+                scrivi(f"{q} | pagina_html | errore {type(e).__name__}: {str(e)[:80]}")
+    except Exception as e:
+        scrivi(f"diagnosi interrotta: {type(e).__name__}: {str(e)[:120]}")
+    try:
+        os.makedirs(DIR_DATI, exist_ok=True)
+        with open(FILE_DIAGNOSI_VINTED, "w", encoding="utf-8") as f:
+            f.write("\n".join(righe) + "\n")
+    except Exception as e:
+        print(f"   [diagnosi] file non scritto: {e}", flush=True)
 URL_RECUPERO_144 = ("https://raw.githubusercontent.com/fantaflopsdr/dati_mercato/"
                     "6e07f3a2f00e7b65400a2e665fbefba3be90e781/dati/annunci.txt")   # ultimo salvataggio sano (18/12 00:25)
 
@@ -2050,6 +2131,7 @@ def main():
     tolti, cambiati = ricalcola_chiavi(annunci)
     print(f"Regole {VERSIONE}: {tolti} annunci gia' salvati ora esclusi (accessori, giochi, lotti...), "
           f"{cambiati} con chiave aggiornata", flush=True)
+    diagnosi_vinted()                                         # v1.6.5: una volta sola
     stat_query, visti_run, non_ric, diag = raccogli(annunci, now, scaduto_raccolta, pausa)
     for k, v in VINTED_DIAG.items():                         # v1.6.4
         diag[k] = ", ".join(v[:40]) if isinstance(v, list) else v
