@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797881156,
+ "aggiornato": 1797881765,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -2150,7 +2150,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 1945.0,
-   "n_attivi": 4,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 1940.0,
@@ -3755,13 +3755,13 @@
   "canon powershot sx740 hs": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 0.0,
-   "med": 530.0,
-   "n_attivi": 16,
+   "med": 510.0,
+   "n_attivi": 17,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 430.0,
+   "p25": 410.0,
    "qualita": "richiesti",
-   "rif": 322.5
+   "rif": 307.5
   },
   "casio a100w": {
    "famiglia": "orologi",
@@ -3921,9 +3921,9 @@
    "famiglia": "calcolatrici",
    "giorni_uscita_med": 0.3,
    "med": 8.0,
-   "n_attivi": 14,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 15,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
    "p25": 6.0,
    "qualita": "richiesti",
    "rif": 4.5
@@ -3941,11 +3941,11 @@
   },
   "casio fx-570": {
    "famiglia": "calcolatrici",
-   "giorni_uscita_med": 0.3,
+   "giorni_uscita_med": null,
    "med": 16.0,
-   "n_attivi": 7,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 8,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
    "p25": 9.0,
    "qualita": "insufficiente",
    "rif": null
@@ -4821,11 +4821,11 @@
   },
   "dji neo": {
    "famiglia": "action-cam-droni",
-   "giorni_uscita_med": 0.3,
+   "giorni_uscita_med": 0.4,
    "med": 150.0,
-   "n_attivi": 95,
-   "n_usciti": 5,
-   "n_usciti_rapidi": 5,
+   "n_attivi": 96,
+   "n_usciti": 4,
+   "n_usciti_rapidi": 4,
    "p25": 110.0,
    "qualita": "richiesti",
    "rif": 82.5
@@ -6924,7 +6924,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.3,
    "med": 65.0,
-   "n_attivi": 57,
+   "n_attivi": 58,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 50.0,
@@ -7969,9 +7969,9 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.3,
    "med": 120.0,
-   "n_attivi": 205,
-   "n_usciti": 24,
-   "n_usciti_rapidi": 24,
+   "n_attivi": 206,
+   "n_usciti": 23,
+   "n_usciti_rapidi": 23,
    "p25": 108.0,
    "qualita": "uscita",
    "rif": 117.5
@@ -8904,12 +8904,12 @@
    "famiglia": "ereader",
    "giorni_uscita_med": null,
    "med": 12.0,
-   "n_attivi": 14,
+   "n_attivi": 15,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 12.0,
+   "p25": 10.0,
    "qualita": "richiesti",
-   "rif": 9.0
+   "rif": 7.5
   },
   "kindle oasis 10a gen": {
    "famiglia": "ereader",
@@ -9860,8 +9860,8 @@
   "nintendo ds": {
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
-   "med": 49.95,
-   "n_attivi": 238,
+   "med": 49.92,
+   "n_attivi": 239,
    "n_usciti": 9,
    "n_usciti_rapidi": 9,
    "p25": 39.99,
@@ -9960,7 +9960,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 150.0,
-   "n_attivi": 657,
+   "n_attivi": 658,
    "n_usciti": 66,
    "n_usciti_rapidi": 66,
    "p25": 125.0,
@@ -11423,9 +11423,9 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": 0.3,
    "med": 70.0,
-   "n_attivi": 14,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 15,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
    "p25": 55.0,
    "qualita": "richiesti",
    "rif": 41.25
@@ -12995,8 +12995,8 @@
   "playstation 5 slim": {
    "famiglia": "console",
    "giorni_uscita_med": 0.1,
-   "med": 820.0,
-   "n_attivi": 81,
+   "med": 819.5,
+   "n_attivi": 83,
    "n_usciti": 10,
    "n_usciti_rapidi": 10,
    "p25": 750.0,
