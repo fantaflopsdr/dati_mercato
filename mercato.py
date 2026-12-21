@@ -23,6 +23,8 @@ v1.6.0: compatte a pellicola e digitali "cult" (Olympus mju/XA/Trip/Pen, Konica 
 Contax T/TVS, Ricoh GR1/R1, Fuji Natura/Klasse/Tiara/F31fd, Nikon 35Ti/L35AF, Minolta TC-1, Leica Mini, Rollei 35,
 Minox 35, Canonet...) riconosciute prima del controllo kit; famiglia di ricerca nuova "fotocamera-pellicola".
 v1.6.1: Konica Big Mini zoom (BM-311Z, BM-510Z...) e Big Mini Jr (BM-20) esclusi.
+v1.6.2: Kindle Paperwhite/Oasis con la generazione scritta come numero semplice ("Paperwhite 11", "Oasis 10").
+v1.6.3: Vinted letto dall'API del catalogo (come il monitor) invece che dalla pagina HTML; sessione con le intestazioni del browser imitato.
 Sono PREZZI RICHIESTI, non venduti: lo scanner li usa solo come riferimento prudente e li conferma coi venduti eBay.
 
 Solo librerie: curl_cffi, beautifulsoup4. Nessun token nel codice.
@@ -48,7 +50,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.6.1"
+VERSIONE = "mercato v1.6.3"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -1160,9 +1162,14 @@ def _ereader(t):
                 g = _RE_GEN.search(t)
                 if g:
                     return f"kindle {linea} {g.group(1) or g.group(2)}a gen"
-                m = re.search(linea + r"\s*([1-6])(?![a-z0-9])", t)
+                m = re.search(linea + r"\s*([1-6])(?![a-z0-9])(?![.,]\d)", t)   # v1.6.2: non "6.8 pollici"
                 if m:
                     return f"kindle {linea} {m.group(1)}"
+                # v1.6.2: "paperwhite 11", "oasis 10" = numero di generazione scritto senza "gen" (mai capacita' o pollici)
+                gen_ok = ("7", "10", "11", "12") if linea == "paperwhite" else ("8", "9", "10")
+                m = re.search(linea + r"\s*(\d{1,2})(?![a-z0-9])(?![.,]\d)(?!\s*(?:gb|go|giga|pollici|inch|\"|''))", t)
+                if m and m.group(1) in gen_ok:
+                    return f"kindle {linea} {m.group(1)}a gen"
                 return None
         return None
     m = _RE_KOBO.search(t)
@@ -1535,15 +1542,72 @@ def scarica_subito(query, pagina=1):
     return estrai_annunci_subito(r.text)
 
 
+_SESSIONE_VINTED = None
+
+
+def sessione_vinted(nuova=False):
+    """v1.6.3: come il monitor sul telefono. Sessione anonima con le intestazioni del browser imitato
+    (niente User-Agent diverso a ogni richiesta), prima la home per i cookie, poi l'API del catalogo."""
+    global _SESSIONE_VINTED
+    if _SESSIONE_VINTED is None or nuova:
+        _SESSIONE_VINTED = cffi_requests.Session(impersonate="chrome")
+        _SESSIONE_VINTED.headers.update({"Accept-Language": "it-IT,it;q=0.9,en-US;q=0.8,en;q=0.7"})
+        try:
+            _SESSIONE_VINTED.get(DOM_VINTED + "/", timeout=10)
+        except Exception:
+            pass
+    return _SESSIONE_VINTED
+
+
+def _numero_vinted(x):
+    if isinstance(x, dict):
+        x = x.get("amount")
+    return _to_float(x if x is not None else 0)
+
+
+def estrai_annunci_vinted_api(dati):
+    """[ad dict] dal JSON di svc-catalogue (stessi campi di estrai_annunci_vinted)."""
+    out, visti = [], set()
+    for it in (dati or {}).get("items", []) or []:
+        iid = str(it.get("id") or "")
+        if not iid or iid in visti:
+            continue
+        prezzo = _numero_vinted(it.get("price"))               # prezzo base, senza protezione acquirente
+        if prezzo < PREZZO_MIN or prezzo > PREZZO_MAX:
+            continue
+        titolo = (it.get("title") or "").strip()
+        if not titolo:
+            continue
+        url = it.get("url") or f"{DOM_VINTED}/items/{iid}"
+        if url.startswith("/"):
+            url = DOM_VINTED + url
+        visti.add(iid)
+        out.append({"id": "vinted:" + iid, "piatt": "Vinted", "titolo": titolo, "prezzo": prezzo,
+                    "url": url.split("?")[0]})
+    return out
+
+
 def scarica_vinted(query, pagina=1):
-    url = (f"{DOM_VINTED}/catalog?search_text={urllib.parse.quote_plus(query)}&price_from={PREZZO_MIN}"
-           f"&price_to={PREZZO_MAX}&order=newest_first&page={pagina}")
-    r = sessione().get(url, headers=_headers(), timeout=8)
+    """v1.6.3: API del catalogo (la stessa del sito e del monitor) al posto della pagina HTML."""
+    par = [("page", str(pagina)), ("per_page", "96"), ("time", str(int(time.time()))),
+           ("search_text", query), ("price_from", str(PREZZO_MIN)), ("price_to", str(PREZZO_MAX)),
+           ("currency", "EUR"), ("order", "newest_first")]
+    url = DOM_VINTED.replace("://www.", "://api.") + "/svc-catalogue/items?" + urllib.parse.urlencode(par)
+    for tentativo in (1, 2):
+        r = sessione_vinted(nuova=(tentativo == 2)).get(url, headers={"Accept": "application/json, text/plain, */*",
+                                                                    "Referer": DOM_VINTED + "/catalog"}, timeout=10)
+        if r.status_code == 401 and tentativo == 1:          # cookie scaduti: una sessione nuova, come il monitor
+            continue
+        break
     if r.status_code in (403, 429):
         raise PermissionError(f"Vinted HTTP {r.status_code}")
     if r.status_code != 200:
         raise RuntimeError(f"Vinted HTTP {r.status_code}")
-    return estrai_annunci_vinted(r.text)
+    try:
+        dati = r.json()
+    except ValueError:
+        raise RuntimeError("Vinted: risposta non JSON")
+    return estrai_annunci_vinted_api(dati)
 
 
 # ------------------------------------------------------------------------------
