@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797820940,
+ "aggiornato": 1797824281,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -4603,7 +4603,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 0.4,
    "med": 225.0,
-   "n_attivi": 129,
+   "n_attivi": 130,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
    "p25": 199.0,
@@ -12521,11 +12521,11 @@
   },
   "olympus xa2": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.4,
    "med": 104.5,
-   "n_attivi": 23,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 22,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 89.99,
    "qualita": "richiesti",
    "rif": 67.49
