@@ -27,6 +27,10 @@ v1.6.2: Kindle Paperwhite/Oasis con la generazione scritta come numero semplice 
 v1.6.3: Vinted letto dall'API del catalogo (come il monitor) invece che dalla pagina HTML; sessione con le intestazioni del browser imitato.
 v1.6.4: Vinted piu' lento (2.5-4 s tra le richieste, 1 pagina) e conteggio delle risposte vuote nel report.
 v1.6.5: solo misura, una volta: confronta 5 ricerche Vinted in 5 modi e scrive dati/diagnosi_vinted.txt. La raccolta non cambia.
+v1.6.6: Vinted di nuovo dalla pagina del catalogo, ma con la sessione coerente della 1.6.3 (cookie della home, intestazioni
+        del browser imitato, niente User-Agent a caso) e il ritmo della 1.6.4. Misurato il 21/12: da GitHub (server a
+        Seattle) l'API dichiara 0 annunci per ricerche che la pagina mostra piene (96). Anche il controllo
+        "ancora online?" degli annunci Vinted usa la stessa sessione.
 Sono PREZZI RICHIESTI, non venduti: lo scanner li usa solo come riferimento prudente e li conferma coi venduti eBay.
 
 Solo librerie: curl_cffi, beautifulsoup4. Nessun token nel codice.
@@ -52,7 +56,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.6.5"
+VERSIONE = "mercato v1.6.6"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -1671,8 +1675,8 @@ def estrai_annunci_vinted_api(dati):
     return out
 
 
-def scarica_vinted(query, pagina=1):
-    """v1.6.3: API del catalogo (la stessa del sito e del monitor) al posto della pagina HTML."""
+def scarica_vinted_api(query, pagina=1):
+    """v1.6.3 (non usata dalla 1.6.6: da GitHub dichiara meno annunci): API del catalogo (la stessa del sito e del monitor) al posto della pagina HTML."""
     par = [("page", str(pagina)), ("per_page", "96"), ("time", str(int(time.time()))),
            ("search_text", query), ("price_from", str(PREZZO_MIN)), ("price_to", str(PREZZO_MAX)),
            ("currency", "EUR"), ("order", "newest_first")]
@@ -1701,6 +1705,24 @@ def scarica_vinted(query, pagina=1):
     else:
         VINTED_DIAG["vinted_risposta_piena"] = VINTED_DIAG.get("vinted_risposta_piena", 0) + 1
     return estrai_annunci_vinted_api(dati)
+
+
+def scarica_vinted(query, pagina=1):
+    """v1.6.6: pagina del catalogo (come fino alla 1.6.2), con la sessione coerente sessione_vinted()."""
+    url = (f"{DOM_VINTED}/catalog?search_text={urllib.parse.quote_plus(query)}&price_from={PREZZO_MIN}"
+           f"&price_to={PREZZO_MAX}&order=newest_first&page={pagina}")
+    r = sessione_vinted().get(url, headers={"Referer": DOM_VINTED + "/"}, timeout=10)
+    if r.status_code in (403, 429):
+        raise PermissionError(f"Vinted HTTP {r.status_code}")
+    if r.status_code != 200:
+        raise RuntimeError(f"Vinted HTTP {r.status_code}")
+    ads = estrai_annunci_vinted(r.text)
+    n = len(set(re.findall(r"/items/(\d+)", r.text)))
+    chiave = "vinted_pagina_piena" if n >= 90 else ("vinted_pagina_vuota" if n == 0 else "vinted_pagina_corta")
+    VINTED_DIAG[chiave] = VINTED_DIAG.get(chiave, 0) + 1
+    if n < 90:
+        VINTED_DIAG.setdefault("vinted_corte_query", []).append(f"{query} {n}")
+    return ads
 
 
 # ------------------------------------------------------------------------------
@@ -1734,7 +1756,7 @@ def valuta_pagina_annuncio(status, testo, piatt=""):
 def controlla_annuncio(a):
     try:
         if a.piatt == "Vinted":
-            r = sessione().get(a.url, headers=_headers(), timeout=8)
+            r = sessione_vinted().get(a.url, headers={"Referer": DOM_VINTED + "/"}, timeout=10)   # v1.6.6
         else:
             r = cffi_requests.get(a.url, headers=_headers(), impersonate="chrome124", timeout=8)
         return valuta_pagina_annuncio(r.status_code, r.text, a.piatt)
@@ -1789,7 +1811,10 @@ def controlla_scomparsi(annunci, visti_run, now, diag, max_controlli=None, scadu
             a.ctrl = now                                      # prova certa: l'esito "incerto" non allunga la vita
         if esito == "uscito":
             a.stato, a.gone = "V", now
-        pausa()
+        if a.piatt == "Vinted":                               # v1.6.6: stesso ritmo delle ricerche Vinted
+            time.sleep(random.uniform(PAUSA_VINTED_MIN, PAUSA_VINTED_MAX))
+        else:
+            pausa()
     for a in annunci.values():                                # non piu' visti da tempo e senza esito: scaduti
         if a.stato == "A" and now - max(a.last, a.ctrl) > 21 * 86400:
             a.stato = "S"
