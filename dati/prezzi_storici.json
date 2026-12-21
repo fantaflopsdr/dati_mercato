@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797883563,
+ "aggiornato": 1797884511,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -1951,8 +1951,8 @@
   "canon eos 750d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 290.0,
-   "n_attivi": 27,
+   "med": 292.5,
+   "n_attivi": 26,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 250.0,
@@ -2113,6 +2113,17 @@
    "qualita": "richiesti",
    "rif": 299.25
   },
+  "canon eos m6 mark ii": {
+   "famiglia": "fotocamera",
+   "giorni_uscita_med": null,
+   "med": 300.0,
+   "n_attivi": 3,
+   "n_usciti": 0,
+   "n_usciti_rapidi": 0,
+   "p25": 163.0,
+   "qualita": "insufficiente",
+   "rif": null
+  },
   "canon eos r": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
@@ -2249,12 +2260,12 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 150.0,
-   "n_attivi": 15,
+   "n_attivi": 14,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 130.0,
+   "p25": 135.0,
    "qualita": "richiesti",
-   "rif": 97.5
+   "rif": 101.25
   },
   "canon ixus 115 hs": {
    "famiglia": "fotocamera",
@@ -2413,8 +2424,8 @@
   "canon ixus 185": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 0.6,
-   "med": 138.5,
-   "n_attivi": 35,
+   "med": 140.0,
+   "n_attivi": 34,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 120.0,
@@ -2623,10 +2634,10 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 90.0,
-   "n_attivi": 8,
+   "n_attivi": 7,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 65.0,
+   "p25": 69.9,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -2744,7 +2755,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 115.0,
-   "n_attivi": 6,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 115.0,
@@ -2875,8 +2886,8 @@
   "canon powershot a2500": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 90.0,
-   "n_attivi": 13,
+   "med": 94.95,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 80.0,
@@ -3348,8 +3359,8 @@
   "canon powershot g7x mark ii": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 737.0,
-   "n_attivi": 15,
+   "med": 749.0,
+   "n_attivi": 16,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 560.0,
@@ -4635,13 +4646,13 @@
   "dji mavic air 2": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 4.6,
-   "med": 390.0,
-   "n_attivi": 30,
+   "med": 320.0,
+   "n_attivi": 29,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
-   "p25": 280.0,
+   "p25": 250.0,
    "qualita": "richiesti",
-   "rif": 210.0
+   "rif": 187.5
   },
   "dji mavic air 2s": {
    "famiglia": "action-cam-droni",
@@ -4658,7 +4669,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 1.2,
    "med": 180.0,
-   "n_attivi": 50,
+   "n_attivi": 51,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 150.0,
@@ -4756,8 +4767,8 @@
   "dji mini 3": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 5.5,
-   "med": 310.0,
-   "n_attivi": 114,
+   "med": 306.5,
+   "n_attivi": 115,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 269.99,
@@ -4789,8 +4800,8 @@
   "dji mini 4 pro": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
-   "med": 600.0,
-   "n_attivi": 117,
+   "med": 620.0,
+   "n_attivi": 115,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 550.0,
@@ -5009,8 +5020,8 @@
   "dji osmo pocket 3": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 1.4,
-   "med": 282.5,
-   "n_attivi": 169,
+   "med": 280.0,
+   "n_attivi": 171,
    "n_usciti": 10,
    "n_usciti_rapidi": 10,
    "p25": 250.0,
@@ -5021,7 +5032,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
    "med": 417.5,
-   "n_attivi": 51,
+   "n_attivi": 52,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 350.0,
@@ -6714,8 +6725,8 @@
   "garmin fenix 8": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.3,
-   "med": 530.0,
-   "n_attivi": 125,
+   "med": 539.5,
+   "n_attivi": 124,
    "n_usciti": 13,
    "n_usciti_rapidi": 13,
    "p25": 480.0,
@@ -6769,8 +6780,8 @@
   "garmin fenix 9": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
-   "med": 790.0,
-   "n_attivi": 11,
+   "med": 830.0,
+   "n_attivi": 10,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 700.0,
@@ -7044,8 +7055,8 @@
   "garmin forerunner 265s": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.8,
-   "med": 240.0,
-   "n_attivi": 20,
+   "med": 239.5,
+   "n_attivi": 21,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 225.0,
@@ -8331,13 +8342,13 @@
   "gopro hero5 black": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 10.4,
-   "med": 90.0,
-   "n_attivi": 17,
+   "med": 95.0,
+   "n_attivi": 16,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 63.0,
+   "p25": 75.0,
    "qualita": "richiesti",
-   "rif": 47.25
+   "rif": 56.25
   },
   "gopro hero5 session": {
    "famiglia": "action-cam-droni",
@@ -8859,8 +8870,8 @@
   "ipod nano 7a gen": {
    "famiglia": "ipod",
    "giorni_uscita_med": 0.5,
-   "med": 85.0,
-   "n_attivi": 43,
+   "med": 87.0,
+   "n_attivi": 44,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 69.0,
@@ -9431,11 +9442,11 @@
   "nikon d200": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 190.0,
-   "n_attivi": 4,
+   "med": 180.0,
+   "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 180.0,
+   "p25": 100.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -9508,13 +9519,13 @@
   "nikon d3400": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 292.5,
-   "n_attivi": 10,
+   "med": 295.0,
+   "n_attivi": 9,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 240.0,
+   "p25": 260.0,
    "qualita": "richiesti",
-   "rif": 180.0
+   "rif": 195.0
   },
   "nikon d3500": {
    "famiglia": "fotocamera",
@@ -9772,11 +9783,11 @@
   "nikon d850": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 5.8,
-   "med": 1399.0,
-   "n_attivi": 5,
+   "med": 1500.0,
+   "n_attivi": 4,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 1000.0,
+   "p25": 1298.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -9861,7 +9872,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 49.9,
-   "n_attivi": 246,
+   "n_attivi": 250,
    "n_usciti": 9,
    "n_usciti_rapidi": 9,
    "p25": 39.9,
@@ -9960,10 +9971,10 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 150.0,
-   "n_attivi": 659,
+   "n_attivi": 656,
    "n_usciti": 66,
    "n_usciti_rapidi": 66,
-   "p25": 125.0,
+   "p25": 129.0,
    "qualita": "uscita",
    "rif": 114.95
   },
@@ -9971,7 +9982,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.6,
    "med": 400.0,
-   "n_attivi": 189,
+   "n_attivi": 188,
    "n_usciti": 14,
    "n_usciti_rapidi": 14,
    "p25": 350.0,
@@ -9993,7 +10004,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 1.8,
    "med": 225.0,
-   "n_attivi": 223,
+   "n_attivi": 221,
    "n_usciti": 14,
    "n_usciti_rapidi": 14,
    "p25": 200.0,
@@ -11885,12 +11896,12 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 350.0,
-   "n_attivi": 20,
+   "n_attivi": 19,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 329.99,
+   "p25": 300.0,
    "qualita": "richiesti",
-   "rif": 247.49
+   "rif": 225.0
   },
   "obiettivo sigma 35mm f1.4 ef": {
    "famiglia": "obiettivo",
@@ -12962,13 +12973,13 @@
   "playstation 5": {
    "famiglia": "console",
    "giorni_uscita_med": 0.4,
-   "med": 750.0,
-   "n_attivi": 67,
+   "med": 755.0,
+   "n_attivi": 66,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
-   "p25": 650.0,
+   "p25": 670.0,
    "qualita": "richiesti",
-   "rif": 487.5
+   "rif": 502.5
   },
   "playstation 5 digital edition": {
    "famiglia": "console",
@@ -12984,8 +12995,8 @@
   "playstation 5 pro": {
    "famiglia": "console",
    "giorni_uscita_med": null,
-   "med": 949.5,
-   "n_attivi": 4,
+   "med": 1099.0,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 800.0,
@@ -13842,8 +13853,8 @@
   "sony a230": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.6,
-   "med": 74.5,
-   "n_attivi": 9,
+   "med": 72.0,
+   "n_attivi": 7,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 60.0,
@@ -13864,13 +13875,13 @@
   "sony a3000": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 135.0,
-   "n_attivi": 9,
+   "med": 140.0,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 79.0,
+   "p25": 100.0,
    "qualita": "richiesti",
-   "rif": 59.25
+   "rif": 75.0
   },
   "sony a330": {
    "famiglia": "fotocamera",
@@ -13886,8 +13897,8 @@
   "sony a350": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 135.0,
-   "n_attivi": 5,
+   "med": 122.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 110.0,
@@ -13909,7 +13920,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.3,
    "med": 265.0,
-   "n_attivi": 15,
+   "n_attivi": 13,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 225.0,
@@ -13931,12 +13942,12 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.4,
    "med": 350.0,
-   "n_attivi": 44,
+   "n_attivi": 42,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 315.0,
+   "p25": 310.0,
    "qualita": "richiesti",
-   "rif": 236.25
+   "rif": 232.5
   },
   "sony a6100": {
    "famiglia": "fotocamera",
@@ -13997,7 +14008,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.7,
    "med": 1200.0,
-   "n_attivi": 11,
+   "n_attivi": 10,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 1100.0,
@@ -14030,7 +14041,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.3,
    "med": 850.0,
-   "n_attivi": 68,
+   "n_attivi": 67,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 750.0,
@@ -14084,8 +14095,8 @@
   "sony a7r ii": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 640.0,
-   "n_attivi": 14,
+   "med": 625.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 550.0,
