@@ -25,6 +25,7 @@ Minox 35, Canonet...) riconosciute prima del controllo kit; famiglia di ricerca 
 v1.6.1: Konica Big Mini zoom (BM-311Z, BM-510Z...) e Big Mini Jr (BM-20) esclusi.
 v1.6.2: Kindle Paperwhite/Oasis con la generazione scritta come numero semplice ("Paperwhite 11", "Oasis 10").
 v1.6.3: Vinted letto dall'API del catalogo (come il monitor) invece che dalla pagina HTML; sessione con le intestazioni del browser imitato.
+v1.6.4: Vinted piu' lento (2.5-4 s tra le richieste, 1 pagina) e conteggio delle risposte vuote nel report.
 Sono PREZZI RICHIESTI, non venduti: lo scanner li usa solo come riferimento prudente e li conferma coi venduti eBay.
 
 Solo librerie: curl_cffi, beautifulsoup4. Nessun token nel codice.
@@ -50,7 +51,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.6.3"
+VERSIONE = "mercato v1.6.4"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -61,11 +62,13 @@ DOM_SUBITO = "https://www.subito.it"
 DOM_VINTED = "https://www.vinted.it"
 PREZZO_MIN, PREZZO_MAX = 5, 3000          # nessun taglio "da affare": servono i prezzi tipici del modello
 PAGINE_SUBITO = 1                         # non verificato: pagine successive di Subito (parametro o=N)
-PAGINE_VINTED = 2
+PAGINE_VINTED = 1                         # v1.6.4: 96 annunci piu' recenti bastano con una run ogni ora
 MAX_CONTROLLI_RUN = 60                    # controlli "annuncio ancora online?" per run
 TEMPO_MAX_SEC = 14 * 60                   # il workflow ha timeout 20 min
 RISERVA_CONTROLLI_SEC = 3 * 60            # tempo tenuto da parte per i controlli "ancora online?"
 PAUSA_MIN, PAUSA_MAX = 0.8, 1.8
+PAUSA_VINTED_MIN, PAUSA_VINTED_MAX = 2.5, 4.0   # v1.6.4: Vinted piu' lento, come il monitor sul telefono
+VINTED_DIAG = {}                          # v1.6.4: risposte vuote dell'API (per il report)
 GIORNI_USCITA_RAPIDA = 14
 MIN_USCITE_RAPIDE = 5
 MIN_OSSERVAZIONI_RICHIESTI = 8
@@ -1607,6 +1610,15 @@ def scarica_vinted(query, pagina=1):
         dati = r.json()
     except ValueError:
         raise RuntimeError("Vinted: risposta non JSON")
+    n = len((dati or {}).get("items") or [])               # v1.6.4: dal telefono le stesse ricerche danno 96 annunci
+    tot = ((dati or {}).get("pagination") or {}).get("total_entries")
+    if n == 0:
+        VINTED_DIAG["vinted_risposta_vuota"] = VINTED_DIAG.get("vinted_risposta_vuota", 0) + 1
+    if n < 96:
+        VINTED_DIAG["vinted_risposta_corta"] = VINTED_DIAG.get("vinted_risposta_corta", 0) + 1
+        VINTED_DIAG.setdefault("vinted_corte_query", []).append(f"{query} {n}/{tot}")
+    else:
+        VINTED_DIAG["vinted_risposta_piena"] = VINTED_DIAG.get("vinted_risposta_piena", 0) + 1
     return estrai_annunci_vinted_api(dati)
 
 
@@ -2008,7 +2020,10 @@ def raccogli(annunci, now, scaduto, pausa, scarica_s=None, scarica_v=None):
                             visti_run.add(ad["id"])
                         else:
                             non_ric.append(ad["titolo"])
-                    pausa()
+                    if piatt == "Vinted":                    # v1.6.4
+                        time.sleep(random.uniform(PAUSA_VINTED_MIN, PAUSA_VINTED_MAX))
+                    else:
+                        pausa()
                 stat_query[(famiglia, piatt, q)] = (visti_q, ric_q)
                 print(f"   {piatt} '{q}': {visti_q} visti, {ric_q} riconosciuti", flush=True)
     return stat_query, visti_run, non_ric, diag
@@ -2036,6 +2051,8 @@ def main():
     print(f"Regole {VERSIONE}: {tolti} annunci gia' salvati ora esclusi (accessori, giochi, lotti...), "
           f"{cambiati} con chiave aggiornata", flush=True)
     stat_query, visti_run, non_ric, diag = raccogli(annunci, now, scaduto_raccolta, pausa)
+    for k, v in VINTED_DIAG.items():                         # v1.6.4
+        diag[k] = ", ".join(v[:40]) if isinstance(v, list) else v
     controlla_scomparsi(annunci, visti_run, now, diag, scaduto=scaduto, pausa=pausa)
     chiavi = aggrega(annunci, now)
     salva_annunci(annunci, now)
