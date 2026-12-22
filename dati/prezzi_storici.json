@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797898733,
+ "aggiornato": 1797904129,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -1610,7 +1610,7 @@
   "canon eos 350d": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 0.2,
-   "med": 82.5,
+   "med": 85.0,
    "n_attivi": 21,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
@@ -2049,11 +2049,11 @@
   },
   "canon eos m50": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": 10.5,
+   "giorni_uscita_med": 5.4,
    "med": 380.0,
-   "n_attivi": 24,
-   "n_usciti": 1,
-   "n_usciti_rapidi": 1,
+   "n_attivi": 23,
+   "n_usciti": 2,
+   "n_usciti_rapidi": 2,
    "p25": 350.0,
    "qualita": "richiesti",
    "rif": 262.5
@@ -2205,7 +2205,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 120.0,
-   "n_attivi": 21,
+   "n_attivi": 19,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 99.0,
@@ -2215,8 +2215,8 @@
   "canon ixus 105": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 160.0,
-   "n_attivi": 14,
+   "med": 155.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 135.0,
@@ -2270,13 +2270,13 @@
   "canon ixus 132": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 0.2,
-   "med": 130.0,
-   "n_attivi": 9,
+   "med": 149.0,
+   "n_attivi": 7,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 115.0,
-   "qualita": "richiesti",
-   "rif": 86.25
+   "p25": 110.0,
+   "qualita": "insufficiente",
+   "rif": null
   },
   "canon ixus 135": {
    "famiglia": "fotocamera",
@@ -2303,13 +2303,13 @@
   "canon ixus 150": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 132.5,
-   "n_attivi": 14,
+   "med": 135.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 120.0,
+   "p25": 122.5,
    "qualita": "richiesti",
-   "rif": 90.0
+   "rif": 91.88
   },
   "canon ixus 155": {
    "famiglia": "fotocamera",
@@ -2326,7 +2326,7 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 120.0,
-   "n_attivi": 20,
+   "n_attivi": 19,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 110.0,
@@ -2358,8 +2358,8 @@
   "canon ixus 175": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 137.5,
-   "n_attivi": 12,
+   "med": 140.0,
+   "n_attivi": 11,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 135.0,
@@ -2380,8 +2380,8 @@
   "canon ixus 185": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 0.6,
-   "med": 130.0,
-   "n_attivi": 32,
+   "med": 125.0,
+   "n_attivi": 30,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 120.0,
@@ -2534,8 +2534,8 @@
   "canon ixus 55": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 67.5,
-   "n_attivi": 6,
+   "med": 60.0,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 55.0,
@@ -2545,8 +2545,8 @@
   "canon ixus 60": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 87.5,
-   "n_attivi": 20,
+   "med": 85.0,
+   "n_attivi": 19,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 75.0,
@@ -2611,8 +2611,8 @@
   "canon ixus 80 is": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 101.0,
-   "n_attivi": 13,
+   "med": 100.0,
+   "n_attivi": 10,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 89.9,
@@ -2682,17 +2682,6 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 80.0,
-   "qualita": "insufficiente",
-   "rif": null
-  },
-  "canon ixus 900": {
-   "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
-   "med": 80.0,
-   "n_attivi": 3,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
-   "p25": 79.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -2798,13 +2787,13 @@
   "canon powershot a2500": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 89.9,
-   "n_attivi": 13,
+   "med": 94.95,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 80.0,
+   "p25": 85.0,
    "qualita": "richiesti",
-   "rif": 60.0
+   "rif": 63.75
   },
   "canon powershot a30": {
    "famiglia": "fotocamera",
@@ -2940,11 +2929,11 @@
   },
   "canon powershot a470": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 69.99,
-   "n_attivi": 9,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 8,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 60.0,
    "qualita": "richiesti",
    "rif": 45.0
@@ -3259,11 +3248,11 @@
   },
   "canon powershot g7x": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 580.0,
-   "n_attivi": 13,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 12,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 520.0,
    "qualita": "richiesti",
    "rif": 390.0
@@ -3413,11 +3402,11 @@
   },
   "canon powershot sx210 is": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 112.5,
-   "n_attivi": 10,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 9,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 99.9,
    "qualita": "richiesti",
    "rif": 74.93
@@ -3723,18 +3712,18 @@
    "famiglia": "orologi",
    "giorni_uscita_med": 0.2,
    "med": 20.0,
-   "n_attivi": 42,
-   "n_usciti": 7,
-   "n_usciti_rapidi": 7,
+   "n_attivi": 41,
+   "n_usciti": 8,
+   "n_usciti_rapidi": 8,
    "p25": 16.0,
    "qualita": "uscita",
-   "rif": 16.0
+   "rif": 15.5
   },
   "casio a159w": {
    "famiglia": "orologi",
    "giorni_uscita_med": null,
    "med": 24.0,
-   "n_attivi": 27,
+   "n_attivi": 28,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 19.0,
@@ -3822,12 +3811,12 @@
    "famiglia": "orologi",
    "giorni_uscita_med": 0.2,
    "med": 15.5,
-   "n_attivi": 57,
-   "n_usciti": 5,
-   "n_usciti_rapidi": 5,
+   "n_attivi": 56,
+   "n_usciti": 6,
+   "n_usciti_rapidi": 6,
    "p25": 14.0,
-   "qualita": "richiesti",
-   "rif": 10.5
+   "qualita": "uscita",
+   "rif": 12.0
   },
   "casio fx-180p": {
    "famiglia": "calcolatrici",
@@ -4328,9 +4317,9 @@
    "famiglia": "orologi",
    "giorni_uscita_med": 0.2,
    "med": 35.0,
-   "n_attivi": 17,
-   "n_usciti": 3,
-   "n_usciti_rapidi": 3,
+   "n_attivi": 16,
+   "n_usciti": 4,
+   "n_usciti_rapidi": 4,
    "p25": 29.0,
    "qualita": "richiesti",
    "rif": 21.75
@@ -4425,11 +4414,11 @@
   },
   "coros pace 3": {
    "famiglia": "sport-altri",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 160.0,
-   "n_attivi": 27,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 26,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 145.0,
    "qualita": "richiesti",
    "rif": 108.75
@@ -4624,8 +4613,8 @@
   "dji mic 3": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 10.4,
-   "med": 145.0,
-   "n_attivi": 9,
+   "med": 135.0,
+   "n_attivi": 10,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 120.0,
@@ -4646,8 +4635,8 @@
   "dji mic mini 2": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 0.2,
-   "med": 66.5,
-   "n_attivi": 23,
+   "med": 67.0,
+   "n_attivi": 24,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 63.0,
@@ -4658,7 +4647,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 0.4,
    "med": 225.0,
-   "n_attivi": 138,
+   "n_attivi": 139,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
    "p25": 195.0,
@@ -4679,13 +4668,13 @@
   "dji mini 3 pro": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 9.9,
-   "med": 470.0,
-   "n_attivi": 57,
+   "med": 469.5,
+   "n_attivi": 58,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 425.0,
+   "p25": 420.0,
    "qualita": "richiesti",
-   "rif": 318.75
+   "rif": 315.0
   },
   "dji mini 3pro": {
    "famiglia": "action-cam-droni",
@@ -4702,7 +4691,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": null,
    "med": 600.0,
-   "n_attivi": 107,
+   "n_attivi": 108,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 550.0,
@@ -4734,8 +4723,8 @@
   "dji neo": {
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 0.3,
-   "med": 155.0,
-   "n_attivi": 99,
+   "med": 150.0,
+   "n_attivi": 100,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 110.0,
@@ -5681,7 +5670,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.6,
    "med": 80.0,
-   "n_attivi": 122,
+   "n_attivi": 125,
    "n_usciti": 8,
    "n_usciti_rapidi": 8,
    "p25": 70.0,
@@ -5955,8 +5944,8 @@
   "garmin edge 540": {
    "famiglia": "gps-bici",
    "giorni_uscita_med": 10.3,
-   "med": 203.5,
-   "n_attivi": 50,
+   "med": 205.0,
+   "n_attivi": 49,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 190.0,
@@ -6010,8 +5999,8 @@
   "garmin edge 830": {
    "famiglia": "gps-bici",
    "giorni_uscita_med": 10.5,
-   "med": 167.0,
-   "n_attivi": 59,
+   "med": 169.0,
+   "n_attivi": 58,
    "n_usciti": 11,
    "n_usciti_rapidi": 11,
    "p25": 150.0,
@@ -6066,7 +6055,7 @@
    "famiglia": "gps-bici",
    "giorni_uscita_med": 10.3,
    "med": 170.0,
-   "n_attivi": 41,
+   "n_attivi": 40,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 160.0,
@@ -6374,7 +6363,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
    "med": 150.0,
-   "n_attivi": 22,
+   "n_attivi": 21,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 110.0,
@@ -6484,10 +6473,10 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.4,
    "med": 195.0,
-   "n_attivi": 76,
+   "n_attivi": 75,
    "n_usciti": 6,
    "n_usciti_rapidi": 6,
-   "p25": 169.0,
+   "p25": 169.99,
    "qualita": "uscita",
    "rif": 152.5
   },
@@ -8672,8 +8661,8 @@
   "ipod classic 120gb": {
    "famiglia": "ipod",
    "giorni_uscita_med": null,
-   "med": 150.0,
-   "n_attivi": 16,
+   "med": 149.5,
+   "n_attivi": 17,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 110.0,
@@ -8750,12 +8739,12 @@
    "famiglia": "ipod",
    "giorni_uscita_med": 0.5,
    "med": 50.0,
-   "n_attivi": 29,
+   "n_attivi": 30,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 40.0,
+   "p25": 30.0,
    "qualita": "richiesti",
-   "rif": 30.0
+   "rif": 22.5
   },
   "ipod nano 5a gen": {
    "famiglia": "ipod",
@@ -9373,27 +9362,16 @@
    "qualita": "insufficiente",
    "rif": null
   },
-  "nikon d3": {
-   "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
-   "med": 399.0,
-   "n_attivi": 3,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
-   "p25": 310.0,
-   "qualita": "insufficiente",
-   "rif": null
-  },
   "nikon d300": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
    "med": 220.0,
-   "n_attivi": 13,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 210.0,
+   "p25": 200.0,
    "qualita": "richiesti",
-   "rif": 157.5
+   "rif": 150.0
   },
   "nikon d3000": {
    "famiglia": "fotocamera",
@@ -9410,18 +9388,18 @@
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.4,
    "med": 150.0,
-   "n_attivi": 18,
+   "n_attivi": 16,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 120.0,
+   "p25": 130.0,
    "qualita": "richiesti",
-   "rif": 90.0
+   "rif": 97.5
   },
   "nikon d3200": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.5,
-   "med": 174.5,
-   "n_attivi": 22,
+   "med": 170.0,
+   "n_attivi": 21,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 150.0,
@@ -9464,13 +9442,13 @@
   "nikon d40": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 139.0,
-   "n_attivi": 9,
+   "med": 144.0,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 120.0,
+   "p25": 139.0,
    "qualita": "richiesti",
-   "rif": 90.0
+   "rif": 104.25
   },
   "nikon d500": {
    "famiglia": "fotocamera",
@@ -9508,8 +9486,8 @@
   "nikon d5200": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 239.0,
-   "n_attivi": 7,
+   "med": 244.5,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 200.0,
@@ -9530,8 +9508,8 @@
   "nikon d5600": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 480.0,
-   "n_attivi": 6,
+   "med": 420.0,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 380.0,
@@ -9607,8 +9585,8 @@
   "nikon d7100": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 210.0,
-   "n_attivi": 5,
+   "med": 260.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 190.0,
@@ -9684,8 +9662,8 @@
   "nikon d90": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.3,
-   "med": 104.0,
-   "n_attivi": 6,
+   "med": 100.0,
+   "n_attivi": 5,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 100.0,
@@ -9761,10 +9739,10 @@
   "nintendo ds": {
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
-   "med": 50.0,
-   "n_attivi": 258,
-   "n_usciti": 14,
-   "n_usciti_rapidi": 14,
+   "med": 49.98,
+   "n_attivi": 257,
+   "n_usciti": 16,
+   "n_usciti_rapidi": 16,
    "p25": 39.99,
    "qualita": "uscita",
    "rif": 35.0
@@ -9773,7 +9751,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 5.7,
    "med": 50.0,
-   "n_attivi": 293,
+   "n_attivi": 296,
    "n_usciti": 12,
    "n_usciti_rapidi": 12,
    "p25": 40.0,
@@ -9861,7 +9839,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 150.0,
-   "n_attivi": 653,
+   "n_attivi": 661,
    "n_usciti": 66,
    "n_usciti_rapidi": 66,
    "p25": 125.0,
@@ -9883,7 +9861,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.4,
    "med": 110.0,
-   "n_attivi": 97,
+   "n_attivi": 98,
    "n_usciti": 8,
    "n_usciti_rapidi": 8,
    "p25": 95.0,
@@ -9904,11 +9882,11 @@
   "nintendo wii": {
    "famiglia": "console",
    "giorni_uscita_med": 0.1,
-   "med": 68.0,
-   "n_attivi": 5,
+   "med": 35.0,
+   "n_attivi": 6,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 39.9,
+   "p25": 20.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -9916,12 +9894,12 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 150.0,
-   "n_attivi": 12,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 115.0,
+   "p25": 120.0,
    "qualita": "richiesti",
-   "rif": 86.25
+   "rif": 90.0
   },
   "obiettivo canon 10-22mm f3.5-4.5 ef-s": {
    "famiglia": "obiettivo",
@@ -10123,11 +10101,11 @@
   },
   "obiettivo canon 24-105mm f4 ef": {
    "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 345.0,
-   "n_attivi": 15,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 14,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 319.0,
    "qualita": "richiesti",
    "rif": 239.25
@@ -10223,8 +10201,8 @@
   "obiettivo canon 28-105mm f3.5-4.5 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 89.0,
-   "n_attivi": 7,
+   "med": 97.5,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 80.0,
@@ -10377,8 +10355,8 @@
   "obiettivo canon 50mm f1.4 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 10.5,
-   "med": 139.5,
-   "n_attivi": 18,
+   "med": 139.0,
+   "n_attivi": 17,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 125.0,
@@ -10388,13 +10366,13 @@
   "obiettivo canon 50mm f1.4 fd": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 84.5,
-   "n_attivi": 9,
+   "med": 90.0,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 65.0,
-   "qualita": "richiesti",
-   "rif": 48.75
+   "qualita": "insufficiente",
+   "rif": null
   },
   "obiettivo canon 50mm f1.8": {
    "famiglia": "obiettivo",
@@ -10410,8 +10388,8 @@
   "obiettivo canon 50mm f1.8 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 10.5,
-   "med": 75.99,
-   "n_attivi": 92,
+   "med": 77.5,
+   "n_attivi": 91,
    "n_usciti": 9,
    "n_usciti_rapidi": 9,
    "p25": 60.0,
@@ -10740,11 +10718,11 @@
   "obiettivo nikon 135mm f2.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 60.0,
-   "n_attivi": 8,
+   "med": 59.0,
+   "n_attivi": 7,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 59.0,
+   "p25": 49.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -10960,8 +10938,8 @@
   "obiettivo nikon 35-70mm f3.3-4.5 af": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 35.0,
-   "n_attivi": 5,
+   "med": 31.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 28.0,
@@ -11136,13 +11114,13 @@
   "obiettivo nikon 55-300mm f4.5-5.6g af-s": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 165.0,
-   "n_attivi": 10,
+   "med": 170.0,
+   "n_attivi": 9,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 140.0,
+   "p25": 159.9,
    "qualita": "richiesti",
-   "rif": 105.0
+   "rif": 119.93
   },
   "obiettivo nikon 60mm f2.8d af": {
    "famiglia": "obiettivo",
@@ -11231,17 +11209,6 @@
    "p25": 250.0,
    "qualita": "richiesti",
    "rif": 187.5
-  },
-  "obiettivo nikon 80-200mm f4.5-5.6d af": {
-   "famiglia": "obiettivo",
-   "giorni_uscita_med": null,
-   "med": 55.8,
-   "n_attivi": 3,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
-   "p25": 45.0,
-   "qualita": "insufficiente",
-   "rif": null
   },
   "obiettivo nikon 85mm f1.8": {
    "famiglia": "obiettivo",
@@ -11466,8 +11433,8 @@
   "obiettivo sigma 105mm f2.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 10.3,
-   "med": 299.0,
-   "n_attivi": 11,
+   "med": 264.0,
+   "n_attivi": 10,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 199.0,
@@ -11609,8 +11576,8 @@
   "obiettivo sigma 18-35mm f1.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 375.0,
-   "n_attivi": 7,
+   "med": 362.5,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 349.0,
@@ -11620,11 +11587,11 @@
   "obiettivo sigma 18-35mm f1.8 ef": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 334.5,
-   "n_attivi": 6,
+   "med": 335.0,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 329.0,
+   "p25": 334.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -11632,7 +11599,7 @@
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 420.0,
-   "n_attivi": 15,
+   "n_attivi": 14,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 400.0,
@@ -11686,8 +11653,8 @@
   "obiettivo sigma 24-70mm f2.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 10.5,
-   "med": 750.0,
-   "n_attivi": 15,
+   "med": 690.0,
+   "n_attivi": 13,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 625.0,
@@ -11708,13 +11675,13 @@
   "obiettivo sigma 24mm f1.4": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 317.5,
-   "n_attivi": 8,
+   "med": 312.5,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 310.0,
-   "qualita": "richiesti",
-   "rif": 232.5
+   "p25": 300.0,
+   "qualita": "insufficiente",
+   "rif": null
   },
   "obiettivo sigma 24mm f2.8": {
    "famiglia": "obiettivo",
@@ -11862,13 +11829,13 @@
   "obiettivo sigma 70-200mm f2.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 305.0,
-   "n_attivi": 10,
+   "med": 300.0,
+   "n_attivi": 9,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 280.0,
-   "qualita": "richiesti",
-   "rif": 210.0
+   "p25": 200.0,
+   "qualita": "insufficiente",
+   "rif": null
   },
   "obiettivo sigma 70-210mm f4-5.6": {
    "famiglia": "obiettivo",
@@ -11884,22 +11851,22 @@
   "obiettivo sigma 70-300mm f4-5.6": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": 0.5,
-   "med": 65.0,
-   "n_attivi": 19,
+   "med": 60.0,
+   "n_attivi": 18,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 53.0,
+   "p25": 50.0,
    "qualita": "richiesti",
-   "rif": 39.75
+   "rif": 37.5
   },
   "obiettivo sigma 70mm f2.8": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
    "med": 379.0,
-   "n_attivi": 4,
+   "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 379.0,
+   "p25": 150.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -11950,13 +11917,13 @@
   "obiettivo sony 16-50mm f3.5-5.6": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 99.0,
-   "n_attivi": 13,
+   "med": 104.0,
+   "n_attivi": 12,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 70.0,
+   "p25": 82.0,
    "qualita": "richiesti",
-   "rif": 52.5
+   "rif": 61.5
   },
   "obiettivo sony 18-55mm f3.5-5.6": {
    "famiglia": "obiettivo",
@@ -12576,11 +12543,11 @@
   },
   "olympus mju i": {
    "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 130.0,
-   "n_attivi": 36,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 35,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 90.0,
    "qualita": "richiesti",
    "rif": 67.5
@@ -12831,7 +12798,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 100.0,
-   "n_attivi": 346,
+   "n_attivi": 350,
    "n_usciti": 62,
    "n_usciti_rapidi": 62,
    "p25": 75.0,
@@ -12852,8 +12819,8 @@
   "playstation 4 pro": {
    "famiglia": "console",
    "giorni_uscita_med": 0.1,
-   "med": 198.0,
-   "n_attivi": 40,
+   "med": 199.0,
+   "n_attivi": 41,
    "n_usciti": 7,
    "n_usciti_rapidi": 7,
    "p25": 150.0,
@@ -12864,7 +12831,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.3,
    "med": 120.0,
-   "n_attivi": 152,
+   "n_attivi": 153,
    "n_usciti": 16,
    "n_usciti_rapidi": 16,
    "p25": 100.0,
@@ -12895,11 +12862,11 @@
   },
   "playstation 5 pro": {
    "famiglia": "console",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 1099.0,
-   "n_attivi": 5,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 4,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 800.0,
    "qualita": "insufficiente",
    "rif": null
@@ -13040,7 +13007,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.5,
    "med": 80.0,
-   "n_attivi": 442,
+   "n_attivi": 444,
    "n_usciti": 18,
    "n_usciti_rapidi": 18,
    "p25": 60.0,
@@ -13853,8 +13820,8 @@
   "sony a5100": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.5,
-   "med": 270.0,
-   "n_attivi": 8,
+   "med": 265.0,
+   "n_attivi": 7,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 240.0,
@@ -13963,8 +13930,8 @@
   "sony a7 iii": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 10.3,
-   "med": 800.0,
-   "n_attivi": 62,
+   "med": 820.0,
+   "n_attivi": 61,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 750.0,
@@ -13981,17 +13948,6 @@
    "p25": 1200.0,
    "qualita": "richiesti",
    "rif": 900.0
-  },
-  "sony a7 v": {
-   "famiglia": "fotocamera",
-   "giorni_uscita_med": null,
-   "med": 240.0,
-   "n_attivi": 3,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
-   "p25": 15.0,
-   "qualita": "insufficiente",
-   "rif": null
   },
   "sony a7c": {
    "famiglia": "fotocamera",
@@ -14315,8 +14271,8 @@
   "sony cyber-shot p200": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 59.5,
-   "n_attivi": 10,
+   "med": 55.0,
+   "n_attivi": 11,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 50.0,
@@ -15845,7 +15801,7 @@
    "famiglia": "cuffie",
    "giorni_uscita_med": 5.8,
    "med": 120.0,
-   "n_attivi": 73,
+   "n_attivi": 74,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 100.0,
@@ -15867,7 +15823,7 @@
    "famiglia": "cuffie",
    "giorni_uscita_med": 0.2,
    "med": 250.0,
-   "n_attivi": 45,
+   "n_attivi": 46,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 230.0,
@@ -16283,11 +16239,11 @@
   },
   "suunto ambit 3": {
    "famiglia": "smartwatch",
-   "giorni_uscita_med": null,
+   "giorni_uscita_med": 0.2,
    "med": 50.0,
-   "n_attivi": 11,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
+   "n_attivi": 10,
+   "n_usciti": 1,
+   "n_usciti_rapidi": 1,
    "p25": 35.0,
    "qualita": "richiesti",
    "rif": 26.25
@@ -16967,7 +16923,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 5.7,
    "med": 70.0,
-   "n_attivi": 46,
+   "n_attivi": 47,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 50.0,
@@ -17098,13 +17054,13 @@
   "yamaha p-45": {
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": 10.2,
-   "med": 250.0,
-   "n_attivi": 7,
+   "med": 245.0,
+   "n_attivi": 8,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
-   "p25": 220.0,
+   "p25": 200.0,
    "qualita": "richiesti",
-   "rif": 165.0
+   "rif": 150.0
   },
   "yamaha psr-79": {
    "famiglia": "tastiere-pedali",
