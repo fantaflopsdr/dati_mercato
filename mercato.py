@@ -31,6 +31,8 @@ v1.6.6: Vinted di nuovo dalla pagina del catalogo, ma con la sessione coerente d
         del browser imitato, niente User-Agent a caso) e il ritmo della 1.6.4. Misurato il 21/12: da GitHub (server a
         Seattle) l'API dichiara 0 annunci per ricerche che la pagina mostra piene (96). Anche il controllo
         "ancora online?" degli annunci Vinted usa la stessa sessione.
+v1.6.7: Yashica Electro 35: "MC Electro 35" va nella chiave mc (prima finiva in electro 35), "35 Electro Professional"
+        riconosciuta, chiavi separate per GX, GL, CCN e FC (prima finivano in electro 35).
 Sono PREZZI RICHIESTI, non venduti: lo scanner li usa solo come riferimento prudente e li conferma coi venduti eBay.
 
 Solo librerie: curl_cffi, beautifulsoup4. Nessun token nel codice.
@@ -56,7 +58,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.6.6"
+VERSIONE = "mercato v1.6.7"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -425,7 +427,11 @@ def _compatte_pellicola(t):
     if c(r"\bespio\s?mini\b") or (c(r"\bpentax\b") and c(r"\buc\s?1\b")):
         return "pentax espio mini"
     if c(r"\byashica\b"):
-        m = c(r"\belectro\s?35\s?(gsn|gtn|gs|gt|cc|mc|g)?\b")
+        if c(r"\bmc\s?electro\b"):   # v1.6.7: "Yashica MC Electro 35" = Electro 35 MC (vale meno)
+            return "yashica electro 35 mc"
+        if c(r"\b35\s?electro\s?professional\b|\belectro\s?35\s?professional\b"):   # v1.6.7
+            return "yashica electro 35 professional"
+        m = c(r"\belectro\s?35\s?(gsn|gtn|gs|gt|gx|gl|ccn|cc|fc|mc|g)?\b")   # v1.6.7: + gx, gl, ccn, fc
         if m:
             return "yashica electro 35" + (" " + m.group(1) if m.group(1) else "")
         if c(r"\bt\s?4\s?super\b"):
