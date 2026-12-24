@@ -1,5 +1,5 @@
 {
- "aggiornato": 1798076914,
+ "aggiornato": 1798081402,
  "chiavi": {
   "akg k141": {
    "famiglia": "cuffie-hifi",
@@ -785,8 +785,8 @@
   "boss dd-3": {
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": 10.3,
-   "med": 77.5,
-   "n_attivi": 5,
+   "med": 75.0,
+   "n_attivi": 4,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
    "p25": 75.0,
@@ -818,8 +818,8 @@
   "boss ds-1": {
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": 0.7,
-   "med": 59.0,
-   "n_attivi": 32,
+   "med": 55.0,
+   "n_attivi": 26,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 50.0,
@@ -1017,7 +1017,7 @@
    "famiglia": "tastiere-pedali",
    "giorni_uscita_med": null,
    "med": 92.0,
-   "n_attivi": 4,
+   "n_attivi": 3,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 92.0,
@@ -2259,13 +2259,13 @@
   "canon ixus 165": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 0.2,
-   "med": 135.0,
-   "n_attivi": 14,
+   "med": 137.5,
+   "n_attivi": 15,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 100.0,
+   "p25": 110.0,
    "qualita": "richiesti",
-   "rif": 75.0
+   "rif": 82.5
   },
   "canon ixus 170": {
    "famiglia": "fotocamera",
@@ -2347,13 +2347,13 @@
   "canon ixus 240 hs": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": 0.2,
-   "med": 180.0,
-   "n_attivi": 6,
+   "med": 185.0,
+   "n_attivi": 7,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 140.0,
-   "qualita": "insufficiente",
-   "rif": null
+   "p25": 175.0,
+   "qualita": "richiesti",
+   "rif": 131.25
   },
   "canon ixus 275 hs": {
    "famiglia": "fotocamera",
@@ -2600,8 +2600,8 @@
   "canon ixus 950 is": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 105.0,
-   "n_attivi": 5,
+   "med": 112.5,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 99.95,
@@ -4504,7 +4504,7 @@
    "famiglia": "action-cam-droni",
    "giorni_uscita_med": 10.2,
    "med": 1150.0,
-   "n_attivi": 32,
+   "n_attivi": 33,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 900.0,
@@ -6088,12 +6088,12 @@
    "famiglia": "gps-bici",
    "giorni_uscita_med": 10.8,
    "med": 80.0,
-   "n_attivi": 17,
+   "n_attivi": 16,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
-   "p25": 75.0,
+   "p25": 70.0,
    "qualita": "richiesti",
-   "rif": 56.25
+   "rif": 52.5
   },
   "garmin etrex 20x": {
    "famiglia": "gps-bici",
@@ -6208,8 +6208,8 @@
   "garmin etrex touch 25": {
    "famiglia": "gps-bici",
    "giorni_uscita_med": 10.4,
-   "med": 79.0,
-   "n_attivi": 13,
+   "med": 79.5,
+   "n_attivi": 12,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 50.0,
@@ -6726,7 +6726,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.2,
    "med": 140.0,
-   "n_attivi": 125,
+   "n_attivi": 124,
    "n_usciti": 9,
    "n_usciti_rapidi": 9,
    "p25": 130.0,
@@ -6891,7 +6891,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.1,
    "med": 240.0,
-   "n_attivi": 62,
+   "n_attivi": 63,
    "n_usciti": 5,
    "n_usciti_rapidi": 5,
    "p25": 220.0,
@@ -7826,7 +7826,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": 10.2,
    "med": 120.0,
-   "n_attivi": 201,
+   "n_attivi": 200,
    "n_usciti": 28,
    "n_usciti_rapidi": 28,
    "p25": 105.0,
@@ -7980,12 +7980,12 @@
    "famiglia": "gps-bici",
    "giorni_uscita_med": 0.0,
    "med": 240.0,
-   "n_attivi": 40,
+   "n_attivi": 39,
    "n_usciti": 1,
    "n_usciti_rapidi": 1,
-   "p25": 210.0,
+   "p25": 200.0,
    "qualita": "richiesti",
-   "rif": 157.5
+   "rif": 150.0
   },
   "garmin zumo xt2": {
    "famiglia": "gps-bici",
@@ -8419,8 +8419,8 @@
   "hp 11c": {
    "famiglia": "calcolatrici",
    "giorni_uscita_med": null,
-   "med": 109.5,
-   "n_attivi": 6,
+   "med": 99.0,
+   "n_attivi": 5,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 90.0,
@@ -8507,8 +8507,8 @@
   "hp 41cv": {
    "famiglia": "calcolatrici",
    "giorni_uscita_med": null,
-   "med": 320.0,
-   "n_attivi": 9,
+   "med": 285.0,
+   "n_attivi": 8,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 230.0,
@@ -8518,13 +8518,13 @@
   "hp 48g": {
    "famiglia": "calcolatrici",
    "giorni_uscita_med": 10.6,
-   "med": 92.5,
-   "n_attivi": 17,
+   "med": 90.0,
+   "n_attivi": 16,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
-   "p25": 79.0,
+   "p25": 70.0,
    "qualita": "richiesti",
-   "rif": 59.25
+   "rif": 52.5
   },
   "hp 48gx": {
    "famiglia": "calcolatrici",
@@ -8706,7 +8706,7 @@
    "famiglia": "ipod",
    "giorni_uscita_med": 0.5,
    "med": 49.9,
-   "n_attivi": 34,
+   "n_attivi": 35,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 39.0,
@@ -8970,12 +8970,12 @@
    "famiglia": "ereader",
    "giorni_uscita_med": 0.2,
    "med": 150.0,
-   "n_attivi": 49,
-   "n_usciti": 8,
-   "n_usciti_rapidi": 8,
+   "n_attivi": 48,
+   "n_usciti": 9,
+   "n_usciti_rapidi": 9,
    "p25": 139.0,
    "qualita": "uscita",
-   "rif": 130.0
+   "rif": 135.0
   },
   "kobo clara hd": {
    "famiglia": "ereader",
@@ -9663,7 +9663,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 80.0,
-   "n_attivi": 54,
+   "n_attivi": 55,
    "n_usciti": 12,
    "n_usciti_rapidi": 12,
    "p25": 70.0,
@@ -9730,8 +9730,8 @@
    "giorni_uscita_med": 0.2,
    "med": 150.0,
    "n_attivi": 711,
-   "n_usciti": 117,
-   "n_usciti_rapidi": 117,
+   "n_usciti": 118,
+   "n_usciti_rapidi": 118,
    "p25": 120.0,
    "qualita": "uscita",
    "rif": 110.0
@@ -9740,9 +9740,9 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 400.0,
-   "n_attivi": 191,
-   "n_usciti": 23,
-   "n_usciti_rapidi": 23,
+   "n_attivi": 190,
+   "n_usciti": 24,
+   "n_usciti_rapidi": 24,
    "p25": 350.0,
    "qualita": "uscita",
    "rif": 300.0
@@ -9751,7 +9751,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 105.5,
-   "n_attivi": 142,
+   "n_attivi": 144,
    "n_usciti": 12,
    "n_usciti_rapidi": 12,
    "p25": 90.0,
@@ -11378,11 +11378,11 @@
   "obiettivo sigma 18-200mm f3.5-6.3": {
    "famiglia": "obiettivo",
    "giorni_uscita_med": null,
-   "med": 90.0,
-   "n_attivi": 5,
+   "med": 132.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 65.0,
+   "p25": 90.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -12577,21 +12577,21 @@
   "playstation 3 super slim": {
    "famiglia": "console",
    "giorni_uscita_med": null,
-   "med": 71.99,
-   "n_attivi": 12,
+   "med": 73.0,
+   "n_attivi": 13,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 68.0,
+   "p25": 69.9,
    "qualita": "richiesti",
-   "rif": 51.0
+   "rif": 52.43
   },
   "playstation 4": {
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 100.0,
-   "n_attivi": 435,
-   "n_usciti": 82,
-   "n_usciti_rapidi": 82,
+   "n_attivi": 432,
+   "n_usciti": 85,
+   "n_usciti_rapidi": 85,
    "p25": 80.0,
    "qualita": "uscita",
    "rif": 70.0
@@ -12622,12 +12622,12 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 120.0,
-   "n_attivi": 191,
-   "n_usciti": 28,
-   "n_usciti_rapidi": 28,
+   "n_attivi": 189,
+   "n_usciti": 30,
+   "n_usciti_rapidi": 30,
    "p25": 100.0,
    "qualita": "uscita",
-   "rif": 90.0
+   "rif": 95.0
   },
   "playstation 5": {
    "famiglia": "console",
@@ -12732,7 +12732,7 @@
    "famiglia": "smartwatch",
    "giorni_uscita_med": null,
    "med": 100.0,
-   "n_attivi": 5,
+   "n_attivi": 6,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 85.0,
@@ -12886,7 +12886,7 @@
    "famiglia": "console",
    "giorni_uscita_med": 0.2,
    "med": 80.0,
-   "n_attivi": 421,
+   "n_attivi": 422,
    "n_usciti": 40,
    "n_usciti_rapidi": 40,
    "p25": 60.0,
@@ -13776,11 +13776,11 @@
   "sony a7r v": {
    "famiglia": "fotocamera",
    "giorni_uscita_med": null,
-   "med": 2100.0,
-   "n_attivi": 3,
+   "med": 2300.0,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 1850.0,
+   "p25": 2100.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -14986,11 +14986,11 @@
   "sony icf-ds11ip": {
    "famiglia": "radio",
    "giorni_uscita_med": null,
-   "med": 25.0,
-   "n_attivi": 5,
+   "med": 18.5,
+   "n_attivi": 4,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 25.0,
+   "p25": 12.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -15321,17 +15321,6 @@
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
    "p25": 120.0,
-   "qualita": "insufficiente",
-   "rif": null
-  },
-  "sony mz-rh1": {
-   "famiglia": "minidisc",
-   "giorni_uscita_med": null,
-   "med": 499.0,
-   "n_attivi": 3,
-   "n_usciti": 0,
-   "n_usciti_rapidi": 0,
-   "p25": 295.0,
    "qualita": "insufficiente",
    "rif": null
   },
@@ -16042,8 +16031,8 @@
   "suunto vertical": {
    "famiglia": "smartwatch",
    "giorni_uscita_med": 0.3,
-   "med": 379.5,
-   "n_attivi": 30,
+   "med": 380.0,
+   "n_attivi": 31,
    "n_usciti": 2,
    "n_usciti_rapidi": 2,
    "p25": 250.0,
@@ -16350,13 +16339,13 @@
   "ti-nspire cx cas": {
    "famiglia": "calcolatrici",
    "giorni_uscita_med": null,
-   "med": 82.5,
-   "n_attivi": 10,
+   "med": 95.0,
+   "n_attivi": 9,
    "n_usciti": 0,
    "n_usciti_rapidi": 0,
-   "p25": 65.0,
+   "p25": 70.0,
    "qualita": "richiesti",
-   "rif": 48.75
+   "rif": 52.5
   },
   "ti-nspire cx ii": {
    "famiglia": "calcolatrici",
@@ -16494,7 +16483,7 @@
    "famiglia": "tavolette",
    "giorni_uscita_med": 10.7,
    "med": 30.0,
-   "n_attivi": 52,
+   "n_attivi": 50,
    "n_usciti": 3,
    "n_usciti_rapidi": 3,
    "p25": 25.0,
@@ -16956,7 +16945,7 @@
    "famiglia": "registratori",
    "giorni_uscita_med": 10.5,
    "med": 150.0,
-   "n_attivi": 58,
+   "n_attivi": 56,
    "n_usciti": 4,
    "n_usciti_rapidi": 4,
    "p25": 125.0,
