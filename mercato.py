@@ -33,6 +33,8 @@ v1.6.6: Vinted di nuovo dalla pagina del catalogo, ma con la sessione coerente d
         "ancora online?" degli annunci Vinted usa la stessa sessione.
 v1.6.7: Yashica Electro 35: "MC Electro 35" va nella chiave mc (prima finiva in electro 35), "35 Electro Professional"
         riconosciuta, chiavi separate per GX, GL, CCN e FC (prima finivano in electro 35).
+v1.6.8: tetto righe di annunci.txt da 26000 a 40000 (era pieno: gli attivi restavano 7 giorni invece di 14). Pellicola:
+        "mju zoom105" esclusa come le altre zoom, "mju-ll" = mju II, Big Mini "VOM-311Z" esclusa, "stickers" = accessorio.
 Sono PREZZI RICHIESTI, non venduti: lo scanner li usa solo come riferimento prudente e li conferma coi venduti eBay.
 
 Solo librerie: curl_cffi, beautifulsoup4. Nessun token nel codice.
@@ -58,7 +60,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.6.7"
+VERSIONE = "mercato v1.6.8"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -84,7 +86,7 @@ SCONTO_RICHIESTI = 0.75
 GIORNI_ATTIVO_FINESTRA = 14
 GIORNI_CONSERVA_USCITI = 120
 GIORNI_CONSERVA_SCADUTI = 30
-MAX_RIGHE_ANNUNCI = 26000                 # v1.5.0: piu' posto per le nicchie in osservazione
+MAX_RIGHE_ANNUNCI = 40000                 # v1.6.8: a 26000 (pieno dal 22/12) gli attivi restavano solo 7 giorni su 14
 MIN_RICONOSCIMENTO = 0.60                 # criterio nicchia: almeno il 60% dei titoli riconosciuti
 MIN_ANNUNCI_SETTIMANA = 5                 # criterio nicchia: almeno 5 annunci riconosciuti nuovi a settimana
 ORE_SOPRAVVIVENZA = 6                     # criterio nicchia: i sottoprezzati restano online almeno 6 ore
@@ -215,6 +217,7 @@ _ACCESSORI_OVUNQUE = [
     r"valigetta", r"faceplates?", r"screen protector", r"band", r"armband", r"correa", r"pulseira",
     r"placa", r"platine", r"mainboard", r"motherboard", r"scheda madre", r"clamp", r"halterung", r"cage",
     r"grip", r"poignee", r"tripod", r"treppiede", r"stativ", r"vetro temperato", r"guscio", r"scocca", r"kit supporti?", r"puntali", r"capsul[ae]",
+    r"stickers", r"aufkleber",   # v1.6.8: "olympus xa stickers"
 ]
 # Parole generiche ("accessori", "Zubehor", "caricatore"): indicano un accessorio solo se aprono il titolo (prime
 # 2 parole: "Accessoires Garmin vivoactive 6", "Ensemble accessoires DJI Mini 2"). Piu' avanti di solito descrivono
@@ -389,7 +392,7 @@ _RE_ADATTATORE = re.compile(r"\b(?:adapt\w*|adatt\w*|adaptador\w*|mount|ef\s*-?\
 # Hanno sempre "35mm" o "f2.8" nel titolo: per questo si riconoscono PRIMA del controllo kit/obiettivo di
 # _fotocamera_corpo (che scarterebbe "Olympus mju II 35mm"). Le versioni ZOOM valgono poco: escluse
 # (la mju II Zoom 80 ha la sua chiave in _casi_speciali).
-_RE_PELL_ZOOM = re.compile(r"\bzoom\b|\bbm\s?[56]10\s?z\b|\b\d{2,3}\s?-\s?\d{2,3}\s?mm\b")
+_RE_PELL_ZOOM = re.compile(r"\bzoom\d{0,3}\b|\bbm\s?[56]10\s?z\b|\b\d{2,3}\s?-\s?\d{2,3}\s?mm\b")
 
 
 def _compatte_pellicola(t):
@@ -399,7 +402,7 @@ def _compatte_pellicola(t):
     def c(rx):
         return re.search(rx, u)
     if c(r"\bolympus\b|\bmju\b|\bstylus epic\b"):
-        if c(r"\bmju\s?(?:ii|2)\b|\bstylus epic\b"):
+        if c(r"\bmju\s?(?:ii|2|ll)\b|\bstylus epic\b"):   # v1.6.8: anche "mju-ll" (II scritto con due elle)
             return "olympus mju ii"
         m = c(r"\bxa\s?([1-4])?\b")
         if m and "olympus" in u:
@@ -420,7 +423,7 @@ def _compatte_pellicola(t):
         if c(r"\bhexar\b") and not c(r"\bhexar\s?rf\b|\bhexanon\b"):
             return "konica hexar af"
         if c(r"\bbig\s?mini\b"):
-            if c(r"\bneo\b|\bbm\s?s|\bbm\s?\d{3}\s?z\b|\bbm\s?20\b|\bjr\b|\bjunior\b"):   # v1.6.1: zoom (311Z, 510Z...) e Big Mini Jr
+            if c(r"\bneo\b|\bbm\s?s|\b(?:bm|vom)?\s?\d{3}\s?z\b|\bbm\s?20\b|\bjr\b|\bjunior\b"):   # v1.6.1: zoom (311Z, 510Z...) e Big Mini Jr
                 return None
             return "konica big mini hg" if c(r"\bhg\b|\bbm\s?300\b") else "konica big mini"
         return None
