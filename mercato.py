@@ -35,6 +35,13 @@ v1.6.7: Yashica Electro 35: "MC Electro 35" va nella chiave mc (prima finiva in 
         riconosciuta, chiavi separate per GX, GL, CCN e FC (prima finivano in electro 35).
 v1.6.8: tetto righe di annunci.txt da 26000 a 40000 (era pieno: gli attivi restavano 7 giorni invece di 14). Pellicola:
         "mju zoom105" esclusa come le altre zoom, "mju-ll" = mju II, Big Mini "VOM-311Z" esclusa, "stickers" = accessorio.
+v1.6.9: Nikon L35AF2 e L35AF3 riconosciute (prima la AF3 finiva tra gli obiettivi 35mm f2.8), L35AW a parte.
+        "Contax TVS Digital" con chiave propria (prima finiva nella TVS a pellicola). Leica Mini: flash CF D, custodie vendute
+        da sole, paline GLS e prismi GMP (strumenti da topografo) non sono piu' presi per la fotocamera.
+        Canon Prima Mini II con chiave propria (prima era insieme alla Prima Mini, che vale la meta').
+        Rollei 35: "35S", "35T", "35SE" scritti attaccati riconosciuti, 35 B (Triotar) a parte, prospetti esclusi.
+        Minox 35: chiavi per GSE, GS, MB, MDC, AL, GT-S, GT-X; dorso datario D-35, flash e manuali esclusi.
+        Canon Demi EE17 e Canon Dial 35 con chiave propria; "demi-format" (mezzo formato) non e' piu' preso per la Demi.
 Sono PREZZI RICHIESTI, non venduti: lo scanner li usa solo come riferimento prudente e li conferma coi venduti eBay.
 
 Solo librerie: curl_cffi, beautifulsoup4. Nessun token nel codice.
@@ -60,7 +67,7 @@ try:
 except ImportError:                      # pragma: no cover
     BeautifulSoup = None
 
-VERSIONE = "mercato v1.6.8"
+VERSIONE = "mercato v1.6.9"
 DIR_DATI = os.environ.get("DIR_DATI", "dati")
 FILE_ANNUNCI = os.path.join(DIR_DATI, "annunci.txt")
 FILE_PREZZI = os.path.join(DIR_DATI, "prezzi_storici.json")
@@ -454,6 +461,8 @@ def _compatte_pellicola(t):
             return "kyocera t proof"
         return None
     if c(r"\bcontax\b"):
+        if c(r"\btvs\s?digital\b"):   # v1.6.9: e' una digitale, non la TVS a pellicola
+            return "contax tvs digital"
         m = c(r"\btvs\s?(iii|ii|3|2)?\b")
         if m:
             return "contax tvs" + ({"2": " ii", "3": " iii"}.get(m.group(1) or "", " " + m.group(1) if m.group(1) else ""))
@@ -492,8 +501,11 @@ def _compatte_pellicola(t):
     if c(r"\bnikon\b"):
         if c(r"\blite\s?touch\b|\baf\s?600\b"):
             return "nikon lite touch"
-        if c(r"\bl\s?35\s?af\b"):
-            return "nikon l35af"
+        m = c(r"\bl\s?35\s?af\s?([23])?\b")   # v1.6.9: L35AF2 e L35AF3 con chiave propria (prima: niente / "obiettivo")
+        if m:
+            return "nikon l35af" + (m.group(1) or "")
+        if c(r"\bl\s?35\s?aw\b"):   # v1.6.9: L35AW subacquea
+            return "nikon l35aw"
         if c(r"\baw\s?35\s?af\b"):
             return "nikon aw35af"
         m = c(r"\b(28|35)\s?ti\b")
@@ -509,6 +521,13 @@ def _compatte_pellicola(t):
             return "minolta tc-1"
         return None
     if c(r"\bleica\b"):
+        if c(r"\b(?:blitz|aufsteckblitz|flash|cf\s?d|gls\s?\d*|gmp\s?\d*|reflector|pole|prisma?)\b"):   # v1.6.9: accessori
+            return None
+        _t = t.lower()
+        _mini = re.search(r"\bmini", _t)
+        for _m in re.finditer(r"\b(?:case|pouch|tasche|etui|custodia|bag)\b", _t):   # v1.6.9: custodia venduta da sola
+            if (_mini and _m.start() < _mini.start()) or re.match(r"\W*(?:\w+\W+)?(?:f\u00fcr|fur|fuer|for|pour|per|para)\b", _t[_m.end():]):
+                return None
         if c(r"\bminilux\b"):
             return "leica minilux"
         m = c(r"\bmini\s?(ii|2|3)?\b")
@@ -516,9 +535,15 @@ def _compatte_pellicola(t):
             return "leica mini" + {"ii": " ii", "2": " ii", "3": " 3"}.get(m.group(1) or "", "")
         return None
     if c(r"\bcanon\b|\bcanonet\b"):
+        if c(r"\bprima\s?mini\s?(?:ii|2|ll)\b"):   # v1.6.9: la Mini II vale circa il doppio della prima
+            return "canon prima mini ii"
         if c(r"\bprima\s?mini\b"):
             return "canon prima mini"
-        if c(r"\bdemi\b"):
+        if c(r"\bdial\s?35\b"):   # v1.6.9: Canon Dial 35 con chiave propria
+            return "canon dial 35"
+        if c(r"\bdemi\b(?!\s?format)"):   # v1.6.9: "demi-format" in francese = mezzo formato, non il modello
+            if c(r"\bee\s?17\b"):   # v1.6.9: la Demi EE17 vale il doppio delle altre Demi
+                return "canon demi ee17"
             return "canon demi"
         if c(r"\bcanonet\b|\bql\s?17\b"):
             if c(r"\bg\s?iii\b|\bgiii\b"):
@@ -526,14 +551,21 @@ def _compatte_pellicola(t):
             if c(r"\bql\s?17\b"):
                 return "canon canonet ql17"
         return None
-    if c(r"\brollei\s?35\b") and not c(r"\b[bc]\s?35\b"):
-        m = c(r"\brollei\s?35\s?(classic|se|te|led|af|s|t)?\b")
+    if c(r"\brollei\s?35\s?(?:classic|se|te|led|af|s|t|b)?\b") and not c(r"\b[bc]\s?35\b"):
+        if c(r"\b(?:prospekt|brochure|katalog|catalogo|poster|flyer)\b"):   # v1.6.9: solo carta, non la fotocamera
+            return None
+        m = c(r"\brollei\s?35\s?(classic|se|te|led|af|s|t|b)?\b")   # v1.6.9: anche "35S", "35T", "35SE" attaccati; 35 B a parte
         return "rollei 35" + (" " + m.group(1) if m.group(1) else "")
     if c(r"\bminox\b"):
-        m = c(r"\b35\s?(gt\s?e|gte|gt|gl|el|ml|pe|pl)?\b")
+        if c(r"\b(?:d\s?35|data\s?back|databack|datenr\w*|r\w*ckwand|anleitung|bedienungsanleitung|manuale|manual)\b"):   # v1.6.9: accessori
+            return None
+        m = c(r"\b35\s?(gt\s?[esx]|gt[esx]|gt|gse|gs|gl|el|ml|mb|mdc|al|pe|pl)?\b")   # v1.6.9: aggiunte GSE, GS, MB, MDC, AL, GT-S, GT-X
+        _fl = re.search(r"\b(?:blitz\w*|flash|fc\s?35|mf\s?35)\b", u)
+        if m and _fl and _fl.start() < m.start():   # v1.6.9: il flash venduto da solo ("Minox Blitz FC 35"), non "35 GL con flash"
+            return None
         if m:
             suf = (m.group(1) or "").replace(" ", "")
-            return "minox 35" + (" " + {"gte": "gt-e"}.get(suf, suf) if suf else "")
+            return "minox 35" + (" " + {"gte": "gt-e", "gts": "gt-s", "gtx": "gt-x"}.get(suf, suf) if suf else "")
     return None
 
 
